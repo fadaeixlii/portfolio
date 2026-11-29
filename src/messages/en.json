@@ -1010,6 +1010,55 @@
       "sub": "Three pages: the workspace, the five tools and the three prompts. Free, sent to your inbox."
     }
   },
+  "showreelPrompts": {
+    "metaTitle": "Showreel Prompts: a free PDF",
+    "metaDescription": "The one-line prompt behind 1 in 5 videos on Prompt Motion, the longer version its makers wrote, what changed, and a vertical version for Reels. A free PDF, sent by email.",
+    "line1": "Showreel Prompts",
+    "line2": "One line or the long one",
+    "sub": "The most used prompt on Prompt Motion, the longer version its makers wrote, what changed, and our vertical version for Reels and TikTok.",
+    "fileNote": "Free. 3 pages in English, sent to your inbox.",
+    "coverAlt": "The reel's cover: The prompt behind these, one sentence, over a glowing eye from one of the videos",
+    "library": {
+      "title": "The library",
+      "body": "Prompt Motion is a free gallery of motion videos made with Claude. Every video sits next to the exact prompt that made it, sorted by what you're making: app demos, charts, phone screens, moving text. The prompts belong to the creators who shared them; each entry links to the original post."
+    },
+    "oneLine": {
+      "title": "The one line",
+      "body": "Its most used prompt is one sentence: make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. Go all out. 49 creators used it, about 1 in 5 videos on the site, and ten of those videos all end on the same word: Claude."
+    },
+    "changes": {
+      "title": "What their version changes",
+      "sub": "Prompt Motion's own rewrite of that sentence. The PDF links to it; copy it from their page.",
+      "idea": {
+        "title": "One idea",
+        "body": "Claude picks one concept, names it, and makes every shot out of the one before."
+      },
+      "beat": {
+        "title": "A beat for every move",
+        "body": "Everything lands on a 120 BPM grid, with a soundtrack written in code."
+      },
+      "banned": {
+        "title": "A banned list",
+        "body": "No particle bursts, glows, lens flares, camera shake or crossfades."
+      },
+      "blur": {
+        "title": "Smooth fast moves",
+        "body": "It renders frame by frame with motion blur."
+      },
+      "check": {
+        "title": "Look before rendering",
+        "body": "It checks one frame per beat before the full render."
+      }
+    },
+    "vertical": {
+      "title": "Our vertical version",
+      "body": "The same structure, rewritten for 1080x1920: everything important stays in the middle of the screen, where Reels and TikTok don't cover it; one light source and a soft background on 3D; no ending on its own name; slower moves. We ran it in Claude Code on Opus and it made a finished 15-second MP4."
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Three pages: the library, both prompts and what changed, and our vertical version. Free, sent to your inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code skills and free guides",
     "metaDescription": "Claude Code skills from the fadaeixlii videos: painted videos, explainer films, website rebuilds, 3D trip maps and more. Free PDFs to download, paid skills for one payment.",

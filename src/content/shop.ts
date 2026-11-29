@@ -94,6 +94,12 @@ export const SHOP_PRODUCTS = {
     pdf: "3-ai-video-editor.pdf",
     poster: "/shop/ai-video-editor/cover.webp",
   },
+  "showreel-prompts": {
+    name: "Showreel Prompts",
+    free: true,
+    pdf: "5-showreel-prompts.pdf",
+    poster: "/shop/showreel-prompts/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

@@ -1010,6 +1010,55 @@
       "sub": "Drie pagina's: de werkplek, de vijf tools en de drie prompts. Gratis, direct in je inbox."
     }
   },
+  "showreelPrompts": {
+    "metaTitle": "Showreel Prompts: een gratis pdf",
+    "metaDescription": "De prompt van één zin achter 1 op de 5 video's op Prompt Motion, de langere versie van de makers van de site, wat er veranderde, en een verticale versie voor Reels. Een gratis pdf, per e-mail.",
+    "line1": "Showreel Prompts",
+    "line2": "Eén zin of de lange versie",
+    "sub": "De meestgebruikte prompt op Prompt Motion, de langere versie van de makers van de site, wat er veranderde, en onze verticale versie voor Reels en TikTok.",
+    "fileNote": "Gratis. 3 pagina's in het Engels, direct in je inbox.",
+    "coverAlt": "De cover van de reel: The prompt behind these, one sentence, boven een gloeiend oog uit een van de video's",
+    "library": {
+      "title": "De bibliotheek",
+      "body": "Prompt Motion is een gratis galerie met motion-video's die met Claude zijn gemaakt. Naast elke video staat precies de prompt die hem maakte, gesorteerd op wat je maakt: app-demo's, grafieken, telefoonschermen, bewegende tekst. De prompts zijn van de makers die ze deelden; elk item linkt naar het oorspronkelijke bericht."
+    },
+    "oneLine": {
+      "title": "De ene zin",
+      "body": "De meestgebruikte prompt is één zin: maak een dynamische motion-graphicsvideo van 15 seconden die laat zien wat een ongelooflijke motion designer je bent, alsof het je showreel voor een cv is. Ga er helemaal voor. 49 makers gebruikten hem, ongeveer 1 op de 5 video's op de site, en tien van die video's eindigen allemaal op hetzelfde woord: Claude."
+    },
+    "changes": {
+      "title": "Wat hun versie verandert",
+      "sub": "De eigen herschrijving van die zin door Prompt Motion. De pdf linkt ernaar; kopieer hem van hun pagina.",
+      "idea": {
+        "title": "Eén idee",
+        "body": "Claude kiest één concept, geeft het een naam en maakt elk shot uit het vorige."
+      },
+      "beat": {
+        "title": "Een beat voor elke beweging",
+        "body": "Alles valt op een raster van 120 BPM, met een soundtrack die in code is geschreven."
+      },
+      "banned": {
+        "title": "Een verboden lijst",
+        "body": "Geen deeltjesexplosies, gloed, lensflares, schuddende camera of overvloeiers."
+      },
+      "blur": {
+        "title": "Snel en vloeiend",
+        "body": "Het rendert beeld voor beeld met bewegingsonscherpte."
+      },
+      "check": {
+        "title": "Kijken voor het renderen",
+        "body": "Het controleert één beeld per beat voor de volledige render."
+      }
+    },
+    "vertical": {
+      "title": "Onze verticale versie",
+      "body": "Dezelfde opbouw, herschreven voor 1080x1920: alles wat belangrijk is blijft in het midden van het scherm, waar Reels en TikTok het niet bedekken; één lichtbron en een zachte achtergrond bij 3D; niet eindigen op de eigen naam; langzamere bewegingen. We draaiden hem in Claude Code met Opus en er kwam een afgewerkte mp4 van 15 seconden uit."
+    },
+    "get": {
+      "heading": "De gratis pdf",
+      "sub": "Drie pagina's: de bibliotheek, beide prompts en wat er veranderde, en onze verticale versie. Gratis, direct in je inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code-skills en gratis gidsen",
     "metaDescription": "Claude Code-skills uit de fadaeixlii-video's: geschilderde video's, uitlegfilms, nieuwe websites, 3D-reiskaarten en meer. Gratis pdf's om te downloaden, betaalde skills voor één betaling.",

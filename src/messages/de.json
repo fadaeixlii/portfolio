@@ -1010,6 +1010,55 @@
       "sub": "Drei Seiten: der Arbeitsplatz, die fünf Tools und die drei Prompts. Kostenlos, direkt in dein Postfach."
     }
   },
+  "showreelPrompts": {
+    "metaTitle": "Showreel Prompts: ein kostenloses PDF",
+    "metaDescription": "Der Ein-Satz-Prompt hinter jedem fünften Video auf Prompt Motion, die längere Version der Macher der Seite, was sich geändert hat, und eine Hochformat-Version für Reels. Ein kostenloses PDF, per E-Mail.",
+    "line1": "Showreel Prompts",
+    "line2": "Ein Satz oder die lange Version",
+    "sub": "Der meistgenutzte Prompt auf Prompt Motion, die längere Version der Macher der Seite, was sich geändert hat, und unsere Hochformat-Version für Reels und TikTok.",
+    "fileNote": "Kostenlos. 3 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: The prompt behind these, one sentence, über einem leuchtenden Auge aus einem der Videos",
+    "library": {
+      "title": "Die Bibliothek",
+      "body": "Prompt Motion ist eine kostenlose Galerie mit Motion-Videos, die mit Claude gemacht wurden. Neben jedem Video steht genau der Prompt, der es gemacht hat, sortiert nach dem, was du machst: App-Demos, Diagramme, Handy-Bildschirme, bewegter Text. Die Prompts gehören denen, die sie geteilt haben; jeder Eintrag verlinkt auf den Originalbeitrag."
+    },
+    "oneLine": {
+      "title": "Der eine Satz",
+      "body": "Sein meistgenutzter Prompt ist ein einziger Satz: Mach ein dynamisches, 15 Sekunden langes Motion-Graphics-Video, das zeigt, was für ein unglaublicher Motion Designer du bist, als wäre es dein Showreel für einen Lebenslauf. Gib alles. 49 Creator haben ihn benutzt, etwa jedes fünfte Video auf der Seite, und zehn dieser Videos enden alle mit demselben Wort: Claude."
+    },
+    "changes": {
+      "title": "Was ihre Version ändert",
+      "sub": "Die eigene Neufassung dieses Satzes von Prompt Motion. Das PDF verlinkt darauf; kopiere sie von ihrer Seite.",
+      "idea": {
+        "title": "Eine Idee",
+        "body": "Claude wählt ein Konzept, gibt ihm einen Namen und baut jede Einstellung aus der vorherigen."
+      },
+      "beat": {
+        "title": "Ein Beat für jede Bewegung",
+        "body": "Alles landet auf einem 120-BPM-Raster, mit einem Soundtrack, der in Code geschrieben ist."
+      },
+      "banned": {
+        "title": "Eine Verbotsliste",
+        "body": "Keine Partikelexplosionen, Glow-Effekte, Lens Flares, Kamerawackler oder Überblendungen."
+      },
+      "blur": {
+        "title": "Schnell und flüssig",
+        "body": "Es rendert Bild für Bild mit Bewegungsunschärfe."
+      },
+      "check": {
+        "title": "Erst schauen, dann rendern",
+        "body": "Es prüft ein Bild pro Beat vor dem vollen Rendern."
+      }
+    },
+    "vertical": {
+      "title": "Unsere Hochformat-Version",
+      "body": "Dieselbe Struktur, neu geschrieben für 1080x1920: Alles Wichtige bleibt in der Mitte des Bildschirms, wo Reels und TikTok es nicht verdecken; eine Lichtquelle und ein weicher Hintergrund bei 3D; kein Schluss mit dem eigenen Namen; langsamere Bewegungen. Wir haben sie in Claude Code mit Opus laufen lassen, und heraus kam ein fertiges 15-Sekunden-MP4."
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Drei Seiten: die Bibliothek, beide Prompts und was sich geändert hat, und unsere Hochformat-Version. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "skills": {
     "metaTitle": "Claude-Code-Skills und kostenlose Guides",
     "metaDescription": "Claude-Code-Skills aus den fadaeixlii-Videos: gemalte Videos, Erklärfilme, Website-Relaunches, 3D-Reisekarten und mehr. Kostenlose PDFs zum Download, bezahlte Skills für eine einmalige Zahlung.",
