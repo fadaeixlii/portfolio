@@ -1,15 +1,26 @@
 import { test, expect, type Page } from "@playwright/test";
 
 /**
- * Slots a few business days out, at a fixed UTC hour — the exact time
+ * "Today" for every test, pinned mid-month in the browser (beforeEach below)
+ * and in the mocked slots. With the real date, the last business days of a
+ * month push every slot into the next one, the grid the booker shows on load
+ * has no open day, and these tests time out (they did on 2026-11-30).
+ */
+const TODAY = new Date("2026-10-14T12:00:00Z"); // a Wednesday
+
+test.beforeEach(async ({ page }) => {
+  await page.clock.install({ time: TODAY });
+});
+
+/**
+ * Slots a few business days after TODAY, at a fixed UTC hour — the exact time
  * doesn't matter since `/api/availability` is mocked (the real slot rules
  * live in `tests/unit/slots.test.ts`), only that the dates land inside the
- * month the booker shows on load, whatever "today" happens to be when this
- * suite runs.
+ * month the booker shows on load.
  */
 function futureSlotIsos(count: number): string[] {
   const out: string[] = [];
-  const now = new Date();
+  const now = TODAY;
   for (let i = 1; out.length < count && i < 20; i++) {
     const d = new Date(now.getTime());
     d.setUTCDate(d.getUTCDate() + i);
@@ -221,13 +232,12 @@ function twoMonthsOfSlots(): string[] {
 test("the month grid stays keyboard-reachable after paging from a 31-day month", async ({
   page,
 }) => {
-  // Pin "today" to 2026-10-15: October has 31 days, November (one click of
+  // "Today" is TODAY (2026-10-14): October has 31 days, November (one click of
   // "Next month" away, and inside the 28-day horizon) has 30. Without
   // `key={monthKey}` on <MonthGrid>, focusing day 31 then paging to
   // November leaves `focusDay=31` stuck in state — no day 31 exists in
   // November, so no button gets `tabIndex=0` and the grid drops out of the
   // tab order entirely.
-  await page.clock.install({ time: new Date("2026-10-15T12:00:00Z") });
   await mockHealth(page);
   await mockAvailability(page, { slots: twoMonthsOfSlots() });
 
