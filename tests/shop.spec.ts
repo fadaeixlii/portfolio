@@ -252,28 +252,85 @@ test("sitemap lists the showreel prompts page and it answers in every locale", a
   }
 });
 
+// /skills/video-styles: the fourth free product, on the same email form. The
+// reel's cover is the only image, the four styles and the three other things
+// in the PDF, no download link, no public copy of the file, no checkout. The
+// skills, their repos and their authors are named only inside the PDF.
+const SKILL_NAMES =
+  /isometric-animation|papercraft|chart-animation|threejs-scene|exploded-view|explainer-video-skills|data-animation-skills|open-3d-skills|iart\.ai|iart-ai|xikhar|shikhar|explorax|moh4696/i;
+
+for (const [locale, { email, send }] of Object.entries(EDITOR)) {
+  test(`${locale}: video styles asks for an email and lists what is in the PDF`, async ({ page, request }) => {
+    expect((await page.goto(`/${locale}/skills/video-styles`))?.status()).toBe(200);
+    const forms = page.locator("main form");
+    await expect(forms).toHaveCount(2);
+    for (const form of await forms.all()) {
+      await expect(form.getByRole("textbox", { name: email })).toHaveAttribute("type", "email");
+      await expect(form.getByRole("button", { name: send })).toBeVisible();
+    }
+    await expect(page.locator("main img")).toHaveCount(1);
+    await expect(page.locator("main img")).toHaveAttribute("src", /video-styles%2Fcover\.webp/);
+    await expect(page.locator("#styles li")).toHaveCount(4);
+    await expect(page.locator("#inside li")).toHaveCount(3);
+    await expect(page.locator('main a[download], main a[href$=".pdf"]')).toHaveCount(0);
+    await expect(page.locator("#buy")).toHaveCount(0);
+
+    await expect(page.locator("main")).not.toContainText(SKILL_NAMES);
+    expect(await page.title()).not.toMatch(SKILL_NAMES);
+    expect(await page.locator('meta[name="description"]').getAttribute("content")).not.toMatch(SKILL_NAMES);
+
+    for (const path of ["/shop/video-styles/4-claude-video-styles.pdf", "/shop/4-claude-video-styles.pdf"]) {
+      expect((await request.get(path)).status()).toBe(404);
+    }
+  });
+}
+
+test("video styles form asks for its own product", async ({ page }) => {
+  const bodies: unknown[] = [];
+  await page.route("**/api/shop/lead", async (route) => {
+    bodies.push(route.request().postDataJSON());
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/en/skills/video-styles");
+  const form = page.locator("main form").last();
+  await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
+  await form.getByRole("button", { name: "Email me the PDF" }).click();
+  await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
+  expect(bodies).toEqual([{ productId: "video-styles", email: "ada@example.com", locale: "en" }]);
+});
+
+test("sitemap lists the video styles page and it answers in every locale", async ({ request }) => {
+  const xml = await (await request.get("/sitemap.xml")).text();
+  for (const locale of ["en", "de", "nl", "fa", "el"]) {
+    expect(xml).toContain(`/${locale}/skills/video-styles</loc>`);
+    expect((await request.get(`/${locale}/skills/video-styles`)).status()).toBe(200);
+  }
+});
+
 // /skills: every product, paid and free, newest first, six a page. The nav
 // links to it and stays marked on page 2.
 test("skills list pages through every product, paid and free", async ({ page, request }) => {
   await page.goto("/en/skills");
   const cards = page.locator("main a").filter({ has: page.locator("h2") });
   await expect(cards).toHaveCount(6);
-  await expect(cards.first()).toHaveAttribute("href", "/en/skills/showreel-prompts");
+  await expect(cards.first()).toHaveAttribute("href", "/en/skills/video-styles");
   await expect(cards.first()).toContainText("Free");
-  await expect(cards.first().locator("img")).toHaveAttribute("src", /showreel-prompts%2Fcover\.webp/);
-  await expect(cards.nth(1)).toHaveAttribute("href", "/en/skills/ai-video-editor");
+  await expect(cards.first().locator("img")).toHaveAttribute("src", /video-styles%2Fcover\.webp/);
+  await expect(cards.nth(1)).toHaveAttribute("href", "/en/skills/showreel-prompts");
   await expect(cards.nth(1)).toContainText("Free");
-  await expect(cards.nth(2)).toHaveAttribute("href", "/en/skills/motion-tips");
+  await expect(cards.nth(2)).toHaveAttribute("href", "/en/skills/ai-video-editor");
   await expect(cards.nth(2)).toContainText("Free");
-  await expect(cards.nth(3)).toHaveAttribute("href", "/en/skills/first-skim");
-  await expect(cards.nth(3)).toContainText("€5");
+  await expect(cards.nth(3)).toHaveAttribute("href", "/en/skills/motion-tips");
+  await expect(cards.nth(3)).toContainText("Free");
+  await expect(cards.nth(4)).toHaveAttribute("href", "/en/skills/first-skim");
+  await expect(cards.nth(4)).toContainText("€5");
 
   const pager = page.getByRole("navigation", { name: "Pages" });
   await expect(pager.getByRole("link", { name: "Page 1" })).toHaveAttribute("aria-current", "page");
   await pager.getByRole("link", { name: "Next" }).click();
   await expect(page).toHaveURL(/\/en\/skills\/page\/2$/);
-  await expect(cards).toHaveCount(3);
-  await expect(cards.first()).toHaveAttribute("href", "/en/skills/lights-on");
+  await expect(cards).toHaveCount(4);
+  await expect(cards.first()).toHaveAttribute("href", "/en/skills/trail-reel");
   await expect(cards.last()).toHaveAttribute("href", "/en/skills/ink-motion");
   await expect(pager.getByRole("link", { name: "Previous" })).toHaveAttribute("href", "/en/skills");
 

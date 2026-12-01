@@ -1059,6 +1059,54 @@
       "sub": "Drie pagina's: de bibliotheek, beide prompts en wat er veranderde, en onze verticale versie. Gratis, direct in je inbox."
     }
   },
+  "videoStyles": {
+    "metaTitle": "4 Claude Video Styles: een gratis pdf",
+    "metaDescription": "Vier gratis Claude Code-skills, één per videostijl (isometrisch, papierknipwerk, 3D-grafiek, opengewerkt aanzicht), en de precieze prompt achter elk voorbeeld. Een gratis pdf, per e-mail.",
+    "line1": "4 Claude Video Styles",
+    "line2": "Eén prompt per stijl",
+    "sub": "Vier gratis Claude Code-skills, één per videostijl, en de precieze prompt die elk voorbeeld maakte.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, direct in je inbox.",
+    "coverAlt": "De cover van de reel: vier voorbeeldbeelden, een isometrisch stadje met een bezorging, een papieren vos in een bos, een 3D-staafgrafiek van de wekelijkse ChatGPT-gebruikers en een uit elkaar gehaald toetsenbord",
+    "styles": {
+      "title": "De vier stijlen",
+      "sub": "Elke stijl is een gratis skill voor Claude Code. Elke voorbeeldvideo kwam uit één prompt.",
+      "isometric": {
+        "title": "Isometrisch",
+        "body": "Om op een website te laten zien hoe een dienst werkt: een online bestelling gaat van een telefoon naar een magazijn, in een bestelbus en tot aan de deur."
+      },
+      "paperCut": {
+        "title": "Papierknipwerk",
+        "body": "Voor verhalen: een papieren vos loopt bij schemering naar huis door een pop-upbos."
+      },
+      "chart": {
+        "title": "3D-grafiek",
+        "body": "Voor cijfers in rapporten en groeiposts: staven van glas die meegroeien met het getal."
+      },
+      "exploded": {
+        "title": "Opengewerkt aanzicht",
+        "body": "Voor productlanceringen: een mechanisch toetsenbord valt laag voor laag uit elkaar, van de keycaps tot de behuizing."
+      }
+    },
+    "inside": {
+      "title": "Ook in de pdf",
+      "prompts": {
+        "title": "De precieze prompts",
+        "body": "De prompt achter elk voorbeeld, klaar om te plakken. Vervang het onderwerp door het jouwe."
+      },
+      "download": {
+        "title": "Alle vier de skills in één download",
+        "body": "Eén link om alle vier de skills te downloaden. Ze hebben een MIT-licentie en noemen hun makers."
+      },
+      "install": {
+        "title": "In drie stappen geïnstalleerd",
+        "body": "Zo voeg je ze in drie stappen toe aan Claude Code."
+      }
+    },
+    "get": {
+      "heading": "De gratis pdf",
+      "sub": "Zes pagina's: de vier stijlen, de prompt achter elk voorbeeld, de downloadlink en de drie installatiestappen. Gratis, direct in je inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code-skills en gratis gidsen",
     "metaDescription": "Claude Code-skills uit de fadaeixlii-video's: geschilderde video's, uitlegfilms, nieuwe websites, 3D-reiskaarten en meer. Gratis pdf's om te downloaden, betaalde skills voor één betaling.",

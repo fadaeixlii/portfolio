@@ -100,6 +100,12 @@ export const SHOP_PRODUCTS = {
     pdf: "5-showreel-prompts.pdf",
     poster: "/shop/showreel-prompts/cover.webp",
   },
+  "video-styles": {
+    name: "4 Claude Video Styles",
+    free: true,
+    pdf: "4-claude-video-styles.pdf",
+    poster: "/shop/video-styles/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;
