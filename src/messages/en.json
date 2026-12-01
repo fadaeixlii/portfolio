@@ -1059,6 +1059,54 @@
       "sub": "Three pages: the library, both prompts and what changed, and our vertical version. Free, sent to your inbox."
     }
   },
+  "videoStyles": {
+    "metaTitle": "4 Claude Video Styles: a free PDF",
+    "metaDescription": "Four free Claude Code skills, one per video style (isometric, paper cut, 3D chart, exploded view), and the exact prompt that made each example. A free PDF, sent by email.",
+    "line1": "4 Claude Video Styles",
+    "line2": "One prompt each",
+    "sub": "Four free Claude Code skills, one per video style, and the exact prompt that made each example.",
+    "fileNote": "Free. 6 pages in English, sent to your inbox.",
+    "coverAlt": "The reel's cover: four example frames, an isometric town with a delivery, a paper fox in a forest, a 3D bar chart of ChatGPT weekly users and a keyboard taken apart",
+    "styles": {
+      "title": "The four styles",
+      "sub": "Each one is a free skill for Claude Code. Each example video came from one prompt.",
+      "isometric": {
+        "title": "Isometric",
+        "body": "For showing how a service works on a website: an online order goes from a phone to a warehouse, onto a van and to the door."
+      },
+      "paperCut": {
+        "title": "Paper cut",
+        "body": "For stories: a paper fox walks home through a pop-up forest at dusk."
+      },
+      "chart": {
+        "title": "3D chart",
+        "body": "For numbers in reports and growth posts: glass bars that rise with the number."
+      },
+      "exploded": {
+        "title": "Exploded view",
+        "body": "For product launches: a mechanical keyboard comes apart layer by layer, from the keycaps to the case."
+      }
+    },
+    "inside": {
+      "title": "Also in the PDF",
+      "prompts": {
+        "title": "The exact prompts",
+        "body": "The prompt behind each example, ready to paste. Change the subject to yours."
+      },
+      "download": {
+        "title": "All four skills in one download",
+        "body": "One link to download all four skills. They are MIT licensed and credited to their authors."
+      },
+      "install": {
+        "title": "Install in three steps",
+        "body": "How to add them to Claude Code in three steps."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages: the four styles, the prompt behind each example, the download link and the three install steps. Free, sent to your inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code skills and free guides",
     "metaDescription": "Claude Code skills from the fadaeixlii videos: painted videos, explainer films, website rebuilds, 3D trip maps and more. Free PDFs to download, paid skills for one payment.",
