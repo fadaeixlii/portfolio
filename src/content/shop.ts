@@ -106,6 +106,12 @@ export const SHOP_PRODUCTS = {
     pdf: "4-claude-video-styles.pdf",
     poster: "/shop/video-styles/cover.webp",
   },
+  "bold-styles": {
+    name: "4 Bold Claude Video Styles",
+    free: true,
+    pdf: "4-bold-claude-video-styles.pdf",
+    poster: "/shop/bold-styles/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

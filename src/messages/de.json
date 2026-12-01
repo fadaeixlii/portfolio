@@ -1107,6 +1107,54 @@
       "sub": "Sechs Seiten: die vier Stile, der Prompt hinter jedem Beispiel, der Download-Link und die drei Installationsschritte. Kostenlos, direkt in dein Postfach."
     }
   },
+  "boldStyles": {
+    "metaTitle": "4 Bold Claude Video Styles: ein kostenloses PDF",
+    "metaDescription": "Vier kostenlose Claude-Code-Skills, einer pro auffälligem Videostil (Neonring, Neonstadt, Murmelbahn, Pixelsturm), und der genaue Prompt hinter jedem Beispiel. Ein kostenloses PDF, per E-Mail.",
+    "line1": "4 Bold Claude Video Styles",
+    "line2": "Ein Prompt pro Stil",
+    "sub": "Vier kostenlose Claude-Code-Skills, einer pro auffälligem Videostil, und der genaue Prompt, der jedes Beispiel gemacht hat.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: vier Beispielbilder, ein Neonschild DROP in einem Ring an einer Backsteinwand, eine verregnete Neonstraße bei Nacht, eine Murmelbahn, die Murmeln nach Farbe in vier Gläser sortiert, und ein Leuchtturm im Sturm in Pixelgrafik",
+    "styles": {
+      "title": "Die vier Stile",
+      "sub": "Jeder ist ein kostenloser Skill für Claude Code. Jedes Beispielvideo kam aus einem einzigen Prompt.",
+      "neonRing": {
+        "title": "Neonring",
+        "body": "Für Countdowns und Produkt-Drops: Ein Neonschild an einer Backsteinwand flackert auf und zählt 3, 2, 1 bis DROP herunter."
+      },
+      "neonCity": {
+        "title": "Neonstadt",
+        "body": "Für Kanal-Intros und Trailer: eine langsame Fahrt durch eine verregnete Straße bei Nacht, vorbei an erleuchteten Fenstern und Neonschildern."
+      },
+      "marbleRun": {
+        "title": "Murmelbahn",
+        "body": "Um einen Ablauf zu zeigen: Murmeln in vier Farben rollen hinein und landen nach Farbe sortiert in vier Gläsern, eine Farbe pro Glas."
+      },
+      "pixelStorm": {
+        "title": "Pixelsturm",
+        "body": "Für Games und Retro-Posts: ein Leuchtturm im Sturm in Pixelgrafik, mit Blitzen und einem kleinen Boot auf hohen Wellen."
+      }
+    },
+    "inside": {
+      "title": "Außerdem im PDF",
+      "prompts": {
+        "title": "Die genauen Prompts",
+        "body": "Der Prompt hinter jedem Beispiel, fertig zum Einfügen. Tausch nur das Thema gegen deins aus."
+      },
+      "download": {
+        "title": "Alle vier Skills in einem Download",
+        "body": "Ein Link, um alle vier Skills herunterzuladen. Sie stehen unter MIT- oder Apache-2.0-Lizenz und nennen ihre Autoren."
+      },
+      "install": {
+        "title": "In drei Schritten installiert",
+        "body": "So fügst du sie in drei Schritten zu Claude Code hinzu."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Sechs Seiten: die vier Stile, der Prompt hinter jedem Beispiel, der Download-Link und die drei Installationsschritte. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "skills": {
     "metaTitle": "Claude-Code-Skills und kostenlose Guides",
     "metaDescription": "Claude-Code-Skills aus den fadaeixlii-Videos: gemalte Videos, Erklärfilme, Website-Relaunches, 3D-Reisekarten und mehr. Kostenlose PDFs zum Download, bezahlte Skills für eine einmalige Zahlung.",
