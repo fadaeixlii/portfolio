@@ -212,7 +212,7 @@
     "line1": "Datenschutz",
     "line2": "Erklärung",
     "subheading": "Was diese Website erfasst, wozu, und wer es sonst noch sieht.",
-    "updated": "Zuletzt aktualisiert: <date>28. November 2026</date>",
+    "updated": "Zuletzt aktualisiert: <date>2. Dezember 2026</date>",
     "who": {
       "title": "Wer diese Website betreibt",
       "body": "Mohammad M. Khani mit Sitz in Athen, Griechenland, betreibt diese Website und ist für die hier beschriebenen Daten verantwortlich. Bei Fragen zu Ihren Daten schreiben Sie an <link>{email}</link>."
@@ -242,14 +242,14 @@
     "shop": {
       "title": "Wenn du einen Skill kaufst",
       "stored": "Ein begonnener Kauf speichert eine Bestellung in derselben Datenbank: das Produkt, das gewählte Netzwerk und den Token, den Betrag, die Empfangsadresse, die Uhrzeit und deine IP-Adresse. Die IP-Adresse begrenzt Bestellungen und Zahlungsprüfungen pro Tag. Wenn du einen Transaktions-Hash einfügst, wird er mit der Bestellung gespeichert, zusammen mit einer verschlüsselten (gehashten) Kopie deines Download-Links.",
-      "visits": "Das Öffnen einer Skill-Seite zählt einen Besuch in derselben Datenbank: ein verschlüsselter (gehashter) Besucher-Code aus deiner IP-Adresse, der sich jeden Tag ändert (die IP-Adresse selbst wird für einen Besuch nicht gespeichert), der Name der Website, von der du kommst, etwa instagram.com, die Sprache der Seite und die Uhrzeit. Ein Tipp auf den WhatsApp-Button wird genauso gezählt. Mohammad bekommt über Resend eine E-Mail, wenn jemand die Seite öffnet, auf WhatsApp tippt, ein kostenloses PDF anfordert oder eine Bestellung beginnt, mit diesen Zahlen und nichts, das dich benennt.",
+      "visits": "Das Öffnen einer Skill-Seite zählt einen Besuch in derselben Datenbank: ein verschlüsselter (gehashter) Besucher-Code aus deiner IP-Adresse, der sich jeden Tag ändert (die IP-Adresse selbst wird für einen Besuch nicht gespeichert), der Name der Website, von der du kommst, etwa instagram.com, die Sprache der Seite und die Uhrzeit. Ein Tipp auf den WhatsApp-Button wird genauso gezählt. Mohammad bekommt über Resend eine E-Mail, wenn jemand eine Bestellung beginnt, und einmal am Tag eine Zusammenfassung dieser Zahlen, mit nichts, das dich benennt.",
       "chain": "Um die Zahlung zu prüfen, sucht der Server die Transaktion auf einem öffentlichen Ethereum-Knoten (PublicNode) oder Tron-Knoten (TronGrid). Die Überweisung selbst, samt der Wallet, von der du bezahlt hast, ist auf der Blockchain ohnehin öffentlich. Mohammad bekommt die Bestellung und den Transaktions-Hash per E-Mail über Resend.",
       "whatsapp": "Wenn du stattdessen über WhatsApp schreibst, verarbeitet WhatsApp dieses Gespräch nach eigenen Bedingungen."
     },
     "freePdf": {
       "title": "Wenn du ein kostenloses PDF anforderst",
-      "stored": "Das Formular auf der Seite eines kostenlosen PDFs speichert deine E-Mail-Adresse, das Produkt, die Sprache der Seite und die Uhrzeit in derselben Datenbank. Die Anfrage wird außerdem mit demselben täglichen Besucher-Code wie ein Besuch gezählt, um jeden Besucher auf fünf Anfragen am Tag zu begrenzen; die IP-Adresse selbst wird nicht gespeichert.",
-      "use": "Deine E-Mail-Adresse wird für zwei Dinge genutzt: um dir das PDF über Resend zu schicken und um dir ab und zu von einem neuen kostenlosen Skill zu erzählen. Wer das PDF anfordert, kommt auf diese Liste, wie das Formular sagt. Mohammad bekommt eine E-Mail, wenn jemand Neues anfragt, mit Zahlen und nichts, das dich benennt.",
+      "stored": "Das Formular auf der Seite eines kostenlosen PDFs speichert deine E-Mail-Adresse, das Produkt, die Sprache der Seite und die Uhrzeit in derselben Datenbank. Die Anfrage wird außerdem mit demselben täglichen Besucher-Code wie ein Besuch gezählt, um jeden Besucher auf drei Anfragen pro Stunde und fünf am Tag zu begrenzen; die IP-Adresse selbst wird nicht gespeichert. Jedes verschickte PDF wird mit der Uhrzeit protokolliert, um zu begrenzen, wie viele eine Adresse am Tag bekommt.",
+      "use": "Deine E-Mail-Adresse wird für zwei Dinge genutzt: um dir das PDF über Resend zu schicken und um dir ab und zu von einem neuen kostenlosen Skill zu erzählen. Wer das PDF anfordert, kommt auf diese Liste, wie das Formular sagt. Mohammad bekommt einmal am Tag eine Zusammenfassung mit Zahlen und nichts, das dich benennt.",
       "unsubscribe": "Jede E-Mail hat einen Abmeldelink. Er nimmt deine Adresse sofort von der Liste, für jedes PDF, das du angefordert hast. Du kannst auch an <link>{email}</link> schreiben. Wer wieder ein kostenloses PDF anfordert, ist wieder auf der Liste.",
       "kept": "Deine Adresse bleibt auf der Liste, bis du dich abmeldest. Danach bleibt sie als abgemeldet gespeichert, damit du keine E-Mails mehr bekommst. Soll sie ganz gelöscht werden, genügt eine E-Mail."
     },
@@ -1170,6 +1170,7 @@
   "freePdf": {
     "label": "Deine E-Mail-Adresse",
     "submit": "PDF per E-Mail senden",
+    "honeypot": "Website",
     "notice": "Du bekommst das PDF per E-Mail und ab und zu eine E-Mail, wenn ein neuer kostenloser Skill erscheint. Abmelden geht jederzeit (<privacy>Datenschutzerklärung</privacy>).",
     "sent": "Gesendet. Das PDF ist auf dem Weg in dein Postfach.",
     "sentHint": "Nicht im Posteingang? Schau unter Werbung oder Spam nach.",

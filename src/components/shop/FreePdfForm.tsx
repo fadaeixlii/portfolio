@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState, type FormEvent } from "react";
+import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/primitives/Button";
 import { Field } from "@/components/primitives/Field";
@@ -25,10 +25,19 @@ export function FreePdfForm({ productId }: { productId: FreeProductId }) {
   const [status, setStatus] = useState<"idle" | "loading" | "sent">("idle");
   const [invalid, setInvalid] = useState(false);
   const [notice, setNotice] = useState<Notice | null>(null);
+  const honeypotId = useId();
+  // When the form was drawn: the route ignores a post that comes back sooner
+  // than a person could fill it in.
+  const renderedAt = useRef<number | undefined>(undefined);
+  useEffect(() => {
+    renderedAt.current = Date.now();
+  }, []);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const input = event.currentTarget.elements.namedItem("email") as HTMLInputElement;
+    const fields = event.currentTarget.elements;
+    const input = fields.namedItem("email") as HTMLInputElement;
+    const website = (fields.namedItem("website") as HTMLInputElement).value;
     setNotice(null);
     setInvalid(!input.checkValidity());
     if (!input.checkValidity()) return;
@@ -38,7 +47,13 @@ export function FreePdfForm({ productId }: { productId: FreeProductId }) {
       const res = await fetch("/api/shop/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ productId, email: input.value, locale }),
+        body: JSON.stringify({
+          productId,
+          email: input.value,
+          locale,
+          formRenderedAt: renderedAt.current,
+          website: website || undefined,
+        }),
       });
       if (res.ok) {
         setStatus("sent");
@@ -77,6 +92,14 @@ export function FreePdfForm({ productId }: { productId: FreeProductId }) {
         required
         error={invalid ? t("errors.invalid") : undefined}
       />
+      {/* Honeypot: hidden from sight, from screen readers and from the tab
+          order, so only a bot that fills every field reaches it. "website",
+          not "company": browser autofill fills a company field from the
+          visitor's address card, and the route would drop a real person. */}
+      <div className="sr-only" aria-hidden="true">
+        <label htmlFor={honeypotId}>{t("honeypot")}</label>
+        <input id={honeypotId} name="website" type="text" tabIndex={-1} autoComplete="off" />
+      </div>
       <div className="flex flex-wrap items-center gap-[var(--space-4)]">
         <Button type="submit" loading={status === "loading"} aria-describedby={noticeId}>
           {t("submit")}

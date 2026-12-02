@@ -1,7 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
 // Pure branching on a mocked database — no network, no real Resend call.
-// Covers: honeypot -> 200 without an insert, rate limit -> 429, a count
+// Covers: honeypot or a post under two seconds -> 200 without an insert,
+// rate limit -> 429, a count
 // query that errors -> 503 (the limiter must fail closed), and an insert
 // failure -> 500. Mirrors tests/unit/book-route.test.ts.
 
@@ -37,6 +38,8 @@ function contactRequest(overrides: Record<string, unknown> = {}) {
       email: "ada@example.com",
       message: "This message is well past the twenty character floor.",
       locale: "en",
+      // Ten seconds on the page: a person, for the minimum-time check.
+      formRenderedAt: Date.now() - 10_000,
       ...overrides,
     }),
   });
@@ -56,6 +59,18 @@ describe("POST /api/contact", () => {
 
     expect(res.status).toBe(200);
     await expect(res.json()).resolves.toEqual({ ok: true });
+    expect(queries).toHaveLength(0);
+    expect(sendContactEmailMock).not.toHaveBeenCalled();
+  });
+
+  it("drops a post under two seconds, or with no render time, with 200 and never inserts", async () => {
+    const { POST } = await import("@/app/api/contact/route");
+
+    for (const formRenderedAt of [Date.now() - 500, undefined]) {
+      const res = await POST(contactRequest({ formRenderedAt }));
+      expect(res.status).toBe(200);
+      await expect(res.json()).resolves.toEqual({ ok: true });
+    }
     expect(queries).toHaveLength(0);
     expect(sendContactEmailMock).not.toHaveBeenCalled();
   });

@@ -56,8 +56,10 @@ Nothing else — every app secret lives on the VPS.
 | `SESSION_SECRET` | signs the admin cookie |
 | `ADMIN_EMAILS` / `ADMIN_PASSWORD_HASH` | the one admin login (`pnpm admin:hash`) |
 | `BOOKING_TOKEN_SECRET` | HMAC for cancel links. Changing it breaks every link already emailed |
-| `RESEND_API_KEY` / `CONTACT_TO_EMAIL` / `CONTACT_FROM_EMAIL` | contact, booking and free-PDF email. `CONTACT_FROM_EMAIL` must be on a domain verified in Resend (an `@fadaeixlii.dev` address): the `onboarding@resend.dev` fallback only delivers to the Resend account owner |
-| `SHOP_NOTIFY_EMAIL` | optional inbox for shop alerts; falls back to `CONTACT_TO_EMAIL` |
+| `RESEND_API_KEY` / `CONTACT_TO_EMAIL` / `CONTACT_FROM_EMAIL` | contact, booking, free-PDF and daily summary email. `CONTACT_FROM_EMAIL` must be on a domain verified in Resend (an `@fadaeixlii.dev` address): the `onboarding@resend.dev` fallback only delivers to the Resend account owner |
+| `SHOP_NOTIFY_EMAIL` | optional inbox for order and sale alerts and the daily summary; falls back to `CONTACT_TO_EMAIL` |
+| `DIGEST_TIMEZONE` / `DIGEST_HOUR` | optional: when the daily summary goes out. Default `Asia/Tehran` and `9` (09:00). An unknown zone or an hour outside 0-23 falls back to the default |
+| `DIGEST_ENABLED` | optional: `0` turns the daily summary off, `1` turns it on outside production. Unset, it runs whenever `NODE_ENV=production` and `RESEND_API_KEY` is set, which is the case in the container |
 | `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` / `GOOGLE_REFRESH_TOKEN` / `GOOGLE_CALENDAR_ID` | booking calendar |
 
 `DATABASE_URL` is not in the file; `compose.yaml` builds it from the `POSTGRES_*` values.
@@ -66,6 +68,48 @@ Shop files live in `~/portfolio/shop/` on the VPS, never in git, mounted read-on
 
 Only `NEXT_PUBLIC_SITE_URL` is a build `ARG`. Everything else is read at runtime, so changing
 a value needs `docker compose up -d` in `~/portfolio`, not a rebuild.
+
+## Emails to the owner
+
+Immediate, one email per event:
+
+- **Sold**: a crypto payment verified (`/api/shop/verify`).
+- **Crypto order started**: someone asked for the wallet address (`/api/shop/order`).
+- **New contact message** (`/api/contact`) and **new booking** (`/api/book`).
+
+Once a day, in one **daily summary** (`src/lib/email/digest.ts`): per product, distinct
+visitors, WhatsApp taps, free-PDF requests, orders started and sales (count and amount per
+token), the totals, and how many contact messages and bookings came in. Its window runs from
+the last summary to now (the first one looks back 24 hours); a quiet day still gets one,
+saying nothing happened. Visits, WhatsApp taps and free-PDF requests never email on their
+own: they are only rows in `shop_events`.
+
+`src/instrumentation.ts` starts a check every 5 minutes when the server boots, and logs
+`digest: daily at 9:00 Asia/Tehran, checked every 5 minutes` once. From `DIGEST_HOUR` local
+time on, the first check claims the day with an insert into `digest_runs`, so a restart or a
+second container never sends twice. A failed send deletes the claim and the next check
+retries; a server that was down at nine sends at its first check after it comes back that
+day. To see what went out: `select * from digest_runs order by day desc limit 7;` (a row
+with `sent_at` null was claimed and is being sent, or its send crashed mid-way; the next
+day's summary covers the gap).
+
+## Free-PDF form limits
+
+The form emails a PDF to whatever address is typed in, so it is fenced (all numbers in
+`SHOP_RULES`, `src/content/shop.ts`):
+
+| Check | Limit | Answer |
+|---|---|---|
+| hidden `website` field filled, or posted under `minFormSeconds` (2 s) after the page drew the form | | `{ ok: true }`, nothing stored or sent |
+| requests per visitor | 3 an hour, 5 a day | 429 |
+| PDF emails to one address, all products | 3 per 24 h | `{ ok: true }`, nothing sent |
+| PDF emails from the whole site | 60 per 24 h | 503 "try later" |
+| same address and product | once per 10 min | `{ ok: true }`, nothing sent |
+
+Every PDF email that goes out is a row in `shop_pdf_emails`, which is what the two email
+caps count. Resend's free plan sends 100 a day: 60 for PDFs leaves 40 for sales, orders,
+contact messages, bookings and the summary. The contact form has the same honeypot and
+2-second check.
 
 ## Reading logs
 

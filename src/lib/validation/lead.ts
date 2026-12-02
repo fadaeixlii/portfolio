@@ -9,4 +9,9 @@ export const leadSchema = z.object({
   productId: z.enum(FREE_PRODUCT_IDS as [FreeProductId, ...FreeProductId[]]),
   email: z.string().trim().toLowerCase().max(254).email(),
   locale: z.enum(locales),
+  /** Epoch ms when the form was drawn, for the minimum-time check. Optional
+   *  so a post without it reaches the route's silent drop, not a 400. */
+  formRenderedAt: z.number().optional(),
+  /** Honeypot. Optional and unbounded below for the same reason. */
+  website: z.string().max(200).optional(),
 });

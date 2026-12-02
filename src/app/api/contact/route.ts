@@ -3,6 +3,7 @@ import { contactSchema } from "@/lib/validation/contact";
 import { sql } from "@/lib/db";
 import { sendContactEmail } from "@/lib/email/contact";
 import { clientIp } from "@/lib/http/client-ip";
+import { looksLikeBot } from "@/lib/http/form-bot";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +11,8 @@ export const dynamic = "force-dynamic";
  *  in spirit — a single rule for a single route doesn't earn its own config
  *  module. */
 const MAX_MESSAGES_PER_IP_PER_DAY = 5;
+/** Sooner than this after the form was drawn is a bot, like the free-PDF form. */
+const MIN_FORM_SECONDS = 2;
 
 export async function POST(request: Request) {
   const json: unknown = await request.json().catch(() => null);
@@ -18,8 +21,8 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "invalid" }, { status: 400 });
   }
   const input = parsed.data;
-  if (input.company) {
-    // Honeypot tripped. Answer 200 so a bot learns nothing.
+  if (looksLikeBot(input.company, input.formRenderedAt, MIN_FORM_SECONDS)) {
+    // Honeypot tripped or posted too fast. Answer 200 so a bot learns nothing.
     return NextResponse.json({ ok: true });
   }
 

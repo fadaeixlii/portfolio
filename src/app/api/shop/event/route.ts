@@ -1,7 +1,6 @@
 import { after } from "next/server";
 import { z } from "zod";
 import { sql } from "@/lib/db";
-import { sendShopAlertEmail } from "@/lib/email/shop";
 import { isBot } from "@/lib/shop/bot";
 import { dailyVisitor } from "@/lib/shop/visitor";
 import { SHOP_PRODUCTS, SHOP_RULES, type ProductId } from "@/content/shop";
@@ -24,9 +23,9 @@ const eventSchema = z.object({
 
 /**
  * Counts a visit to a shop page or a tap on its WhatsApp button (a
- * sendBeacon from the page) and emails the owner on the first of each kind
- * per visitor per day, up to a daily cap that keeps Resend's free quota for
- * sale emails. Always answers 204: the beacon never reads the response.
+ * sendBeacon from the page), for the owner's daily summary email
+ * (src/lib/email/digest.ts). Sends no email itself. Always answers 204: the
+ * beacon never reads the response.
  */
 export async function POST(request: Request) {
   const ok = new Response(null, { status: 204 });
@@ -47,20 +46,13 @@ export async function POST(request: Request) {
 
   after(async () => {
     try {
-      const [seen] = await sql<{ rows: number; same: number; emailed: number }[]>`
-        select
-          (select count(*)::int from shop_events
-            where visitor = ${visitor} and created_at > now() - interval '24 hours') as rows,
-          (select count(*)::int from shop_events
-            where visitor = ${visitor} and kind = ${input.kind}
-              and created_at > now() - interval '24 hours') as same,
-          (select count(*)::int from shop_events
-            where emailed and created_at > now() - interval '24 hours') as emailed
+      const [seen] = await sql<{ rows: number }[]>`
+        select count(*)::int as rows from shop_events
+        where visitor = ${visitor} and created_at > now() - interval '24 hours'
       `;
       // One person reloading all day must not grow the table without end.
       if (seen.rows >= SHOP_RULES.maxEventsPerVisitorPerDay) return;
 
-      const email = seen.same === 0 && seen.emailed < SHOP_RULES.maxAlertEmailsPerDay;
       await sql`
         insert into shop_events ${sql({
           kind: input.kind,
@@ -68,16 +60,8 @@ export async function POST(request: Request) {
           visitor,
           referrer: input.referrer || null,
           locale: input.locale ?? null,
-          emailed: email,
         })}
       `;
-      if (!email) return;
-
-      await sendShopAlertEmail(
-        input.kind === "visit"
-          ? { kind: "visit", productId: input.productId, referrer: input.referrer || null, locale: input.locale ?? null }
-          : { kind: input.kind, productId: input.productId },
-      );
     } catch (error) {
       console.error("shop event failed", input.kind, error);
     }
