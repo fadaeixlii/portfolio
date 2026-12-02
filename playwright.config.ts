@@ -20,6 +20,9 @@ export default defineConfig({
     // be listening on this port — a dev server left on 3000 can no longer
     // be silently adopted as the build under test.
     command: "pnpm build && pnpm exec next start -p 3100",
+    // `next start` is production, and .env.local may hold a real Resend key:
+    // without this the server under test could email the owner his summary.
+    env: { DIGEST_ENABLED: "0" },
     url: "http://localhost:3100/en",
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,

@@ -212,7 +212,7 @@
     "line1": "Privacy",
     "line2": "Beleid",
     "subheading": "Wat deze site verzamelt, waarom, en wie het nog meer ziet.",
-    "updated": "Laatst bijgewerkt: <date>28 november 2026</date>",
+    "updated": "Laatst bijgewerkt: <date>2 december 2026</date>",
     "who": {
       "title": "Wie deze site beheert",
       "body": "Mohammad M. Khani, gevestigd in Athene, Griekenland, beheert deze site en is verantwoordelijk voor de gegevens die hier worden beschreven. Voor alles over je gegevens: mail <link>{email}</link>."
@@ -242,14 +242,14 @@
     "shop": {
       "title": "Als je een skill koopt",
       "stored": "Een gestarte aankoop slaat een bestelling op in dezelfde database: het product, het gekozen netwerk en de token, het bedrag, het ontvangstadres, het tijdstip en je IP-adres. Het IP-adres beperkt bestellingen en betalingscontroles per dag. Als je een transactiehash plakt, wordt die bij de bestelling opgeslagen, samen met een versleutelde (gehashte) kopie van je downloadlink.",
-      "visits": "Een skill-pagina openen telt één bezoek in dezelfde database: een versleutelde (gehashte) bezoekerscode op basis van je IP-adres die elke dag verandert (het IP-adres zelf wordt voor een bezoek niet opgeslagen), de naam van de site waar je vandaan komt, zoals instagram.com, de taal van de pagina en het tijdstip. Een tik op de WhatsApp-knop wordt op dezelfde manier geteld. Mohammad krijgt via Resend een e-mail als iemand de pagina opent, op WhatsApp tikt, een gratis pdf aanvraagt of een bestelling start, met deze aantallen en niets dat jou noemt.",
+      "visits": "Een skill-pagina openen telt één bezoek in dezelfde database: een versleutelde (gehashte) bezoekerscode op basis van je IP-adres die elke dag verandert (het IP-adres zelf wordt voor een bezoek niet opgeslagen), de naam van de site waar je vandaan komt, zoals instagram.com, de taal van de pagina en het tijdstip. Een tik op de WhatsApp-knop wordt op dezelfde manier geteld. Mohammad krijgt via Resend een e-mail als iemand een bestelling start, en één keer per dag een overzicht van deze aantallen, met niets dat jou noemt.",
       "chain": "Om de betaling te controleren zoekt de server de transactie op bij een openbare Ethereum-node (PublicNode) of Tron-node (TronGrid). De overboeking zelf, inclusief de wallet waarmee je betaalde, is toch al openbaar op de blockchain. Mohammad krijgt de bestelling en de transactiehash per e-mail via Resend.",
       "whatsapp": "Als je in plaats daarvan via WhatsApp een bericht stuurt, verwerkt WhatsApp dat gesprek onder zijn eigen voorwaarden."
     },
     "freePdf": {
       "title": "Als je een gratis pdf aanvraagt",
-      "stored": "Het formulier op de pagina van een gratis pdf slaat je e-mailadres, het product, de taal van de pagina en het tijdstip op in dezelfde database. De aanvraag wordt ook geteld met dezelfde dagelijkse bezoekerscode als een bezoek, om elke bezoeker te beperken tot vijf aanvragen per dag; het IP-adres zelf wordt niet opgeslagen.",
-      "use": "Je e-mailadres wordt voor twee dingen gebruikt: om je de pdf via Resend te sturen, en om je af en toe te laten weten dat er een nieuwe gratis skill is. Wie de pdf aanvraagt, komt op die lijst, zoals het formulier zegt. Mohammad krijgt een e-mail als iemand nieuw een aanvraag doet, met aantallen en niets dat jou noemt.",
+      "stored": "Het formulier op de pagina van een gratis pdf slaat je e-mailadres, het product, de taal van de pagina en het tijdstip op in dezelfde database. De aanvraag wordt ook geteld met dezelfde dagelijkse bezoekerscode als een bezoek, om elke bezoeker te beperken tot drie aanvragen per uur en vijf per dag; het IP-adres zelf wordt niet opgeslagen. Elke verstuurde pdf wordt met het tijdstip vastgelegd, om te beperken hoeveel één adres per dag krijgt.",
+      "use": "Je e-mailadres wordt voor twee dingen gebruikt: om je de pdf via Resend te sturen, en om je af en toe te laten weten dat er een nieuwe gratis skill is. Wie de pdf aanvraagt, komt op die lijst, zoals het formulier zegt. Mohammad krijgt één keer per dag een overzicht met aantallen en niets dat jou noemt.",
       "unsubscribe": "Elke e-mail heeft een afmeldlink. Die haalt je adres meteen van de lijst, voor elke pdf die je hebt aangevraagd. Je kunt ook mailen naar <link>{email}</link>. Vraag je later weer een gratis pdf aan, dan sta je weer op de lijst.",
       "kept": "Je adres blijft op de lijst tot je je afmeldt. Daarna blijft het bewaard, gemarkeerd als afgemeld, zodat je geen e-mails meer krijgt. Wil je het helemaal laten verwijderen, stuur dan een e-mail."
     },
@@ -1170,6 +1170,7 @@
   "freePdf": {
     "label": "Je e-mailadres",
     "submit": "Mail me de pdf",
+    "honeypot": "Website",
     "notice": "Je krijgt de pdf per e-mail, en af en toe een e-mail als er een nieuwe gratis skill uit is. Afmelden kan altijd (<privacy>privacybeleid</privacy>).",
     "sent": "Verstuurd. De pdf is onderweg naar je inbox.",
     "sentHint": "Niet in je inbox? Kijk bij Reclame of Spam.",

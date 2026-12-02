@@ -157,14 +157,24 @@ export const SHOP_RULES = {
   maxVerifiesPerIpPerDay: 30,
   /** Visits + WhatsApp taps one visitor can log per day; reloads past it are ignored. */
   maxEventsPerVisitorPerDay: 20,
-  /** Visit, WhatsApp and free-PDF signup alert emails per day. Resend's free
-   *  plan sends 100 a day, and sale and PDF emails must still get through. */
-  maxAlertEmailsPerDay: 50,
-  /** Free-PDF requests one visitor can make per day, across every product. */
+  /** Free-PDF requests one visitor can make, across every product: the hour
+   *  cap slows a script down, the day cap is the ceiling. Past either: 429. */
+  maxLeadsPerVisitorPerHour: 3,
   maxLeadsPerVisitorPerDay: 5,
   /** The same address and product get the PDF at most once per this many
    *  minutes, so the form cannot be used to flood someone's inbox. */
   leadResendMinutes: 10,
+  /** PDF emails one address gets in 24 hours, across every product. Past it
+   *  the form still answers `{ ok: true }` and sends nothing, so it can
+   *  neither flood an inbox nor tell anyone what it did. */
+  maxPdfEmailsPerAddressPerDay: 3,
+  /** PDF emails the whole site sends in 24 hours. Resend's free plan sends
+   *  100 a day; the other 40 are for sales, orders, contact messages,
+   *  bookings and the daily summary. Past it the form answers "try later". */
+  maxPdfEmailsPerDay: 60,
+  /** A free-PDF form posted sooner than this after the page drew it (or with
+   *  its hidden field filled) is a bot's: `{ ok: true }`, nothing happens. */
+  minFormSeconds: 2,
   maxDownloads: 5,
   downloadDays: 14,
   /** A payment may predate its order by this much (clock skew, or the buyer

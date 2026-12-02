@@ -132,7 +132,7 @@ test("motion tips form: invalid, error and sent, by keyboard, with reduced motio
   await expect(input).not.toHaveAttribute("aria-invalid");
   await expect(input).toHaveValue("Ada@Example.COM");
   // Sent as typed; the route lowercases (tests/unit/shop-lead.test.ts).
-  expect(bodies).toEqual([{ productId: "motion-tips", email: "Ada@Example.COM", locale: "en" }]);
+  expect(bodies).toEqual([{ productId: "motion-tips", email: "Ada@Example.COM", locale: "en", formRenderedAt: expect.any(Number) }]);
 
   await form.getByRole("button", { name: "Email me the PDF" }).press("Enter");
   const sent = page.getByRole("status").filter({ hasText: "The PDF is on its way to your inbox." });
@@ -142,6 +142,79 @@ test("motion tips form: invalid, error and sent, by keyboard, with reduced motio
   await expect(sent).toContainText("Not in your inbox? Check Promotions or Spam.");
   await expect(page.locator("main form")).toHaveCount(1);
   expect(bodies).toHaveLength(2);
+});
+
+// The form's bot fences: a hidden field no person reaches (out of sight, out
+// of the accessibility tree, out of the tab order, never autofilled) and the
+// time the form was drawn, sent with the request for the route's
+// minimum-time check. An empty hidden field is not sent at all.
+test("free PDF form: the honeypot is out of reach and the render time goes with the request", async ({ page }) => {
+  const bodies: Record<string, unknown>[] = [];
+  await page.route("**/api/shop/lead", async (route) => {
+    bodies.push(route.request().postDataJSON());
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/en/skills/bold-styles");
+  const form = page.locator("main form").first();
+  const honeypot = form.locator('input[name="website"]');
+  await expect(honeypot).toHaveAttribute("tabindex", "-1");
+  await expect(honeypot).toHaveAttribute("autocomplete", "off");
+  await expect(form.locator('[aria-hidden="true"]').locator('input[name="website"]')).toHaveCount(1);
+  await expect(form.getByRole("textbox")).toHaveCount(1);
+
+  const email = form.getByRole("textbox", { name: "Your email" });
+  await email.fill("ada@example.com");
+  // Tab goes from the address straight to the button, past the honeypot.
+  await email.press("Tab");
+  await expect(form.getByRole("button", { name: "Email me the PDF" })).toBeFocused();
+  const before = Date.now();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
+
+  expect(bodies).toHaveLength(1);
+  expect(bodies[0]).not.toHaveProperty("website");
+  expect(bodies[0].formRenderedAt).toBeLessThanOrEqual(before);
+  expect(bodies[0].formRenderedAt).toBeGreaterThan(before - 60_000);
+});
+
+test("free PDF form: a bot that fills the honeypot sends it along", async ({ page }) => {
+  const bodies: Record<string, unknown>[] = [];
+  await page.route("**/api/shop/lead", async (route) => {
+    bodies.push(route.request().postDataJSON());
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/en/skills/bold-styles");
+  const form = page.locator("main form").first();
+  await form.locator('input[name="website"]').fill("https://spam.example", { force: true });
+  await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
+  await form.getByRole("button", { name: "Email me the PDF" }).click();
+  await expect(page.getByRole("status")).toBeVisible();
+  expect(bodies[0]).toMatchObject({ website: "https://spam.example" });
+});
+
+// The real routes, no mock: a bot-shaped post gets the same `{ ok: true }` a
+// person gets, and is dropped before the database is touched (the test
+// server has none, so anything that reached it would answer 503). Only
+// bot-shaped posts here: a real-looking one could send a real email from a
+// machine whose .env.local holds a Resend key and a running database.
+test("lead and contact routes answer a honeypot or a too-fast post with ok and do nothing", async ({ request }) => {
+  const lead = { productId: "bold-styles", email: "ada@example.com", locale: "en" };
+  for (const data of [
+    { ...lead, website: "https://spam.example", formRenderedAt: Date.now() - 60_000 },
+    { ...lead, formRenderedAt: Date.now() },
+    lead,
+  ]) {
+    const res = await request.post("/api/shop/lead", { data });
+    expect(res.status()).toBe(200);
+    expect(await res.json()).toEqual({ ok: true });
+  }
+
+  const message = { name: "Ada Lovelace", email: "ada@example.com", message: "Long enough to pass the twenty character floor.", locale: "en" };
+  for (const data of [{ ...message, company: "bots-r-us", formRenderedAt: Date.now() - 60_000 }, { ...message, formRenderedAt: Date.now() }, message]) {
+    const res = await request.post("/api/contact", { data });
+    expect(res.status()).toBe(200);
+    expect(await res.json()).toEqual({ ok: true });
+  }
 });
 
 // Where the unsubscribe link lands: a plain confirmation, kept out of search.
@@ -194,7 +267,7 @@ test("ai video editor form asks for its own product", async ({ page }) => {
   await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
   await form.getByRole("button", { name: "Email me the PDF" }).click();
   await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
-  expect(bodies).toEqual([{ productId: "ai-video-editor", email: "ada@example.com", locale: "en" }]);
+  expect(bodies).toEqual([{ productId: "ai-video-editor", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
 });
 
 test("sitemap lists the ai video editor page in every locale", async ({ request }) => {
@@ -241,7 +314,7 @@ test("showreel prompts form asks for its own product", async ({ page }) => {
   await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
   await form.getByRole("button", { name: "Email me the PDF" }).click();
   await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
-  expect(bodies).toEqual([{ productId: "showreel-prompts", email: "ada@example.com", locale: "en" }]);
+  expect(bodies).toEqual([{ productId: "showreel-prompts", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
 });
 
 test("sitemap lists the showreel prompts page and it answers in every locale", async ({ request }) => {
@@ -296,7 +369,7 @@ test("video styles form asks for its own product", async ({ page }) => {
   await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
   await form.getByRole("button", { name: "Email me the PDF" }).click();
   await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
-  expect(bodies).toEqual([{ productId: "video-styles", email: "ada@example.com", locale: "en" }]);
+  expect(bodies).toEqual([{ productId: "video-styles", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
 });
 
 test("sitemap lists the video styles page and it answers in every locale", async ({ request }) => {
@@ -350,7 +423,7 @@ test("bold styles form asks for its own product", async ({ page }) => {
   await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
   await form.getByRole("button", { name: "Email me the PDF" }).click();
   await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
-  expect(bodies).toEqual([{ productId: "bold-styles", email: "ada@example.com", locale: "en" }]);
+  expect(bodies).toEqual([{ productId: "bold-styles", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
 });
 
 test("sitemap lists the bold styles page and it answers in every locale", async ({ request }) => {

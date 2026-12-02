@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AnimatePresence, motion } from "motion/react";
@@ -26,6 +26,11 @@ export function ContactForm() {
   const safe = useMotionSafe();
   const [status, setStatus] = useState<Status>("idle");
   const [notice, setNotice] = useState<Notice>(null);
+  // When the form was drawn, for the route's minimum-time-on-page check.
+  const renderedAt = useRef<number | undefined>(undefined);
+  useEffect(() => {
+    renderedAt.current = Date.now();
+  }, []);
 
   const {
     register,
@@ -43,7 +48,7 @@ export function ContactForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...values, locale }),
+        body: JSON.stringify({ ...values, locale, formRenderedAt: renderedAt.current }),
       });
 
       if (res.status === 429) {
@@ -81,7 +86,8 @@ export function ContactForm() {
         ) : (
           <motion.form
             key="form"
-            onSubmit={handleSubmit(onSubmit)}
+            // handleSubmit runs at submit time, not in render: onSubmit reads a ref.
+            onSubmit={(event) => handleSubmit(onSubmit)(event)}
             noValidate
             initial={safe ? { opacity: 0, y: 8 } : { opacity: 0 }}
             animate={{ opacity: 1, y: 0 }}

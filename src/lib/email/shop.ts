@@ -23,11 +23,10 @@ export type ShopSaleEmailInput = {
   txHash: string;
 };
 
-export type ShopAlert =
-  | { kind: "visit"; productId: ProductId; referrer: string | null; locale: string | null }
-  | { kind: "whatsapp"; productId: ProductId }
-  | { kind: "signup"; productId: ProductId }
-  | { kind: "order"; productId: ProductId; chain: "eth" | "tron"; token: string; amount: string };
+/** The one shop event that still emails the owner at once. Visits, WhatsApp
+ *  taps and free-PDF requests are counted in the daily summary instead
+ *  (src/lib/email/digest.ts). */
+export type ShopAlert = { kind: "order"; productId: ProductId; chain: "eth" | "tron"; token: string; amount: string };
 
 const EXPLORER = {
   eth: "https://etherscan.io/tx/",
@@ -36,12 +35,13 @@ const EXPLORER = {
 
 const CHAIN_NAME = { eth: "Ethereum", tron: "Tron" };
 
-/** Shop alerts may go to their own inbox; otherwise the contact inbox. */
-function ownerEmail(): string | undefined {
+/** Shop alerts and the daily summary may go to their own inbox; otherwise
+ *  the contact inbox. */
+export function ownerEmail(): string | undefined {
   return process.env.SHOP_NOTIFY_EMAIL || process.env.CONTACT_TO_EMAIL;
 }
 
-function fromEmail(): string {
+export function fromEmail(): string {
   return process.env.CONTACT_FROM_EMAIL ?? "Portfolio <onboarding@resend.dev>";
 }
 
@@ -93,9 +93,8 @@ async function last24h(productId: string): Promise<string> {
 }
 
 /**
- * Tells the owner someone opened a shop page, tapped WhatsApp, asked for a
- * free PDF or started a crypto order. Never throws: it runs after the
- * response, and a lost alert must not break the page or the checkout.
+ * Tells the owner someone started a crypto order. Never throws: it runs
+ * after the response, and a lost alert must not break the checkout.
  */
 export async function sendShopAlertEmail(alert: ShopAlert): Promise<void> {
   try {
@@ -103,30 +102,15 @@ export async function sendShopAlertEmail(alert: ShopAlert): Promise<void> {
     if (!to) return;
 
     const name = productName(alert.productId);
-    let subject: string;
-    let body: string;
-    if (alert.kind === "visit") {
-      subject = `${name}: someone opened the page`;
-      body =
-        `<ul><li>Came from: ${escapeHtml(alert.referrer ?? "direct or the Instagram app")}</li>` +
-        `<li>Page language: ${escapeHtml(alert.locale ?? "unknown")}</li></ul>`;
-    } else if (alert.kind === "whatsapp") {
-      subject = `${name}: someone tapped WhatsApp`;
-      body = "<p>They may message you on WhatsApp in a moment.</p>";
-    } else if (alert.kind === "signup") {
-      // No address here, like every other alert: the list is in /admin.
-      subject = `${name}: someone asked for the free PDF`;
-      body = "<p>A new address is on the list. The full list is a CSV in /admin.</p>";
-    } else {
-      subject = `${name}: crypto order started (${alert.amount} ${alert.token} on ${CHAIN_NAME[alert.chain]})`;
-      body = "<p>They have the wallet address now. Another email comes if the payment is verified.</p>";
-    }
-
     await sendResendEmail({
       from: fromEmail(),
       to,
-      subject: escapeHtml(subject),
-      html: body + (await last24h(alert.productId)),
+      subject: escapeHtml(
+        `${name}: crypto order started (${alert.amount} ${alert.token} on ${CHAIN_NAME[alert.chain]})`,
+      ),
+      html:
+        "<p>They have the wallet address now. Another email comes if the payment is verified.</p>" +
+        (await last24h(alert.productId)),
     });
   } catch (error) {
     console.error("shop alert email failed", alert.kind, error);

@@ -105,16 +105,15 @@ describe("sendFreePdfEmail", () => {
   });
 });
 
-describe("sendShopAlertEmail signup", () => {
-  it("tells the owner a new address asked, without naming it", async () => {
+describe("sendShopAlertEmail", () => {
+  it("still tells the owner at once when a crypto order starts, from CONTACT_FROM_EMAIL", async () => {
     const { sendShopAlertEmail } = await import("@/lib/email/shop");
-    await sendShopAlertEmail({ kind: "signup", productId: "motion-tips" });
+    await sendShopAlertEmail({ kind: "order", productId: "ink-motion", chain: "tron", token: "USDT", amount: "6" });
     const [mail] = sent;
     expect(mail.to).toBe("owner@example.com");
-    // Owner alerts keep CONTACT_FROM_EMAIL as it is, and never had the header.
     expect(mail.from).toBe("Fadaei XLII <hello@fadaeixlii.dev>");
     expect(JSON.stringify(mail)).not.toMatch(/list-unsubscribe/i);
-    expect(mail.subject).toBe("4 Motion Tips for Claude Videos: someone asked for the free PDF");
+    expect(mail.subject).toBe("Ink Motion: crypto order started (6 USDT on Tron)");
     expect(mail.html).toContain("New emails for the free PDF: 1");
   });
 });
