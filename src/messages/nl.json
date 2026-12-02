@@ -1107,6 +1107,54 @@
       "sub": "Zes pagina's: de vier stijlen, de prompt achter elk voorbeeld, de downloadlink en de drie installatiestappen. Gratis, direct in je inbox."
     }
   },
+  "boldStyles": {
+    "metaTitle": "4 Bold Claude Video Styles: een gratis pdf",
+    "metaDescription": "Vier gratis Claude Code-skills, één per opvallende videostijl (neonring, neonstad, knikkerbaan, pixelstorm), en de precieze prompt achter elk voorbeeld. Een gratis pdf, per e-mail.",
+    "line1": "4 Bold Claude Video Styles",
+    "line2": "Eén prompt per stijl",
+    "sub": "Vier gratis Claude Code-skills, één per opvallende videostijl, en de precieze prompt die elk voorbeeld maakte.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, direct in je inbox.",
+    "coverAlt": "De cover van de reel: vier voorbeeldbeelden, een neonbord DROP in een ring op een bakstenen muur, een regenachtige neonstraat bij nacht, een knikkerbaan die knikkers op kleur in vier potten sorteert en een vuurtoren in een storm in pixelart",
+    "styles": {
+      "title": "De vier stijlen",
+      "sub": "Elke stijl is een gratis skill voor Claude Code. Elke voorbeeldvideo kwam uit één prompt.",
+      "neonRing": {
+        "title": "Neonring",
+        "body": "Voor countdowns en productdrops: een neonbord op een bakstenen muur flikkert aan en telt af van 3, 2, 1 naar DROP."
+      },
+      "neonCity": {
+        "title": "Neonstad",
+        "body": "Voor kanaalintro's en trailers: een langzame tocht door een regenachtige straat bij nacht, langs verlichte ramen en neonborden."
+      },
+      "marbleRun": {
+        "title": "Knikkerbaan",
+        "body": "Om een proces te laten zien: knikkers in vier kleuren rollen erin en komen op kleur gesorteerd terecht in vier potten, één kleur per pot."
+      },
+      "pixelStorm": {
+        "title": "Pixelstorm",
+        "body": "Voor games en retroposts: een vuurtoren in een storm in pixelart, met bliksem en een bootje op hoge golven."
+      }
+    },
+    "inside": {
+      "title": "Ook in de pdf",
+      "prompts": {
+        "title": "De precieze prompts",
+        "body": "De prompt achter elk voorbeeld, klaar om te plakken. Vervang het onderwerp door het jouwe."
+      },
+      "download": {
+        "title": "Alle vier de skills in één download",
+        "body": "Eén link om alle vier de skills te downloaden. Ze hebben een MIT- of Apache-2.0-licentie en noemen hun makers."
+      },
+      "install": {
+        "title": "In drie stappen geïnstalleerd",
+        "body": "Zo voeg je ze in drie stappen toe aan Claude Code."
+      }
+    },
+    "get": {
+      "heading": "De gratis pdf",
+      "sub": "Zes pagina's: de vier stijlen, de prompt achter elk voorbeeld, de downloadlink en de drie installatiestappen. Gratis, direct in je inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code-skills en gratis gidsen",
     "metaDescription": "Claude Code-skills uit de fadaeixlii-video's: geschilderde video's, uitlegfilms, nieuwe websites, 3D-reiskaarten en meer. Gratis pdf's om te downloaden, betaalde skills voor één betaling.",

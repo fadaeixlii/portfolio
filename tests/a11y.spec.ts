@@ -40,6 +40,7 @@ const ROUTES = [
   "/skills/ai-video-editor",
   "/skills/showreel-prompts",
   "/skills/video-styles",
+  "/skills/bold-styles",
   "/unsubscribed",
 ] as const;
 
