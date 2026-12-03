@@ -1155,6 +1155,55 @@
       "sub": "Sechs Seiten: die vier Stile, der Prompt hinter jedem Beispiel, der Download-Link und die drei Installationsschritte. Kostenlos, direkt in dein Postfach."
     }
   },
+  "selfFix": {
+    "metaTitle": "AI that fixes its own setup: ein kostenloses PDF",
+    "metaDescription": "Harness² einfach erklärt: wie ein KI-Agent sein eigenes Setup umschreibt, die Ergebnisse aus dem Paper, eine kostenlose Demo ohne API-Schlüssel und ein Prompt für dieselbe Schleife in Claude Code. Ein kostenloses PDF, per E-Mail.",
+    "line1": "AI that fixes its own setup",
+    "line2": "Harness² einfach erklärt",
+    "sub": "Wie ein KI-Agent sein eigenes Setup umschreibt, und wie du es kostenlos ausprobierst.",
+    "fileNote": "Kostenlos. 3 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Die erste Seite des PDFs: der Titel AI that fixes its own setup auf einem orangen Band, eine kurze Erklärung der Idee und die vier Schritte, wie es funktioniert: die Aufgabe ausführen, ein paar Änderungen testen, vergleichen, behalten und aufschreiben",
+    "steps": {
+      "title": "So funktioniert es",
+      "sub": "Das Modell bleibt gleich. Der Agent schreibt sein Setup um: seine Anweisungen, sein Gedächtnis, seine Tools und Skills.",
+      "run": {
+        "title": "Die Aufgabe ausführen",
+        "body": "Der Agent erledigt die Aufgabe mit dem Setup, das er gerade hat."
+      },
+      "try": {
+        "title": "Änderungen nebeneinander testen",
+        "body": "Er schreibt ein paar Änderungen an seinem eigenen Setup und führt dieselbe Aufgabe mit jeder einmal aus."
+      },
+      "compare": {
+        "title": "Vergleichen",
+        "body": "Niemand gibt ihm die richtige Antwort. Er schaut, was jeder Durchlauf anders gemacht hat."
+      },
+      "keep": {
+        "title": "Den Fix behalten, eine Lektion notieren",
+        "body": "Die Änderung, die funktioniert hat, kommt in sein Setup. Eine kurze Lektion kommt in ein Notizbuch, das er vor der nächsten Aufgabe liest."
+      }
+    },
+    "credit": "Harness² stammt von Google Cloud AI Research und der Northwestern University. Es ist Open Source, unter der Apache-2.0-Lizenz.",
+    "inside": {
+      "title": "Außerdem im PDF",
+      "results": {
+        "title": "Ihre Ergebnisse",
+        "body": "Aus dem Paper: bis zu +11,8 Punkte bei juristischen Aufgaben, mit demselben Modell. Nur das Setup hat sich geändert."
+      },
+      "demo": {
+        "title": "Eine kostenlose Demo, ohne API-Schlüssel",
+        "body": "Ihre lokale Demo läuft mit einem Docker-Befehl. Du siehst die Lektion, die der Agent für sich selbst schreibt."
+      },
+      "prompt": {
+        "title": "Ein Prompt für Claude Code",
+        "body": "Unser Prompt zum Einfügen lässt dieselbe Schleife auf deinem eigenen Setup in Claude Code laufen, nach einer Aufgabe, die schiefgegangen ist."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Drei Seiten: wie Harness² funktioniert, ihre Ergebnisse, die kostenlose Demo und der Prompt für Claude Code. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "skills": {
     "metaTitle": "Claude-Code-Skills und kostenlose Guides",
     "metaDescription": "Claude-Code-Skills aus den fadaeixlii-Videos: gemalte Videos, Erklärfilme, Website-Relaunches, 3D-Reisekarten und mehr. Kostenlose PDFs zum Download, bezahlte Skills für eine einmalige Zahlung.",
