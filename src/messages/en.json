@@ -1155,6 +1155,55 @@
       "sub": "Six pages: the four styles, the prompt behind each example, the download link and the three install steps. Free, sent to your inbox."
     }
   },
+  "selfFix": {
+    "metaTitle": "AI that fixes its own setup: a free PDF",
+    "metaDescription": "Harness² in plain words: how an AI agent rewrites its own setup, the results from the paper, a free demo with no API key and a prompt to run the same loop in Claude Code. A free PDF, sent by email.",
+    "line1": "AI that fixes its own setup",
+    "line2": "Harness² in plain words",
+    "sub": "How an AI agent rewrites its own setup, and how to try it free.",
+    "fileNote": "Free. 3 pages in English, sent to your inbox.",
+    "coverAlt": "The first page of the PDF: the title AI that fixes its own setup on an orange band, a short note on the idea and the four steps of how it works: run the job, try a few changes, compare, keep it and write it down",
+    "steps": {
+      "title": "How it works",
+      "sub": "The model never changes. The agent rewrites its setup: its instructions, memory, tools and skills.",
+      "run": {
+        "title": "Run the job",
+        "body": "The agent does the task with the setup it has now."
+      },
+      "try": {
+        "title": "Try changes side by side",
+        "body": "It writes a few edits to its own setup and runs the same job once with each."
+      },
+      "compare": {
+        "title": "Compare",
+        "body": "Nobody gives it the right answer. It looks at what each run did differently."
+      },
+      "keep": {
+        "title": "Keep the fix, write a lesson",
+        "body": "The edit that worked goes into its setup. A short lesson goes into a notebook it reads before the next job."
+      }
+    },
+    "credit": "Harness² is by Google Cloud AI Research and Northwestern University. It is open source, under the Apache-2.0 licence.",
+    "inside": {
+      "title": "Also in the PDF",
+      "results": {
+        "title": "Their results",
+        "body": "From the paper: up to +11.8 points on legal work, with the same model. Only the setup changed."
+      },
+      "demo": {
+        "title": "A free demo, no API key",
+        "body": "Their local demo runs with one Docker command. You see the lesson the agent writes for itself."
+      },
+      "prompt": {
+        "title": "A prompt for Claude Code",
+        "body": "Our copy-paste prompt runs the same loop on your own setup in Claude Code, after a task it got wrong."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Three pages: how Harness² works, their results, the free demo and the Claude Code prompt. Free, sent to your inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code skills and free guides",
     "metaDescription": "Claude Code skills from the fadaeixlii videos: painted videos, explainer films, website rebuilds, 3D trip maps and more. Free PDFs to download, paid skills for one payment.",

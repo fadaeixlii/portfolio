@@ -112,6 +112,12 @@ export const SHOP_PRODUCTS = {
     pdf: "4-bold-claude-video-styles.pdf",
     poster: "/shop/bold-styles/cover.webp",
   },
+  "self-fix": {
+    name: "AI that fixes its own setup",
+    free: true,
+    pdf: "ai-that-fixes-its-own-setup.pdf",
+    poster: "/shop/self-fix/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

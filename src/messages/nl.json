@@ -1155,6 +1155,55 @@
       "sub": "Zes pagina's: de vier stijlen, de prompt achter elk voorbeeld, de downloadlink en de drie installatiestappen. Gratis, direct in je inbox."
     }
   },
+  "selfFix": {
+    "metaTitle": "AI that fixes its own setup: een gratis pdf",
+    "metaDescription": "Harness² in gewone woorden: hoe een AI-agent zijn eigen setup herschrijft, de resultaten uit de paper, een gratis demo zonder API-sleutel en een prompt om dezelfde lus in Claude Code te draaien. Een gratis pdf, per e-mail.",
+    "line1": "AI that fixes its own setup",
+    "line2": "Harness² in gewone woorden",
+    "sub": "Hoe een AI-agent zijn eigen setup herschrijft, en hoe je het gratis uitprobeert.",
+    "fileNote": "Gratis. 3 pagina's in het Engels, direct in je inbox.",
+    "coverAlt": "De eerste pagina van de pdf: de titel AI that fixes its own setup op een oranje band, een korte uitleg van het idee en de vier stappen van hoe het werkt: de taak uitvoeren, een paar wijzigingen proberen, vergelijken, bewaren en opschrijven",
+    "steps": {
+      "title": "Zo werkt het",
+      "sub": "Het model blijft hetzelfde. De agent herschrijft zijn setup: zijn instructies, geheugen, tools en skills.",
+      "run": {
+        "title": "De taak uitvoeren",
+        "body": "De agent doet de taak met de setup die hij nu heeft."
+      },
+      "try": {
+        "title": "Wijzigingen naast elkaar proberen",
+        "body": "Hij schrijft een paar wijzigingen in zijn eigen setup en voert dezelfde taak met elke wijziging één keer uit."
+      },
+      "compare": {
+        "title": "Vergelijken",
+        "body": "Niemand geeft hem het juiste antwoord. Hij kijkt wat elke run anders deed."
+      },
+      "keep": {
+        "title": "De fix houden, een les opschrijven",
+        "body": "De wijziging die werkte gaat in zijn setup. Een korte les gaat in een notitieboek dat hij leest voor de volgende taak."
+      }
+    },
+    "credit": "Harness² is gemaakt door Google Cloud AI Research en Northwestern University. Het is open source, onder de Apache-2.0-licentie.",
+    "inside": {
+      "title": "Ook in de pdf",
+      "results": {
+        "title": "Hun resultaten",
+        "body": "Uit de paper: tot +11,8 punten op juridisch werk, met hetzelfde model. Alleen de setup veranderde."
+      },
+      "demo": {
+        "title": "Een gratis demo, geen API-sleutel",
+        "body": "Hun lokale demo draait met één Docker-commando. Je ziet de les die de agent voor zichzelf schrijft."
+      },
+      "prompt": {
+        "title": "Een prompt voor Claude Code",
+        "body": "Onze prompt om te plakken draait dezelfde lus op je eigen setup in Claude Code, na een taak die misging."
+      }
+    },
+    "get": {
+      "heading": "De gratis pdf",
+      "sub": "Drie pagina's: hoe Harness² werkt, hun resultaten, de gratis demo en de prompt voor Claude Code. Gratis, direct in je inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code-skills en gratis gidsen",
     "metaDescription": "Claude Code-skills uit de fadaeixlii-video's: geschilderde video's, uitlegfilms, nieuwe websites, 3D-reiskaarten en meer. Gratis pdf's om te downloaden, betaalde skills voor één betaling.",
