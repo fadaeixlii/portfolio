@@ -118,6 +118,12 @@ export const SHOP_PRODUCTS = {
     pdf: "ai-that-fixes-its-own-setup.pdf",
     poster: "/shop/self-fix/cover.webp",
   },
+  "claude-limits": {
+    name: "Claude Limits Guide",
+    free: true,
+    pdf: "claude-limits-token-guide.pdf",
+    poster: "/shop/claude-limits/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

@@ -42,6 +42,7 @@ const ROUTES = [
   "/skills/video-styles",
   "/skills/bold-styles",
   "/skills/self-fix",
+  "/skills/claude-limits",
   "/unsubscribed",
 ] as const;
 

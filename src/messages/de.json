@@ -1204,6 +1204,55 @@
       "sub": "Drei Seiten: wie Harness² funktioniert, ihre Ergebnisse, die kostenlose Demo und der Prompt für Claude Code. Kostenlos, direkt in dein Postfach."
     }
   },
+  "claudeLimits": {
+    "metaTitle": "How I never hit Claude limits: ein kostenloses PDF",
+    "metaDescription": "Zehn Gewohnheiten, mit denen ich im Claude-Plan für 20 Dollar mit Claude Code unter dem 5-Stunden- und dem Wochenlimit bleibe, was jede spart und die Belege dafür. Ein kostenloses PDF, per E-Mail.",
+    "line1": "How I never hit Claude limits",
+    "line2": "Mit dem 20-Dollar-Plan",
+    "sub": "Zehn Gewohnheiten, mit denen ich in Claude Code unter dem 5-Stunden- und dem Wochenlimit bleibe, was jede spart und die Belege dafür.",
+    "fileNote": "Kostenlos. 9 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: on the $20 plan, I never hit limits, über einer Sanduhr und einem hohen Stapel weißer Blätter",
+    "split": {
+      "title": "Wohin meine Nutzung ging",
+      "sub": "Jedes Mal, wenn du Enter drückst, liest Claude den ganzen Chat noch einmal. Das ist meine eigene Nutzung von Claude Code in den letzten 30 Tagen, gewichtet nach API-Preis.",
+      "reread": {
+        "title": "Alte Nachrichten neu lesen: 53 %",
+        "body": "Ein langer Chat wird mit jeder Nachricht teurer. Neue Aufgabe, neuer Chat: Tippe /clear. Bei einer natürlichen Pause tippe /compact."
+      },
+      "subagents": {
+        "title": "Subagents (Helfer-Claudes): 26 %",
+        "body": "Helfer, die dein Hauptmodell kopieren, laufen zu dessen Preis. Schick sie zu einem günstigeren Modell, etwa Haiku."
+      },
+      "answers": {
+        "title": "Antworten von Claude: 18 %",
+        "body": "Eine Zeile in CLAUDE.md, „Answer concisely.“, hat in einem unabhängigen Test 23 % der Tokens gespart."
+      },
+      "breaks": {
+        "title": "Pausen über eine Stunde: 7 %",
+        "body": "Im Abo hält die gespeicherte Kopie des Chats (der Cache) 1 Stunde. Kommst du später zurück, wird der ganze Chat neu gespeichert."
+      }
+    },
+    "mod": "Damit ein ruhender Chat warm bleibt, habe ich <link>Cache Keeper</link> gebaut: eine kostenlose Open-Source-Mod für Claude Code, unter der MIT-Lizenz.",
+    "inside": {
+      "title": "Außerdem im PDF",
+      "leak": {
+        "title": "Das Cache-Leck nach 1 Stunde",
+        "body": "Bei Opus 5.5 und Sonnet 5.5 kostet das erneute Speichern des Chats das 2-Fache des Input-Preises, das Lesen das 0,05-Fache: Eine kalte Rückkehr kostet 40-mal so viel wie ein warmes Lesen. Ein „continue“ nach 10 Stunden Pause hat mich 647.873 Tokens gekostet."
+      },
+      "caveman": {
+        "title": "Was Caveman in Tests zeigte",
+        "body": "In drei unabhängigen Tests kostete es 8 % bis 25 % mehr. Ein paar Tests fanden kleine Ersparnisse. Ich behalte es nur, weil ich kurze Antworten mag."
+      },
+      "checklist": {
+        "title": "Eine Checkliste auf einer Seite",
+        "body": "Für jede Aufgabe, jeden Tag und die einmalige Einrichtung. Dazu acht beliebte Token-Sparer und was unabhängige Tests gefunden haben."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Neun Seiten: zehn Gewohnheiten, das Cache-Leck, die Tests der Token-Sparer und eine Checkliste auf einer Seite. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "skills": {
     "metaTitle": "Claude-Code-Skills und kostenlose Guides",
     "metaDescription": "Claude-Code-Skills aus den fadaeixlii-Videos: gemalte Videos, Erklärfilme, Website-Relaunches, 3D-Reisekarten und mehr. Kostenlose PDFs zum Download, bezahlte Skills für eine einmalige Zahlung.",

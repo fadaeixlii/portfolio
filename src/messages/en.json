@@ -1204,6 +1204,55 @@
       "sub": "Three pages: how Harness² works, their results, the free demo and the Claude Code prompt. Free, sent to your inbox."
     }
   },
+  "claudeLimits": {
+    "metaTitle": "How I never hit Claude limits on the $20 plan: a free PDF",
+    "metaDescription": "Ten habits that keep me under the 5-hour and weekly limits on the $20 Claude plan with Claude Code, what each one saves and the evidence behind it. A free PDF, sent by email.",
+    "line1": "How I never hit Claude limits",
+    "line2": "On the $20 plan",
+    "sub": "Ten habits that keep me under the 5-hour and weekly limits with Claude Code, what each one saves, and the evidence behind it.",
+    "fileNote": "Free. 9 pages in English, sent to your inbox.",
+    "coverAlt": "The reel's cover: on the $20 plan, I never hit limits, above an hourglass and a tall stack of white pages",
+    "split": {
+      "title": "Where my usage went",
+      "sub": "Every time you press enter, Claude reads the whole chat again. This is my own Claude Code usage for the last 30 days, weighted by API price.",
+      "reread": {
+        "title": "Re-reading old messages: 53%",
+        "body": "A long chat costs more with every message. New task, new chat: type /clear. At a natural break, type /compact."
+      },
+      "subagents": {
+        "title": "Subagents (helper Claudes): 26%",
+        "body": "Helpers that copy your main model run at its rate. Send them to a cheaper model, such as Haiku."
+      },
+      "answers": {
+        "title": "Answers Claude wrote: 18%",
+        "body": "One line in CLAUDE.md, “Answer concisely.”, cut tokens by 23% in one independent test."
+      },
+      "breaks": {
+        "title": "Breaks of over an hour: 7%",
+        "body": "On a subscription, the saved copy of the chat (the cache) lasts 1 hour. Come back later and the whole chat is saved again."
+      }
+    },
+    "mod": "To keep an idle chat warm, I built <link>Cache Keeper</link>: a free, open-source mod for Claude Code, under the MIT licence.",
+    "inside": {
+      "title": "Also in the PDF",
+      "leak": {
+        "title": "The 1-hour cache leak",
+        "body": "On Opus 5.5 and Sonnet 5.5, saving the chat again costs 2x the input price and reading it 0.05x: a cold return costs 40 times a warm read. One “continue” after 10 hours away cost me 647,873 tokens."
+      },
+      "caveman": {
+        "title": "What Caveman did in tests",
+        "body": "In three independent tests it cost 8% to 25% more. A few tests found small savings. I keep it only because I like short replies."
+      },
+      "checklist": {
+        "title": "A one-page checklist",
+        "body": "For every task, every day and the one-time setup. Plus eight popular token-saver tools and what independent tests found."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Nine pages: ten habits, the cache leak, the token-saver tests and a one-page checklist. Free, sent to your inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code skills and free guides",
     "metaDescription": "Claude Code skills from the fadaeixlii videos: painted videos, explainer films, website rebuilds, 3D trip maps and more. Free PDFs to download, paid skills for one payment.",
