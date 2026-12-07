@@ -1253,6 +1253,151 @@
       "sub": "Nine pages: ten habits, the cache leak, the token-saver tests and a one-page checklist. Free, sent to your inbox."
     }
   },
+  "cacheLeakTest": {
+    "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
+    "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",
+    "line1": "The AI cache leak test",
+    "line2": "For apps that save AI answers",
+    "sub": "Five checks and one test to make sure your cache never hands one person's answer to someone else.",
+    "fileNote": "Free. A 3-page PDF in English, sent to your inbox.",
+    "coverAlt": "The reel's cover: this AI cache leaks data, above a photo of a worried woman holding a paper",
+    "inside": {
+      "title": "In the PDF",
+      "checks": {
+        "title": "Five checks",
+        "body": "The cache key, who owns each saved answer, who decides what is personal, deleting one user, and how close counts as the same question."
+      },
+      "test": {
+        "title": "A ready test",
+        "body": "Three tests in TypeScript with Vitest: no answer goes to the wrong person, shared answers still come from the cache, delete really deletes."
+      },
+      "found": {
+        "title": "What we found",
+        "body": "In our test clinic, a cache built from a popular public write-up sent 314 of 1,000 answers to the wrong person."
+      }
+    },
+    "get": {
+      "heading": "Get the test",
+      "sub": "Five checks and the test code. Free, sent to your inbox."
+    }
+  },
+  "lineArtLanding": {
+    "metaTitle": "The line-art landing page from the Hairline video",
+    "metaDescription": "The landing page with moving isometric line drawings from the video, made with the free Hairline skill. The files, how to open them and how to make it yours. Free by email.",
+    "line1": "The line-art landing page",
+    "line2": "From the Hairline video",
+    "sub": "Moving isometric drawings of a factory floor, drawn in code. The page from the video and the free skill that draws them.",
+    "fileNote": "Free. A download link for the page and a 2-page PDF, sent to your inbox.",
+    "coverAlt": "The reel's cover: drawn like it's 1822, above line drawings of gears and machines",
+    "inside": {
+      "title": "In the email",
+      "page": {
+        "title": "The page",
+        "body": "The landing page, its moving drawings, the drawing engine and the fonts, in one folder. A download link that works for 14 days."
+      },
+      "yours": {
+        "title": "Make it yours",
+        "body": "The company is made up: change the words and keep the drawings, or draw new ones."
+      },
+      "skill": {
+        "title": "The skill behind it",
+        "body": "Hairline by Lucas Marques draws isometric line art from one line of text. Free, MIT licence, with the install line."
+      }
+    },
+    "get": {
+      "heading": "Get the page",
+      "sub": "The landing page, how to open it and the skill. Free, sent to your inbox."
+    }
+  },
+  "jdmSite": {
+    "metaTitle": "The JDM car website from the video: full code and 3 skills",
+    "metaDescription": "The code of the 3D JDM garage site Claude built with three free skills: Hallmark, the Three.js skills and GSAP. How to run it, and the credits. Free by email.",
+    "line1": "The JDM car website",
+    "line2": "Full code, 3 free skills",
+    "sub": "Five real 3D cars and a scroll that swaps them. The whole site Claude built, and the three free skills that built it.",
+    "fileNote": "Free. A download link for the code (about 50 MB) and a 3-page PDF, sent to your inbox.",
+    "coverAlt": "The reel's cover: Claude plus 3 skills, above a blue Nissan Skyline on a blue page",
+    "inside": {
+      "title": "In the email",
+      "code": {
+        "title": "The whole site",
+        "body": "The page, the 3D scene and the scroll animation, with the five car models. A download link that works for 14 days."
+      },
+      "run": {
+        "title": "How to run it",
+        "body": "One command to open it on your computer, then drag a car to turn it and scroll to change cars."
+      },
+      "skills": {
+        "title": "The three skills",
+        "body": "Hallmark for the design, the Three.js skills for the 3D, GSAP for the scroll, with the install line for each."
+      }
+    },
+    "get": {
+      "heading": "Get the code",
+      "sub": "The site's code, how to run it and the three skills. Free, sent to your inbox."
+    }
+  },
+  "jellyBeanJar": {
+    "metaTitle": "Which AI can count jelly beans? The jar to test your AI",
+    "metaDescription": "The jelly bean jar from the video, the exact question and what five AIs answered. Test your own AI. Free by email, with the picture attached.",
+    "line1": "Which AI can count jelly beans?",
+    "line2": "Test your own AI",
+    "sub": "The jar from the video with exactly 812 beans, the exact question to ask, and what five AIs answered.",
+    "fileNote": "Free. The picture and a 3-page PDF in English, sent to your inbox.",
+    "coverAlt": "A glass jar full of jelly beans, with the logos of five AI apps around it",
+    "inside": {
+      "title": "In the email",
+      "picture": {
+        "title": "The jar picture",
+        "body": "The same picture the AIs saw, attached on its own so you can upload it. Drawn in code with exactly 812 beans."
+      },
+      "question": {
+        "title": "The exact question",
+        "body": "One line to ask, word for word, so your test matches ours: one picture, one try, no hints."
+      },
+      "answers": {
+        "title": "What five AIs said",
+        "body": "Gemini, ChatGPT, Claude, Grok and Copilot, how far off each one was, and the real count. Our test, October 2026."
+      }
+    },
+    "get": {
+      "heading": "Get the jar",
+      "sub": "The picture, the question and the answers. Free, sent to your inbox."
+    }
+  },
+  "tictactoe": {
+    "metaTitle": "How tic-tac-toe knows you won: the trick and a board to play",
+    "metaDescription": "Play a tic-tac-toe board that never looks at itself: 8 tiny scoreboards decide the winner. The trick and the code in JavaScript and Python, free by email.",
+    "line1": "How tic-tac-toe knows you won",
+    "line2": "Without looking at the board",
+    "sub": "Eight tiny scoreboards, one per line. Play the board below, then get the code in JavaScript and Python by email.",
+    "fileNote": "Free. A 4-page PDF in English with the code, sent to your inbox.",
+    "coverAlt": "The reel's cover: how does it know you won, above a tic-tac-toe board",
+    "board": {
+      "title": "Play it",
+      "sub": "X adds 1 to every line it touches, O takes 1 away. Watch the scores: a line at 3 or -3 wins.",
+      "frameTitle": "Tic-tac-toe board with 8 live line scores"
+    },
+    "inside": {
+      "title": "In the PDF",
+      "trick": {
+        "title": "The trick, step by step",
+        "body": "Why a line only reaches 3 when all three squares are X, and why one move changes at most four numbers."
+      },
+      "code": {
+        "title": "The code in two languages",
+        "body": "A short class in JavaScript and in Python that returns the winner after each move, for any board size."
+      },
+      "interview": {
+        "title": "Where it shows up",
+        "body": "It is the follow-up to LeetCode 348, Design Tic-Tac-Toe: checking a move in constant time instead of scanning the board."
+      }
+    },
+    "get": {
+      "heading": "Get the code",
+      "sub": "The trick and the code in JavaScript and Python. Free, sent to your inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code skills and free guides",
     "metaDescription": "Claude Code skills from the fadaeixlii videos: painted videos, explainer films, website rebuilds, 3D trip maps and more. Free PDFs to download, paid skills for one payment.",
@@ -1283,7 +1428,8 @@
       "body": "Here is {name}. The PDF is attached to this email.",
       "list": "Now and then I will email you when a new free skill is out. Not for you?",
       "unsubscribe": "Unsubscribe",
-      "signoff": "Mohammad, fadaeixlii.dev"
+      "signoff": "Mohammad, fadaeixlii.dev",
+      "download": "Download the files (the link works for 14 days):"
     }
   },
   "unsubscribed": {

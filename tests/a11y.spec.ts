@@ -43,6 +43,11 @@ const ROUTES = [
   "/skills/bold-styles",
   "/skills/self-fix",
   "/skills/claude-limits",
+  "/skills/tictactoe",
+  "/skills/jelly-bean-jar",
+  "/skills/jdm-site",
+  "/skills/line-art-landing",
+  "/skills/cache-leak-test",
   "/unsubscribed",
 ] as const;
 

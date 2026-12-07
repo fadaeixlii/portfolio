@@ -6,7 +6,9 @@
  * has a price and a zip in `private/shop/`, sold through the crypto checkout;
  * a free entry has `free: true` and a PDF in `private/shop/` that is only ever
  * sent by email, to whoever asks through the form on its page (which also puts
- * them on the list). Adding a product is one entry in SHOP_PRODUCTS, its page
+ * them on the list). A free entry may add files: `attach` goes in the same
+ * email, `zip` (code too big for email, or with .js files Gmail refuses) is a
+ * link in it, served by /api/shop/file for SHOP_RULES.downloadDays. Adding a product is one entry in SHOP_PRODUCTS, its page
  * under `src/app/[locale]/skills/<slug>/` and its file in `private/shop/`; the
  * /skills list and the email form pick it up from here (newest last in this
  * object, first on the list).
@@ -33,11 +35,19 @@ type FreeProduct = {
   /** Served from `private/shop/<pdf>`, never from `public/`: the only way to
    *  it is the email the form sends. Also the attachment's file name. */
   pdf: string;
+  /** More files from `private/shop/` attached to the same email. */
+  attach?: readonly string[];
+  /** A zip in `private/shop/`, linked from the email instead of attached. */
+  zip?: string;
   /** Card image on /skills, a file under `public/`. */
   poster: string;
 };
 
-export const isFree = (product: PaidProduct | FreeProduct): product is FreeProduct => "free" in product;
+/** Generic so the `else` branch is every paid entry: with optional fields on
+ *  FreeProduct, a plain `product is FreeProduct` guard no longer filters the
+ *  union (the strict subtype check wants the optional fields present). */
+export const isFree = <P extends PaidProduct | FreeProduct>(product: P): product is Extract<P, { free: true }> =>
+  "free" in product;
 
 export const SHOP_PRODUCTS = {
   "ink-motion": {
@@ -123,6 +133,39 @@ export const SHOP_PRODUCTS = {
     free: true,
     pdf: "claude-limits-token-guide.pdf",
     poster: "/shop/claude-limits/cover.webp",
+  },
+  "cache-leak-test": {
+    name: "AI Cache Leak Test",
+    free: true,
+    pdf: "ai-cache-leak-test.pdf",
+    poster: "/shop/cache-leak-test/cover.webp",
+  },
+  "line-art-landing": {
+    name: "Line-Art Landing Page",
+    free: true,
+    pdf: "line-art-landing-page-guide.pdf",
+    zip: "line-art-landing-page.zip",
+    poster: "/shop/line-art-landing/cover.webp",
+  },
+  "jdm-site": {
+    name: "JDM Garage Site",
+    free: true,
+    pdf: "jdm-garage-site-guide.pdf",
+    zip: "jdm-garage-site.zip",
+    poster: "/shop/jdm-site/cover.webp",
+  },
+  "jelly-bean-jar": {
+    name: "Jelly Bean Jar Test",
+    free: true,
+    pdf: "jelly-bean-jar-test.pdf",
+    attach: ["jelly-bean-jar.png"],
+    poster: "/shop/jelly-bean-jar/cover.webp",
+  },
+  tictactoe: {
+    name: "Tic-Tac-Toe Trick",
+    free: true,
+    pdf: "tictactoe-trick.pdf",
+    poster: "/shop/tictactoe/cover.webp",
   },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 

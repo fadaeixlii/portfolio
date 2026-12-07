@@ -158,6 +158,13 @@ export function unsubscribeUrl(token: string): string {
   return `${SITE_URL}/api/shop/unsubscribe/${token}`;
 }
 
+/** A free product's zip, for the address that asked (the same per-address
+ *  token as the unsubscribe link: all it can do is fetch this one zip, or
+ *  take the address off the list). */
+export function freeFileUrl(token: string): string {
+  return `${SITE_URL}/api/shop/file/${token}`;
+}
+
 /**
  * A free product's PDF, attached, to the address the form gave, in the
  * visitor's language. Throws (missing file, Resend failure): the route then
@@ -177,7 +184,10 @@ export async function sendFreePdfEmail(input: {
 }): Promise<void> {
   const product = SHOP_PRODUCTS[input.productId];
   // Outside public/ on purpose: this email is the only way to the file.
-  const pdf = await readFile(join(process.cwd(), "private", "shop", product.pdf));
+  const dir = join(process.cwd(), "private", "shop");
+  const files = [product.pdf, ...("attach" in product ? product.attach : [])];
+  const contents = await Promise.all(files.map((file) => readFile(join(dir, file))));
+  const zip = "zip" in product ? freeFileUrl(input.unsubscribeToken) : null;
   const t = createTranslator({ locale: input.locale, messages: MESSAGES[input.locale], namespace: "freePdf.email" });
   const url = unsubscribeUrl(input.unsubscribeToken);
   const name = product.name;
@@ -187,13 +197,14 @@ export async function sendFreePdfEmail(input: {
     from: freePdfFrom(),
     to: input.to,
     subject: t("subject", { name }),
-    text: [t("body", { name }), `${t("list")} ${t("unsubscribe")}: ${url}`, t("signoff")].join("\n\n"),
+    text: [t("body", { name }), ...(zip ? [`${t("download")} ${zip}`] : []), `${t("list")} ${t("unsubscribe")}: ${url}`, t("signoff")].join("\n\n"),
     html:
       `<div dir="${isRtl(input.locale) ? "rtl" : "ltr"}">` +
       p(t("body", { name })) +
+      (zip ? `<p>${escapeHtml(t("download"))} <a href="${escapeHtml(zip)}">${escapeHtml(zip)}</a></p>` : "") +
       `<p>${escapeHtml(t("list"))} <a href="${escapeHtml(url)}">${escapeHtml(t("unsubscribe"))}</a></p>` +
       p(t("signoff")) +
       "</div>",
-    attachments: [{ filename: product.pdf, content: pdf.toString("base64") }],
+    attachments: files.map((filename, i) => ({ filename, content: contents[i].toString("base64") })),
   });
 }
