@@ -1253,6 +1253,151 @@
       "sub": "Neun Seiten: zehn Gewohnheiten, das Cache-Leck, die Tests der Token-Sparer und eine Checkliste auf einer Seite. Kostenlos, direkt in dein Postfach."
     }
   },
+  "cacheLeakTest": {
+    "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
+    "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
+    "line1": "Der KI-Cache-Leak-Test",
+    "line2": "Für Apps, die KI-Antworten speichern",
+    "sub": "Fünf Prüfungen und ein Test, damit dein Cache die Antwort einer Person nie an jemand anderen gibt.",
+    "fileNote": "Kostenlos. Ein 3-seitiges PDF auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: Dieser KI-Cache leakt Daten, über dem Foto einer besorgten Frau mit einem Blatt Papier",
+    "inside": {
+      "title": "Im PDF",
+      "checks": {
+        "title": "Fünf Prüfungen",
+        "body": "Der Cache-Schlüssel, wem jede gespeicherte Antwort gehört, wer entscheidet, was persönlich ist, das Löschen eines Nutzers und wie ähnlich als dieselbe Frage zählt."
+      },
+      "test": {
+        "title": "Ein fertiger Test",
+        "body": "Drei Tests in TypeScript mit Vitest: keine Antwort geht an die falsche Person, gemeinsame Antworten kommen weiter aus dem Cache, Löschen löscht wirklich."
+      },
+      "found": {
+        "title": "Was wir gefunden haben",
+        "body": "In unserer Testklinik schickte ein Cache nach einer beliebten öffentlichen Anleitung 314 von 1.000 Antworten an die falsche Person."
+      }
+    },
+    "get": {
+      "heading": "Den Test holen",
+      "sub": "Fünf Prüfungen und der Test-Code. Kostenlos, direkt in dein Postfach."
+    }
+  },
+  "lineArtLanding": {
+    "metaTitle": "Die Line-Art-Landingpage aus dem Hairline-Video",
+    "metaDescription": "Die Landingpage mit bewegten isometrischen Strichzeichnungen aus dem Video, gemacht mit dem kostenlosen Hairline-Skill. Die Dateien, wie du sie öffnest und wie du sie anpasst. Kostenlos per E-Mail.",
+    "line1": "Die Line-Art-Landingpage",
+    "line2": "Aus dem Hairline-Video",
+    "sub": "Bewegte isometrische Zeichnungen einer Werkhalle, in Code gezeichnet. Die Seite aus dem Video und der kostenlose Skill, der sie zeichnet.",
+    "fileNote": "Kostenlos. Ein Download-Link für die Seite und ein 2-seitiges PDF, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: gezeichnet wie 1822, über Strichzeichnungen von Zahnrädern und Maschinen",
+    "inside": {
+      "title": "In der E-Mail",
+      "page": {
+        "title": "Die Seite",
+        "body": "Die Landingpage, ihre bewegten Zeichnungen, die Zeichen-Engine und die Schriften, in einem Ordner. Ein Download-Link, der 14 Tage gilt."
+      },
+      "yours": {
+        "title": "Mach sie zu deiner",
+        "body": "Die Firma ist erfunden: Ändere die Texte und behalte die Zeichnungen, oder zeichne neue."
+      },
+      "skill": {
+        "title": "Der Skill dahinter",
+        "body": "Hairline von Lucas Marques zeichnet isometrische Strichzeichnungen aus einer Textzeile. Kostenlos, MIT-Lizenz, mit der Installationszeile."
+      }
+    },
+    "get": {
+      "heading": "Die Seite holen",
+      "sub": "Die Landingpage, wie du sie öffnest und der Skill. Kostenlos, direkt in dein Postfach."
+    }
+  },
+  "jdmSite": {
+    "metaTitle": "Die JDM-Auto-Website aus dem Video: der ganze Code und 3 Skills",
+    "metaDescription": "Der Code der 3D-JDM-Werkstatt-Website, die Claude mit drei kostenlosen Skills gebaut hat: Hallmark, die Three.js-Skills und GSAP. So startest du sie, plus die Credits. Kostenlos per E-Mail.",
+    "line1": "Die JDM-Auto-Website",
+    "line2": "Ganzer Code, 3 kostenlose Skills",
+    "sub": "Fünf echte 3D-Autos und ein Scrollen, das sie wechselt. Die ganze Website, die Claude gebaut hat, und die drei kostenlosen Skills dahinter.",
+    "fileNote": "Kostenlos. Ein Download-Link für den Code (etwa 50 MB) und ein 3-seitiges PDF, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: Claude plus 3 Skills, über einem blauen Nissan Skyline auf einer blauen Seite",
+    "inside": {
+      "title": "In der E-Mail",
+      "code": {
+        "title": "Die ganze Website",
+        "body": "Die Seite, die 3D-Szene und die Scroll-Animation, mit den fünf Automodellen. Ein Download-Link, der 14 Tage gilt."
+      },
+      "run": {
+        "title": "So startest du sie",
+        "body": "Ein Befehl, um sie auf deinem Rechner zu öffnen. Dann ein Auto ziehen, um es zu drehen, und scrollen, um das Auto zu wechseln."
+      },
+      "skills": {
+        "title": "Die drei Skills",
+        "body": "Hallmark für das Design, die Three.js-Skills für das 3D, GSAP fürs Scrollen, jeweils mit der Installationszeile."
+      }
+    },
+    "get": {
+      "heading": "Den Code holen",
+      "sub": "Der Code der Website, wie du sie startest und die drei Skills. Kostenlos, direkt in dein Postfach."
+    }
+  },
+  "jellyBeanJar": {
+    "metaTitle": "Welche KI kann Jelly Beans zählen? Das Glas für deinen eigenen Test",
+    "metaDescription": "Das Jelly-Bean-Glas aus dem Video, die genaue Frage und was fünf KIs geantwortet haben. Teste deine eigene KI. Kostenlos per E-Mail, das Bild im Anhang.",
+    "line1": "Welche KI kann Jelly Beans zählen?",
+    "line2": "Teste deine eigene KI",
+    "sub": "Das Glas aus dem Video mit genau 812 Bohnen, die genaue Frage und was fünf KIs geantwortet haben.",
+    "fileNote": "Kostenlos. Das Bild und ein 3-seitiges PDF auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Ein Glas voller Jelly Beans, umgeben von den Logos von fünf KI-Apps",
+    "inside": {
+      "title": "In der E-Mail",
+      "picture": {
+        "title": "Das Bild vom Glas",
+        "body": "Dasselbe Bild, das die KIs gesehen haben, einzeln angehängt, damit du es hochladen kannst. In Code gezeichnet, mit genau 812 Bohnen."
+      },
+      "question": {
+        "title": "Die genaue Frage",
+        "body": "Eine Zeile, Wort für Wort, damit dein Test unserem entspricht: ein Bild, ein Versuch, keine Hinweise."
+      },
+      "answers": {
+        "title": "Was fünf KIs sagten",
+        "body": "Gemini, ChatGPT, Claude, Grok und Copilot, wie weit jede danebenlag, und die echte Zahl. Unser Test, Oktober 2026."
+      }
+    },
+    "get": {
+      "heading": "Das Glas holen",
+      "sub": "Das Bild, die Frage und die Antworten. Kostenlos, direkt in dein Postfach."
+    }
+  },
+  "tictactoe": {
+    "metaTitle": "Wie Tic-Tac-Toe weiß, dass du gewonnen hast: der Trick und ein Brett zum Spielen",
+    "metaDescription": "Spiel ein Tic-Tac-Toe-Brett, das nie auf sich selbst schaut: 8 kleine Zähler entscheiden, wer gewinnt. Der Trick und der Code in JavaScript und Python, kostenlos per E-Mail.",
+    "line1": "Wie Tic-Tac-Toe weiß, dass du gewonnen hast",
+    "line2": "Ohne aufs Brett zu schauen",
+    "sub": "Acht kleine Zähler, einer pro Linie. Spiel unten auf dem Brett und hol dir den Code in JavaScript und Python per E-Mail.",
+    "fileNote": "Kostenlos. Ein 4-seitiges PDF auf Englisch mit dem Code, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: Woher weiß es, dass du gewonnen hast, über einem Tic-Tac-Toe-Brett",
+    "board": {
+      "title": "Spiel es",
+      "sub": "X zählt 1 zu jeder Linie, die es berührt, O zieht 1 ab. Achte auf die Zahlen: Eine Linie bei 3 oder -3 gewinnt.",
+      "frameTitle": "Tic-Tac-Toe-Brett mit 8 Linienzählern live"
+    },
+    "inside": {
+      "title": "Im PDF",
+      "trick": {
+        "title": "Der Trick, Schritt für Schritt",
+        "body": "Warum eine Linie nur dann 3 erreicht, wenn alle drei Felder X sind, und warum ein Zug höchstens vier Zahlen ändert."
+      },
+      "code": {
+        "title": "Der Code in zwei Sprachen",
+        "body": "Eine kurze Klasse in JavaScript und in Python, die nach jedem Zug den Gewinner liefert, für jede Brettgröße."
+      },
+      "interview": {
+        "title": "Wo es vorkommt",
+        "body": "Es ist die Folgefrage zu LeetCode 348, Design Tic-Tac-Toe: einen Zug in konstanter Zeit prüfen, statt das Brett zu durchsuchen."
+      }
+    },
+    "get": {
+      "heading": "Den Code holen",
+      "sub": "Der Trick und der Code in JavaScript und Python. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "skills": {
     "metaTitle": "Claude-Code-Skills und kostenlose Guides",
     "metaDescription": "Claude-Code-Skills aus den fadaeixlii-Videos: gemalte Videos, Erklärfilme, Website-Relaunches, 3D-Reisekarten und mehr. Kostenlose PDFs zum Download, bezahlte Skills für eine einmalige Zahlung.",
@@ -1283,7 +1428,8 @@
       "body": "Hier ist {name}. Das PDF hängt an dieser E-Mail.",
       "list": "Ab und zu schreibe ich dir, wenn ein neuer kostenloser Skill erscheint. Nichts für dich?",
       "unsubscribe": "Abmelden",
-      "signoff": "Mohammad, fadaeixlii.dev"
+      "signoff": "Mohammad, fadaeixlii.dev",
+      "download": "Die Dateien herunterladen (der Link gilt 14 Tage):"
     }
   },
   "unsubscribed": {

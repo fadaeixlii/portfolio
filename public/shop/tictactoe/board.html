@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tic-tac-toe with 8 tiny scoreboards</title>
+<style>
+  :root { --bg: #24272d; --tile: #ebe4d4; --x: #3d74f5; --o: #c06f00; --win: #2fc46a; --ink: #f2f2f2; --muted: #9fb0d4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(80% 60% at 50% 40%, #50555e, var(--bg)); color: var(--ink); font: 16px/1.4 system-ui, sans-serif; }
+  main { padding: 16px; width: min(440px, 100%); }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p { margin: 0 0 16px; color: var(--muted); }
+  .wrap { display: grid; grid-template-columns: repeat(3, 1fr) 64px; gap: 8px; }
+  .cell { aspect-ratio: 1; border: 0; border-radius: 14px; background: var(--tile); font: 800 48px/1 system-ui, sans-serif; cursor: pointer; }
+  .cell.x { color: var(--x); } .cell.o { color: var(--o); } .cell.lit { background: #c9f2d6; }
+  .score { display: grid; place-items: center; border-radius: 12px; background: #15171b; border: 2px solid #3b4660; font: 700 20px/1 ui-monospace, monospace; min-height: 40px; }
+  .score.pos { border-color: var(--x); } .score.neg { border-color: var(--o); } .score.hit { background: var(--win); color: #0d2416; border-color: #c9ffd9; }
+  .bottom { display: grid; grid-template-columns: repeat(3, 1fr) 64px; gap: 8px; margin-top: 8px; }
+  #status { margin-top: 16px; font-weight: 700; min-height: 22px; }
+  button.reset { margin-top: 12px; padding: 10px 18px; border: 0; border-radius: 10px; background: #2f5fd6; color: #fff; font-weight: 700; cursor: pointer; }
+  small { display: block; margin-top: 16px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>8 tiny scoreboards</h1>
+  <p>X adds 1 to every line it touches, O takes 1 away. A line at 3 or -3 wins. The game never looks at the board.</p>
+  <div class="wrap" id="grid"></div>
+  <div class="bottom" id="bottom"></div>
+  <div id="status" role="status" aria-live="polite">X to play</div>
+  <button class="reset" id="reset">New game</button>
+  <small>Right column: the 3 row scores. Bottom row: the 3 column scores, then the main diagonal (top-left to bottom-right). The other diagonal's score is in the line above. By @fadaeixlii.</small>
+</main>
+<script>
+  // The whole trick: 8 numbers (3 rows, 3 columns, 2 diagonals). No board scan.
+  const n = 3;
+  let rows, cols, diag, anti, turn, over, moves;
+  const grid = document.getElementById('grid'), bottom = document.getElementById('bottom'), status = document.getElementById('status');
+
+  function move(r, c) {                 // returns 'X', 'O' or '' (no winner yet)
+    const add = turn === 'X' ? 1 : -1;
+    rows[r] += add; cols[c] += add;
+    if (r === c) diag += add;
+    if (r + c === n - 1) anti += add;
+    return [rows[r], cols[c], diag, anti].some((v) => Math.abs(v) === n) ? turn : '';
+  }
+
+  function draw(lit = []) {
+    grid.innerHTML = ''; bottom.innerHTML = '';
+    const box = (v) => { const d = document.createElement('div'); d.className = 'score' + (Math.abs(v) === n ? ' hit' : v > 0 ? ' pos' : v < 0 ? ' neg' : ''); d.textContent = v > 0 ? '+' + v : v; return d; };
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        const b = document.createElement('button'); const m = moves[r * n + c];
+        b.className = 'cell' + (m ? ' ' + m.toLowerCase() : '') + (lit.includes(r * n + c) ? ' lit' : '');
+        b.textContent = m || ''; b.setAttribute('aria-label', `row ${r + 1}, column ${c + 1}${m ? ', ' + m : ', empty'}`);
+        b.onclick = () => play(r, c); grid.appendChild(b);
+      }
+      grid.appendChild(box(rows[r]));
+    }
+    for (let c = 0; c < n; c++) bottom.appendChild(box(cols[c]));
+    bottom.appendChild(box(diag));
+    status.textContent = over || `${turn} to play · other diagonal: ${anti > 0 ? '+' + anti : anti}`;
+  }
+
+  function play(r, c) {
+    if (over || moves[r * n + c]) return;
+    moves[r * n + c] = turn;
+    const won = move(r, c);
+    if (won) {
+      const lines = [[0, 1, 2].map((k) => r * n + k), [0, 1, 2].map((k) => k * n + c), [0, 4, 8], [2, 4, 6]];
+      const lit = lines.find((l) => l.every((i) => moves[i] === won)) || [];
+      over = `${won} wins: a line hit ${won === 'X' ? '+3' : '-3'}`; draw(lit); return;
+    }
+    if (moves.every(Boolean)) over = 'Draw';
+    turn = turn === 'X' ? 'O' : 'X'; draw();
+  }
+
+  function reset() { rows = [0, 0, 0]; cols = [0, 0, 0]; diag = anti = 0; turn = 'X'; over = ''; moves = Array(n * n).fill(''); draw(); }
+  document.getElementById('reset').onclick = reset;
+  reset();
+</script>
+</body>
+</html>

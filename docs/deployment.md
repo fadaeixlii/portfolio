@@ -64,7 +64,7 @@ Nothing else — every app secret lives on the VPS.
 
 `DATABASE_URL` is not in the file; `compose.yaml` builds it from the `POSTGRES_*` values.
 
-Shop files live in `~/portfolio/shop/` on the VPS, never in git, mounted read-only over the image's `private/shop`: each paid `<product>.zip` and each free product's PDF (its `pdf` in `src/content/shop.ts`). Copy a free PDF there before its page ships, or the email form answers an error.
+Shop files live in `~/portfolio/shop/` on the VPS, never in git, mounted read-only over the image's `private/shop`: each paid `<product>.zip` and each free product's PDF plus its `attach` and `zip` files (see `src/content/shop.ts`). Copy them there before the page ships, or the email form answers an error.
 
 Only `NEXT_PUBLIC_SITE_URL` is a build `ARG`. Everything else is read at runtime, so changing
 a value needs `docker compose up -d` in `~/portfolio`, not a rebuild.

@@ -1253,6 +1253,151 @@
       "sub": "Negen pagina's: tien gewoontes, het cachelek, de tests van tokenbespaarders en een checklist van één pagina. Gratis, direct in je inbox."
     }
   },
+  "cacheLeakTest": {
+    "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
+    "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",
+    "line1": "De AI-cache-lektest",
+    "line2": "Voor apps die AI-antwoorden opslaan",
+    "sub": "Vijf checks en één test om zeker te zijn dat je cache het antwoord van de ene persoon nooit aan iemand anders geeft.",
+    "fileNote": "Gratis. Een pdf van 3 pagina's in het Engels, in je inbox.",
+    "coverAlt": "De cover van de reel: deze AI-cache lekt data, boven een foto van een bezorgde vrouw met een papier",
+    "inside": {
+      "title": "In de pdf",
+      "checks": {
+        "title": "Vijf checks",
+        "body": "De cachesleutel, van wie elk opgeslagen antwoord is, wie bepaalt wat persoonlijk is, één gebruiker verwijderen, en hoe dichtbij telt als dezelfde vraag."
+      },
+      "test": {
+        "title": "Een kant-en-klare test",
+        "body": "Drie tests in TypeScript met Vitest: geen antwoord naar de verkeerde persoon, gedeelde antwoorden komen nog uit de cache, verwijderen verwijdert echt."
+      },
+      "found": {
+        "title": "Wat we vonden",
+        "body": "In onze testkliniek stuurde een cache volgens een populaire openbare uitleg 314 van de 1.000 antwoorden naar de verkeerde persoon."
+      }
+    },
+    "get": {
+      "heading": "Haal de test",
+      "sub": "Vijf checks en de testcode. Gratis, in je inbox."
+    }
+  },
+  "lineArtLanding": {
+    "metaTitle": "De line-art landingspagina uit de Hairline-video",
+    "metaDescription": "De landingspagina met bewegende isometrische lijntekeningen uit de video, gemaakt met de gratis Hairline-skill. De bestanden, hoe je ze opent en hoe je hem eigen maakt. Gratis per e-mail.",
+    "line1": "De line-art landingspagina",
+    "line2": "Uit de Hairline-video",
+    "sub": "Bewegende isometrische tekeningen van een fabrieksvloer, getekend in code. De pagina uit de video en de gratis skill die ze tekent.",
+    "fileNote": "Gratis. Een downloadlink voor de pagina en een pdf van 2 pagina's, in je inbox.",
+    "coverAlt": "De cover van de reel: getekend alsof het 1822 is, boven lijntekeningen van tandwielen en machines",
+    "inside": {
+      "title": "In de e-mail",
+      "page": {
+        "title": "De pagina",
+        "body": "De landingspagina, de bewegende tekeningen, de tekenmotor en de lettertypes, in één map. Een downloadlink die 14 dagen werkt."
+      },
+      "yours": {
+        "title": "Maak hem eigen",
+        "body": "Het bedrijf is verzonnen: verander de tekst en houd de tekeningen, of teken nieuwe."
+      },
+      "skill": {
+        "title": "De skill erachter",
+        "body": "Hairline van Lucas Marques tekent isometrische lijntekeningen uit één regel tekst. Gratis, MIT-licentie, met de installatieregel."
+      }
+    },
+    "get": {
+      "heading": "Haal de pagina",
+      "sub": "De landingspagina, hoe je hem opent en de skill. Gratis, in je inbox."
+    }
+  },
+  "jdmSite": {
+    "metaTitle": "De JDM-autowebsite uit de video: de volledige code en 3 skills",
+    "metaDescription": "De code van de 3D JDM-garagewebsite die Claude bouwde met drie gratis skills: Hallmark, de Three.js-skills en GSAP. Hoe je hem start, en de credits. Gratis per e-mail.",
+    "line1": "De JDM-autowebsite",
+    "line2": "Volledige code, 3 gratis skills",
+    "sub": "Vijf echte 3D-auto's en scrollen dat ze wisselt. De hele website die Claude bouwde, en de drie gratis skills erachter.",
+    "fileNote": "Gratis. Een downloadlink voor de code (ongeveer 50 MB) en een pdf van 3 pagina's, in je inbox.",
+    "coverAlt": "De cover van de reel: Claude plus 3 skills, boven een blauwe Nissan Skyline op een blauwe pagina",
+    "inside": {
+      "title": "In de e-mail",
+      "code": {
+        "title": "De hele website",
+        "body": "De pagina, de 3D-scène en de scrollanimatie, met de vijf automodellen. Een downloadlink die 14 dagen werkt."
+      },
+      "run": {
+        "title": "Zo start je hem",
+        "body": "Eén commando om hem op je computer te openen. Sleep dan een auto om hem te draaien en scroll om van auto te wisselen."
+      },
+      "skills": {
+        "title": "De drie skills",
+        "body": "Hallmark voor het ontwerp, de Three.js-skills voor het 3D, GSAP voor het scrollen, elk met de installatieregel."
+      }
+    },
+    "get": {
+      "heading": "Haal de code",
+      "sub": "De code van de website, hoe je hem start en de drie skills. Gratis, in je inbox."
+    }
+  },
+  "jellyBeanJar": {
+    "metaTitle": "Welke AI kan jellybeans tellen? De pot om je AI te testen",
+    "metaDescription": "De pot jellybeans uit de video, de exacte vraag en wat vijf AI's antwoordden. Test je eigen AI. Gratis per e-mail, met de afbeelding als bijlage.",
+    "line1": "Welke AI kan jellybeans tellen?",
+    "line2": "Test je eigen AI",
+    "sub": "De pot uit de video met precies 812 bonen, de exacte vraag en wat vijf AI's antwoordden.",
+    "fileNote": "Gratis. De afbeelding en een pdf van 3 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Een glazen pot vol jellybeans, met de logo's van vijf AI-apps eromheen",
+    "inside": {
+      "title": "In de e-mail",
+      "picture": {
+        "title": "De afbeelding van de pot",
+        "body": "Dezelfde afbeelding die de AI's zagen, apart bijgevoegd zodat je hem kunt uploaden. In code getekend, met precies 812 bonen."
+      },
+      "question": {
+        "title": "De exacte vraag",
+        "body": "Eén regel, woord voor woord, zodat jouw test gelijk is aan de onze: één afbeelding, één poging, geen hints."
+      },
+      "answers": {
+        "title": "Wat vijf AI's zeiden",
+        "body": "Gemini, ChatGPT, Claude, Grok en Copilot, hoe ver elk ernaast zat, en het echte aantal. Onze test, oktober 2026."
+      }
+    },
+    "get": {
+      "heading": "Haal de pot",
+      "sub": "De afbeelding, de vraag en de antwoorden. Gratis, in je inbox."
+    }
+  },
+  "tictactoe": {
+    "metaTitle": "Hoe boter-kaas-en-eieren weet dat je wint: de truc en een bord om te spelen",
+    "metaDescription": "Speel een bord dat nooit naar zichzelf kijkt: 8 kleine scoreborden bepalen wie wint. De truc en de code in JavaScript en Python, gratis per e-mail.",
+    "line1": "Hoe boter-kaas-en-eieren weet dat je wint",
+    "line2": "Zonder naar het bord te kijken",
+    "sub": "Acht kleine scoreborden, één per lijn. Speel hieronder op het bord en krijg de code in JavaScript en Python per e-mail.",
+    "fileNote": "Gratis. Een pdf van 4 pagina's in het Engels met de code, in je inbox.",
+    "coverAlt": "De cover van de reel: hoe weet het dat je gewonnen hebt, boven een speelbord",
+    "board": {
+      "title": "Speel het",
+      "sub": "X telt 1 op bij elke lijn die het raakt, O haalt er 1 af. Let op de scores: een lijn op 3 of -3 wint.",
+      "frameTitle": "Speelbord met 8 lijnscores live"
+    },
+    "inside": {
+      "title": "In de pdf",
+      "trick": {
+        "title": "De truc, stap voor stap",
+        "body": "Waarom een lijn alleen 3 haalt als alle drie de vakjes X zijn, en waarom één zet hooguit vier getallen verandert."
+      },
+      "code": {
+        "title": "De code in twee talen",
+        "body": "Een korte class in JavaScript en in Python die na elke zet de winnaar geeft, voor elk formaat bord."
+      },
+      "interview": {
+        "title": "Waar het opduikt",
+        "body": "Het is de vervolgvraag bij LeetCode 348, Design Tic-Tac-Toe: een zet in constante tijd controleren in plaats van het bord af te zoeken."
+      }
+    },
+    "get": {
+      "heading": "Haal de code",
+      "sub": "De truc en de code in JavaScript en Python. Gratis, in je inbox."
+    }
+  },
   "skills": {
     "metaTitle": "Claude Code-skills en gratis gidsen",
     "metaDescription": "Claude Code-skills uit de fadaeixlii-video's: geschilderde video's, uitlegfilms, nieuwe websites, 3D-reiskaarten en meer. Gratis pdf's om te downloaden, betaalde skills voor één betaling.",
@@ -1283,7 +1428,8 @@
       "body": "Hier is {name}. De pdf zit als bijlage bij deze e-mail.",
       "list": "Af en toe mail ik je als er een nieuwe gratis skill uit is. Niets voor jou?",
       "unsubscribe": "Afmelden",
-      "signoff": "Mohammad, fadaeixlii.dev"
+      "signoff": "Mohammad, fadaeixlii.dev",
+      "download": "Download de bestanden (de link werkt 14 dagen):"
     }
   },
   "unsubscribed": {
