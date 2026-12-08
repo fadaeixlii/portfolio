@@ -616,33 +616,29 @@ test("skills list pages through every product, paid and free", async ({ page, re
   await page.goto("/en/skills");
   const cards = page.locator("main a").filter({ has: page.locator("h2") });
   await expect(cards).toHaveCount(6);
-  const order = ["tictactoe", "jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test", "claude-limits"];
-  for (const [i, id] of order.entries()) {
-    await expect(cards.nth(i)).toHaveAttribute("href", `/en/skills/${id}`);
-    await expect(cards.nth(i)).toContainText("Free");
-  }
-  await expect(cards.first().locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
-
+  const pages = [
+    ["claude-limits", "self-fix", "bold-styles", "video-styles", "showreel-prompts", "ai-video-editor"],
+    ["motion-tips", "first-skim", "one-folder-studio", "trail-reel", "lights-on", "paper-trail"],
+    // The five small reel resources come last, after every pack and guide.
+    ["ink-motion", "tictactoe", "jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
+  ];
   const pager = page.getByRole("navigation", { name: "Pages" });
-  await expect(pager.getByRole("link", { name: "Page 1" })).toHaveAttribute("aria-current", "page");
-  await pager.getByRole("link", { name: "Next" }).click();
-  await expect(page).toHaveURL(/\/en\/skills\/page\/2$/);
-  await expect(cards).toHaveCount(6);
-  await expect(cards.first()).toHaveAttribute("href", "/en/skills/self-fix");
-  await expect(cards.first()).toContainText("Free");
-  await expect(cards.last()).toHaveAttribute("href", "/en/skills/motion-tips");
-  await expect(pager.getByRole("link", { name: "Previous" })).toHaveAttribute("href", "/en/skills");
+  for (const [n, ids] of pages.entries()) {
+    if (n > 0) {
+      await pager.getByRole("link", { name: "Next" }).click();
+      await expect(page).toHaveURL(new RegExp(`/en/skills/page/${n + 1}$`));
+    }
+    await expect(cards).toHaveCount(6);
+    for (const [i, id] of ids.entries()) await expect(cards.nth(i)).toHaveAttribute("href", `/en/skills/${id}`);
+  }
+  await expect(pager.getByRole("link", { name: "Next" })).toHaveCount(0);
+  await expect(pager.getByRole("link", { name: "Previous" })).toHaveAttribute("href", "/en/skills/page/2");
+  await expect(cards.nth(1)).toContainText("Free");
+  await expect(cards.nth(1).locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
+  await expect(cards.first()).toContainText("€5");
 
   const navLink = page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Skills" });
   await expect(navLink).toHaveAttribute("aria-current", "page");
-
-  await pager.getByRole("link", { name: "Next" }).click();
-  await expect(page).toHaveURL(/\/en\/skills\/page\/3$/);
-  await expect(cards).toHaveCount(6);
-  await expect(cards.first()).toHaveAttribute("href", "/en/skills/first-skim");
-  await expect(cards.first()).toContainText("€5");
-  await expect(cards.last()).toHaveAttribute("href", "/en/skills/ink-motion");
-  await expect(pager.getByRole("link", { name: "Next" })).toHaveCount(0);
 
   expect((await request.get("/en/skills/page/1")).status()).toBe(404);
   expect((await request.get("/en/skills/page/4")).status()).toBe(404);

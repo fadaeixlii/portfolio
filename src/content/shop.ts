@@ -50,6 +50,41 @@ export const isFree = <P extends PaidProduct | FreeProduct>(product: P): product
   "free" in product;
 
 export const SHOP_PRODUCTS = {
+  // The five small reel resources (2026-12-07) sit first here on purpose, so /skills
+  // lists them last, after every pack and guide (his call, 2026-12-08).
+  "cache-leak-test": {
+    name: "AI Cache Leak Test",
+    free: true,
+    pdf: "ai-cache-leak-test.pdf",
+    poster: "/shop/cache-leak-test/cover.webp",
+  },
+  "line-art-landing": {
+    name: "Line-Art Landing Page",
+    free: true,
+    pdf: "line-art-landing-page-guide.pdf",
+    zip: "line-art-landing-page.zip",
+    poster: "/shop/line-art-landing/cover.webp",
+  },
+  "jdm-site": {
+    name: "JDM Garage Site",
+    free: true,
+    pdf: "jdm-garage-site-guide.pdf",
+    zip: "jdm-garage-site.zip",
+    poster: "/shop/jdm-site/cover.webp",
+  },
+  "jelly-bean-jar": {
+    name: "Jelly Bean Jar Test",
+    free: true,
+    pdf: "jelly-bean-jar-test.pdf",
+    attach: ["jelly-bean-jar.png"],
+    poster: "/shop/jelly-bean-jar/cover.webp",
+  },
+  tictactoe: {
+    name: "Tic-Tac-Toe Trick",
+    free: true,
+    pdf: "tictactoe-trick.pdf",
+    poster: "/shop/tictactoe/cover.webp",
+  },
   "ink-motion": {
     name: "Ink Motion",
     priceUsd: 6,
@@ -133,39 +168,6 @@ export const SHOP_PRODUCTS = {
     free: true,
     pdf: "claude-limits-token-guide.pdf",
     poster: "/shop/claude-limits/cover.webp",
-  },
-  "cache-leak-test": {
-    name: "AI Cache Leak Test",
-    free: true,
-    pdf: "ai-cache-leak-test.pdf",
-    poster: "/shop/cache-leak-test/cover.webp",
-  },
-  "line-art-landing": {
-    name: "Line-Art Landing Page",
-    free: true,
-    pdf: "line-art-landing-page-guide.pdf",
-    zip: "line-art-landing-page.zip",
-    poster: "/shop/line-art-landing/cover.webp",
-  },
-  "jdm-site": {
-    name: "JDM Garage Site",
-    free: true,
-    pdf: "jdm-garage-site-guide.pdf",
-    zip: "jdm-garage-site.zip",
-    poster: "/shop/jdm-site/cover.webp",
-  },
-  "jelly-bean-jar": {
-    name: "Jelly Bean Jar Test",
-    free: true,
-    pdf: "jelly-bean-jar-test.pdf",
-    attach: ["jelly-bean-jar.png"],
-    poster: "/shop/jelly-bean-jar/cover.webp",
-  },
-  tictactoe: {
-    name: "Tic-Tac-Toe Trick",
-    free: true,
-    pdf: "tictactoe-trick.pdf",
-    poster: "/shop/tictactoe/cover.webp",
   },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
