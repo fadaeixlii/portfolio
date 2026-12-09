@@ -1253,6 +1253,54 @@
       "sub": "Nine pages: ten habits, the cache leak, the token-saver tests and a one-page checklist. Free, sent to your inbox."
     }
   },
+  "realJobStyles": {
+    "metaTitle": "4 Claude Video Styles for Real Jobs: a free PDF",
+    "metaDescription": "Four free Claude Code skills for real jobs: golden-hour 3D for product ads, cosmic scale for fact reels, 90s demoscene for stream intros and kinetic type for sales. With the prompts. A free PDF, sent by email.",
+    "line1": "4 Claude Video Styles",
+    "line2": "For real jobs",
+    "sub": "Four free Claude Code skills, one per video style, each made for a real job, and the prompts behind each example.",
+    "fileNote": "Free. 6 pages in English, sent to your inbox.",
+    "coverAlt": "The reel's cover: four example frames, a perfume bottle on a rock by the sea at sunset, the Sun with 107,000 km/h for Earth's speed around it, a retro STARTING SOON stream screen and a blue sale screen with a big discount",
+    "styles": {
+      "title": "The four styles",
+      "sub": "Each one is a free skill for Claude Code, made for a real job.",
+      "goldenHour": {
+        "title": "Golden-hour 3D",
+        "body": "For product ads: a perfume bottle on a rock by the sea, in warm sunset light."
+      },
+      "cosmicScale": {
+        "title": "Cosmic scale",
+        "body": "For science and fact reels: how fast the ground under you spins, how fast Earth goes around the Sun and how fast the Sun goes around the galaxy."
+      },
+      "demoscene": {
+        "title": "90s demoscene",
+        "body": "For stream intros: a retro \"starting soon\" screen for a games channel that counts down 3, 2, 1 to LIVE."
+      },
+      "kineticType": {
+        "title": "Kinetic type",
+        "body": "For sales and launches: a sneaker shop's winter sale in big moving words that land on the discount."
+      }
+    },
+    "inside": {
+      "title": "Also in the PDF",
+      "prompts": {
+        "title": "The prompts",
+        "body": "The prompt behind each example, ready to paste. Change the subject to yours."
+      },
+      "download": {
+        "title": "All four skills in one download",
+        "body": "One link for all four skill folders. Our own skills, free under the MIT licence."
+      },
+      "install": {
+        "title": "Install and record",
+        "body": "Three steps to add them to Claude Code, and a recorder in each skill that turns the result into an MP4."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages: the four styles, the prompt behind each example, the download link, the three install steps and how to make the MP4. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",

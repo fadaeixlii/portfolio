@@ -1253,6 +1253,54 @@
       "sub": "Negen pagina's: tien gewoontes, het cachelek, de tests van tokenbespaarders en een checklist van één pagina. Gratis, direct in je inbox."
     }
   },
+  "realJobStyles": {
+    "metaTitle": "4 Claude Video Styles for Real Jobs: een gratis pdf",
+    "metaDescription": "Vier gratis Claude Code-skills voor echte opdrachten: golden-hour 3D voor productadvertenties, kosmische schaal voor feitenreels, 90s demoscene voor stream-intro's en kinetic type voor sales. Met de prompts. Een gratis pdf, per e-mail.",
+    "line1": "4 Claude Video Styles",
+    "line2": "Voor echte opdrachten",
+    "sub": "Vier gratis Claude Code-skills, één per videostijl, elk voor een echte opdracht, en de prompts achter elk voorbeeld.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, direct in je inbox.",
+    "coverAlt": "De cover van de reel: vier voorbeeldbeelden, een parfumfles op een rots aan zee bij zonsondergang, de zon met 107.000 km/u voor de snelheid van de aarde eromheen, een retro streamscherm met STARTING SOON en een blauw uitverkoopbeeld met een grote korting",
+    "styles": {
+      "title": "De vier stijlen",
+      "sub": "Elk is een gratis skill voor Claude Code, gemaakt voor een echte opdracht.",
+      "goldenHour": {
+        "title": "Golden-hour 3D",
+        "body": "Voor productadvertenties: een parfumfles op een rots aan zee, in het warme licht van de zonsondergang."
+      },
+      "cosmicScale": {
+        "title": "Kosmische schaal",
+        "body": "Voor wetenschaps- en feitenreels: hoe snel de grond onder je draait, hoe snel de aarde rond de zon gaat en de zon rond het melkwegstelsel."
+      },
+      "demoscene": {
+        "title": "90s demoscene",
+        "body": "Voor stream-intro's: een retro 'starting soon'-scherm voor een gamekanaal dat aftelt van 3, 2, 1 tot LIVE."
+      },
+      "kineticType": {
+        "title": "Kinetic type",
+        "body": "Voor sales en lanceringen: de winteruitverkoop van een sneakerwinkel in grote bewegende woorden die op de korting landen."
+      }
+    },
+    "inside": {
+      "title": "Ook in de pdf",
+      "prompts": {
+        "title": "De prompts",
+        "body": "De prompt achter elk voorbeeld, klaar om te plakken. Vervang het onderwerp door het jouwe."
+      },
+      "download": {
+        "title": "Alle vier de skills in één download",
+        "body": "Eén link voor alle vier de skillmappen. Onze eigen skills, gratis onder de MIT-licentie."
+      },
+      "install": {
+        "title": "Installeren en opnemen",
+        "body": "Drie stappen om ze aan Claude Code toe te voegen, en in elke skill een recorder die het resultaat omzet in een mp4."
+      }
+    },
+    "get": {
+      "heading": "De gratis pdf",
+      "sub": "Zes pagina's: de vier stijlen, de prompt achter elk voorbeeld, de downloadlink, de drie installatiestappen en hoe je de mp4 maakt. Gratis, direct in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

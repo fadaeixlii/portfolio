@@ -169,6 +169,12 @@ export const SHOP_PRODUCTS = {
     pdf: "claude-limits-token-guide.pdf",
     poster: "/shop/claude-limits/cover.webp",
   },
+  "real-job-styles": {
+    name: "4 Claude Video Styles for Real Jobs",
+    free: true,
+    pdf: "4-claude-video-styles-for-real-jobs.pdf",
+    poster: "/shop/real-job-styles/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;
