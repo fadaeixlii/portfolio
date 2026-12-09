@@ -7,10 +7,10 @@ import { FreePdfForm } from "@/components/shop/FreePdfForm";
 import { TrackVisit } from "@/components/shop/Track";
 import { SHOP_PRODUCTS, type FreeProductId } from "@/content/shop";
 
-const H2 = "font-display text-[length:var(--text-3xl)] font-extrabold leading-[var(--leading-tight)] text-text";
-const H3 = "font-display text-[length:var(--text-xl)] font-bold text-text";
-const SUB = "mt-[var(--space-3)] max-w-[var(--measure)] text-[length:var(--text-base)] text-dim";
-const BODY = "mt-[var(--space-2)] text-[length:var(--text-base)] text-dim";
+export const H2 = "font-display text-[length:var(--text-3xl)] font-extrabold leading-[var(--leading-tight)] text-text";
+export const H3 = "font-display text-[length:var(--text-xl)] font-bold text-text";
+export const SUB = "mt-[var(--space-3)] max-w-[var(--measure)] text-[length:var(--text-base)] text-dim";
+export const BODY = "mt-[var(--space-2)] text-[length:var(--text-base)] text-dim";
 
 /**
  * The page of a small free product (a reel's resource: one PDF by email, maybe

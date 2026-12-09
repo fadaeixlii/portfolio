@@ -1253,6 +1253,54 @@
       "sub": "Neun Seiten: zehn Gewohnheiten, das Cache-Leck, die Tests der Token-Sparer und eine Checkliste auf einer Seite. Kostenlos, direkt in dein Postfach."
     }
   },
+  "realJobStyles": {
+    "metaTitle": "4 Claude Video Styles for Real Jobs: ein kostenloses PDF",
+    "metaDescription": "Vier kostenlose Claude-Code-Skills für echte Aufträge: Golden-Hour-3D für Produktwerbung, kosmischer Maßstab für Fakten-Reels, 90er-Demoscene für Stream-Intros und Kinetic Type für Sales. Mit den Prompts. Ein kostenloses PDF per E-Mail.",
+    "line1": "4 Claude Video Styles",
+    "line2": "Für echte Aufträge",
+    "sub": "Vier kostenlose Claude-Code-Skills, einer pro Videostil, jeder für einen echten Auftrag, und die Prompts hinter jedem Beispiel.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Das Cover des Reels: vier Beispielbilder, eine Parfümflasche auf einem Felsen am Meer bei Sonnenuntergang, die Sonne mit 107.000 km/h für das Tempo der Erde um sie, ein Retro-Stream-Bildschirm mit STARTING SOON und ein blaues Sale-Bild mit einem großen Rabatt",
+    "styles": {
+      "title": "Die vier Stile",
+      "sub": "Jeder ist ein kostenloser Skill für Claude Code, gemacht für einen echten Auftrag.",
+      "goldenHour": {
+        "title": "Golden-Hour-3D",
+        "body": "Für Produktwerbung: eine Parfümflasche auf einem Felsen am Meer, im warmen Licht des Sonnenuntergangs."
+      },
+      "cosmicScale": {
+        "title": "Kosmischer Maßstab",
+        "body": "Für Wissens- und Fakten-Reels: wie schnell sich der Boden unter dir dreht, wie schnell die Erde um die Sonne fliegt und die Sonne um die Galaxie."
+      },
+      "demoscene": {
+        "title": "90er-Demoscene",
+        "body": "Für Stream-Intros: ein Retro-Bildschirm „Starting soon“ für einen Gaming-Kanal, der 3, 2, 1 bis LIVE herunterzählt."
+      },
+      "kineticType": {
+        "title": "Kinetic Type",
+        "body": "Für Sales und Launches: der Winterschlussverkauf eines Sneaker-Shops in großen bewegten Wörtern, die auf dem Rabatt landen."
+      }
+    },
+    "inside": {
+      "title": "Außerdem im PDF",
+      "prompts": {
+        "title": "Die Prompts",
+        "body": "Der Prompt hinter jedem Beispiel, fertig zum Einfügen. Tausch nur das Thema gegen deins aus."
+      },
+      "download": {
+        "title": "Alle vier Skills in einem Download",
+        "body": "Ein Link für alle vier Skill-Ordner. Unsere eigenen Skills, kostenlos unter MIT-Lizenz."
+      },
+      "install": {
+        "title": "Installieren und aufnehmen",
+        "body": "Drei Schritte, um sie zu Claude Code hinzuzufügen, und in jedem Skill ein Recorder, der aus dem Ergebnis eine MP4 macht."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Sechs Seiten: die vier Stile, der Prompt hinter jedem Beispiel, der Download-Link, die drei Installationsschritte und wie die MP4 entsteht. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
