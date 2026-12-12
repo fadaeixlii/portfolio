@@ -1349,6 +1349,54 @@
       "sub": "Sechs Seiten: die vier Welten, der Prompt hinter jeder, das Lichtrezept jeder Welt, die Installationsschritte und wie die MP4 entsteht. Kostenlos, direkt in dein Postfach."
     }
   },
+  "websiteSetup": {
+    "metaTitle": "Claude Website Setup: die CLAUDE.md hinter der Bäckerei-Seite (kostenloses PDF)",
+    "metaDescription": "Die eine Datei, die aus demselben Einzeiler-Prompt eine komplette Bäckerei-Website gemacht hat: CLAUDE.md, die fünf kostenlosen Skills, die sie der Reihe nach aufruft, und der Chrome-Check, mit dem Claude seine eigene Seite ansieht. Ein kostenloses PDF, per E-Mail.",
+    "line1": "Claude Website Setup",
+    "line2": "Eine zusätzliche Datei",
+    "sub": "Die CLAUDE.md, die aus einem schlichten Satz eine komplette Bäckerei-Seite gemacht hat, die fünf kostenlosen Skills, die sie aufruft, und der Chrome-Check, mit dem Claude seine eigene Seite ansieht.",
+    "fileNote": "Kostenlos. 4 Seiten auf Englisch, per E-Mail in dein Postfach.",
+    "coverAlt": "Oben: eine generische KI-Landingpage mit lila Verlauf und einem Get-Started-Button. Unten: die Bäckerei-Seite Morning Loaf mit einem 3D-Croissant, gebaut aus demselben Satz.",
+    "steps": {
+      "title": "So funktioniert es",
+      "sub": "Dasselbe Claude, derselbe Satz. Der Ordner ist der einzige Unterschied.",
+      "folder": {
+        "title": "Eine Datei in einem leeren Ordner",
+        "body": "Leg die CLAUDE.md in einen neuen Ordner. Claude Code liest sie, bevor du das erste Wort schreibst."
+      },
+      "skills": {
+        "title": "Fünf kostenlose Skills, der Reihe nach",
+        "body": "frontend-design von Anthropic, die three.js-Skills, GSAP ScrollTrigger, Emil Kowalskis Designregeln und Impeccable, jeder mit einer Aufgabe."
+      },
+      "chrome": {
+        "title": "Er sieht sich seine eigene Seite an",
+        "body": "Mit Chrome DevTools öffnet Claude die Seite in 390, 768, 1024 und 1440 Pixeln Breite, macht Screenshots und behebt, was er sieht. Bei uns hat er 68 Mal hingesehen."
+      },
+      "sentence": {
+        "title": "Dann ein Satz",
+        "body": "\"Build me a website for a small neighborhood bakery called Morning Loaf.\" Ersetze das Geschäft durch deins."
+      }
+    },
+    "inside": {
+      "title": "Außerdem im PDF",
+      "file": {
+        "title": "Die komplette CLAUDE.md",
+        "body": "Alles, Wort für Wort, mit einer Notiz, was jeder Teil bewirkt."
+      },
+      "download": {
+        "title": "Die Datei als Download",
+        "body": "Die E-Mail verlinkt eine Zip-Datei mit der CLAUDE.md und einer Setup-README, 14 Tage lang. Frei nutzbar und anpassbar."
+      },
+      "install": {
+        "title": "Jede Installationszeile",
+        "body": "Die fünf Skills und die Chrome-DevTools-Verbindung zum Einfügen, dazu der eine Satz zum Eintippen."
+      }
+    },
+    "get": {
+      "heading": "Das PDF holen",
+      "sub": "Vier Seiten: die Datei, was jeder Teil bewirkt, die Installationszeilen und der Satz. Kostenlos, per E-Mail in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

@@ -1349,6 +1349,54 @@
       "sub": "شش صفحه: چهار دنیا، پرامپت پشت هر کدام، دستور نورپردازی هر کدام، قدم‌های نصب و ساختن MP4. رایگان، مستقیم به صندوق ورودی شما."
     }
   },
+  "websiteSetup": {
+    "metaTitle": "Claude Website Setup: the CLAUDE.md behind the bakery site (free PDF)",
+    "metaDescription": "The one file that turned the same one-line prompt into a full bakery website: CLAUDE.md, the five free skills it calls in order, and the Chrome check that makes Claude look at its own page. A free PDF, sent by email.",
+    "line1": "Claude Website Setup",
+    "line2": "One extra file",
+    "sub": "The CLAUDE.md that turned one plain sentence into a full bakery site, the five free skills it calls, and the Chrome check that makes Claude look at its own page.",
+    "fileNote": "Free. 4 pages in English, sent to your inbox.",
+    "coverAlt": "Top: a generic AI landing page with a purple gradient and a Get Started button. Bottom: the Morning Loaf bakery site with a 3D croissant, built from the same sentence.",
+    "steps": {
+      "title": "How it works",
+      "sub": "Same Claude, same sentence. The folder is the only difference.",
+      "folder": {
+        "title": "One file in an empty folder",
+        "body": "Put CLAUDE.md in a new folder. Claude Code reads it before your first word."
+      },
+      "skills": {
+        "title": "Five free skills, in order",
+        "body": "frontend-design from Anthropic, the three.js skills, GSAP ScrollTrigger, Emil Kowalski's design rules and Impeccable, each with one job."
+      },
+      "chrome": {
+        "title": "It looks at its own page",
+        "body": "Chrome DevTools lets Claude open the site at 390, 768, 1024 and 1440 wide, take screenshots and fix what it sees. Ours looked 68 times."
+      },
+      "sentence": {
+        "title": "Then one sentence",
+        "body": "\"Build me a website for a small neighborhood bakery called Morning Loaf.\" Change the business to yours."
+      }
+    },
+    "inside": {
+      "title": "Also in the PDF",
+      "file": {
+        "title": "The full CLAUDE.md",
+        "body": "All of it, word for word, with a note on what each part does."
+      },
+      "download": {
+        "title": "The file as a download",
+        "body": "The email links a zip with CLAUDE.md and a setup README, for 14 days. Free to use and change."
+      },
+      "install": {
+        "title": "Every install line",
+        "body": "The five skills and the Chrome DevTools connection, ready to paste, plus the one sentence to type."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Four pages: the file, what each part does, the install lines and the sentence. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "تست نشت کش هوش مصنوعی: ۵ بررسی و یک تست برای اپت",
     "metaDescription": "آیا کش هوش مصنوعی‌ات جواب یک نفر را به کس دیگری می‌دهد؟ پنج بررسی و یک تست آماده به TypeScript، از یک کلینیک آزمایشی با ۱۰۰۰ سؤال. رایگان با ایمیل.",
