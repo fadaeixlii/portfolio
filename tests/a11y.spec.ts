@@ -44,6 +44,7 @@ const ROUTES = [
   "/skills/self-fix",
   "/skills/claude-limits",
   "/skills/real-job-styles",
+  "/skills/living-3d-worlds",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",

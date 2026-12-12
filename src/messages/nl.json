@@ -1301,6 +1301,54 @@
       "sub": "Zes pagina's: de vier stijlen, de prompt achter elk voorbeeld, de downloadlink, de drie installatiestappen en hoe je de mp4 maakt. Gratis, direct in je inbox."
     }
   },
+  "livingWorlds": {
+    "metaTitle": "Living 3D Worlds: een gratis Claude Code-skill (pdf)",
+    "metaDescription": "Een gratis Claude Code-skill die gedetailleerde, levende 3D-werelden bouwt uit gratis low-poly modellen en ze filmt als verticale MP4's. Met de prompts achter een gezonken rif, een regenachtige straat in Tokio, een vulkaandal en een sneeuwbol. Een gratis pdf, per e-mail.",
+    "line1": "Living 3D Worlds",
+    "line2": "Uit gratis modellen",
+    "sub": "Een gratis Claude Code-skill die uit gratis modellen een gedetailleerde 3D-wereld bouwt, die in een sfeer belicht en filmt, plus de prompt achter elk van de vier voorbeeldwerelden.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, direct in je inbox.",
+    "coverAlt": "Vier beelden uit de voorbeeldwerelden: een piratengaljoen als wrak op een koraalrif, een winkelstraat in Tokio 's nachts in de regen, een T. rex bij een rivier met een uitbarstende vulkaan en een kerstdorp met een verlichte boom in een sneeuwbol",
+    "worlds": {
+      "title": "De vier werelden",
+      "sub": "Elke wereld kwam uit één prompt met de skill geïnstalleerd. Elk model erin is gratis, van Polyfork.",
+      "reef": {
+        "title": "Gezonken rif",
+        "body": "Een piratengaljoen op een koraalrif op 12 meter diepte: lichtbundels, rimpelend licht op de romp, een duiker met een zaklamp en een kist die opengaat."
+      },
+      "rain": {
+        "title": "Tokio, 23.00 uur, regen",
+        "body": "Een smalle winkelstraat als een piepkleine modelstad: elk raam en elk bord verlicht, de natte weg die alles weerkaatst, een tram die voorbijrijdt."
+      },
+      "volcano": {
+        "title": "Vulkaandal",
+        "body": "Een rivierdal in de schemering, 66 miljoen jaar geleden: as in de lucht, een T. rex die langs de oever loopt, een ei dat uitkomt en de vulkaan die uitbarst."
+      },
+      "globe": {
+        "title": "Dorp in een sneeuwbol",
+        "body": "Een kerstdorp in een sneeuwbol op een bureau 's nachts: schaatsers, een gondel, vallende sneeuw en een camerabeweging door het glas."
+      }
+    },
+    "inside": {
+      "title": "Ook in de pdf",
+      "prompts": {
+        "title": "De vier prompts",
+        "body": "De precieze prompt achter elke wereld, plus onze notities waar we een tweede ronde stuurden. Vervang de wereld door de jouwe."
+      },
+      "download": {
+        "title": "De skill als download",
+        "body": "De e-mail linkt 14 dagen lang naar een zip met de skillmap en alle vier de prompts. Onze eigen skill, gratis onder de MIT-licentie."
+      },
+      "install": {
+        "title": "Installeren en opnemen",
+        "body": "Drie stappen om hem aan Claude Code toe te voegen, en een recorder die de pagina omzet in een MP4."
+      }
+    },
+    "get": {
+      "heading": "De gratis pdf",
+      "sub": "Zes pagina's: de vier werelden, de prompt achter elke wereld, het lichtrecept van elke wereld, de installatiestappen en hoe je de MP4 maakt. Gratis, direct in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

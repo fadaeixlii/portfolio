@@ -1301,6 +1301,54 @@
       "sub": "Sechs Seiten: die vier Stile, der Prompt hinter jedem Beispiel, der Download-Link, die drei Installationsschritte und wie die MP4 entsteht. Kostenlos, direkt in dein Postfach."
     }
   },
+  "livingWorlds": {
+    "metaTitle": "Living 3D Worlds: ein kostenloser Claude-Code-Skill (PDF)",
+    "metaDescription": "Ein kostenloser Claude-Code-Skill, der aus kostenlosen Low-Poly-Modellen detailreiche, lebendige 3D-Welten baut und sie als vertikale MP4s filmt. Mit den Prompts hinter einem versunkenen Riff, einer verregneten Straße in Tokio, einem Vulkantal und einer Schneekugel. Ein kostenloses PDF per E-Mail.",
+    "line1": "Living 3D Worlds",
+    "line2": "Aus kostenlosen Modellen",
+    "sub": "Ein kostenloser Claude-Code-Skill, der aus kostenlosen Modellen eine detailreiche 3D-Welt baut, sie in eine Stimmung taucht und filmt, dazu der Prompt hinter jeder der vier Beispielwelten.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Vier Bilder aus den Beispielwelten: eine Piratengaleone als Wrack auf einem Korallenriff, eine Ladenstraße in Tokio bei Nacht im Regen, ein T. rex an einem Fluss mit einem ausbrechenden Vulkan und ein Weihnachtsdorf mit einem leuchtenden Baum in einer Schneekugel",
+    "worlds": {
+      "title": "Die vier Welten",
+      "sub": "Jede entstand aus einem einzigen Prompt mit installiertem Skill. Jedes Modell darin ist kostenlos, von Polyfork.",
+      "reef": {
+        "title": "Versunkenes Riff",
+        "body": "Eine Piratengaleone auf einem Korallenriff in 12 Metern Tiefe: Lichtstrahlen, Lichtwellen auf dem Rumpf, ein Taucher mit Lampe und eine Truhe, die sich öffnet."
+      },
+      "rain": {
+        "title": "Tokio, 23 Uhr, Regen",
+        "body": "Eine schmale Ladenstraße wie eine winzige Modellstadt: jedes Fenster und jedes Schild beleuchtet, die nasse Straße wirft alles zurück, eine Straßenbahn fährt vorbei."
+      },
+      "volcano": {
+        "title": "Vulkantal",
+        "body": "Ein Flusstal in der Abenddämmerung, vor 66 Millionen Jahren: Asche in der Luft, ein T. rex läuft am Ufer entlang, ein Junges schlüpft aus dem Ei und der Vulkan bricht aus."
+      },
+      "globe": {
+        "title": "Dorf in der Schneekugel",
+        "body": "Ein Weihnachtsdorf in einer Schneekugel auf einem Schreibtisch bei Nacht: Schlittschuhläufer, eine Gondel, fallender Schnee und eine Kamerafahrt durch das Glas."
+      }
+    },
+    "inside": {
+      "title": "Außerdem im PDF",
+      "prompts": {
+        "title": "Die vier Prompts",
+        "body": "Der genaue Prompt hinter jeder Welt, dazu unsere Notizen, wo wir eine zweite Runde geschickt haben. Tausch die Welt gegen deine aus."
+      },
+      "download": {
+        "title": "Der Skill als Download",
+        "body": "Die E-Mail verlinkt 14 Tage lang ein Zip mit dem Skill-Ordner und allen vier Prompts. Unser eigener Skill, kostenlos unter MIT-Lizenz."
+      },
+      "install": {
+        "title": "Installieren und aufnehmen",
+        "body": "Drei Schritte, um ihn zu Claude Code hinzuzufügen, und ein Recorder, der die Seite in eine MP4 verwandelt."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Sechs Seiten: die vier Welten, der Prompt hinter jeder, das Lichtrezept jeder Welt, die Installationsschritte und wie die MP4 entsteht. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

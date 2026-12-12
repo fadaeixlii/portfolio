@@ -175,6 +175,13 @@ export const SHOP_PRODUCTS = {
     pdf: "4-claude-video-styles-for-real-jobs.pdf",
     poster: "/shop/real-job-styles/cover.webp",
   },
+  "living-3d-worlds": {
+    name: "Living 3D Worlds",
+    free: true,
+    pdf: "living-3d-worlds.pdf",
+    zip: "living-3d-worlds.zip",
+    poster: "/shop/living-3d-worlds/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

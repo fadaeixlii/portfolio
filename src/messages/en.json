@@ -1301,6 +1301,54 @@
       "sub": "Six pages: the four styles, the prompt behind each example, the download link, the three install steps and how to make the MP4. Free, sent to your inbox."
     }
   },
+  "livingWorlds": {
+    "metaTitle": "Living 3D Worlds: a free Claude Code skill (PDF)",
+    "metaDescription": "A free Claude Code skill that builds detailed, living 3D worlds from free low-poly models and films them as vertical MP4s. With the prompts behind a sunken reef, a rainy Tokyo street, a volcano valley and a snow globe. A free PDF, sent by email.",
+    "line1": "Living 3D Worlds",
+    "line2": "From free models",
+    "sub": "A free Claude Code skill that builds a detailed 3D world from free models, lights it with a mood and films it, plus the prompt behind each of the four example worlds.",
+    "fileNote": "Free. 6 pages in English, sent to your inbox.",
+    "coverAlt": "Four frames from the example worlds: a pirate galleon wrecked on a coral reef, a Tokyo shop street at night in the rain, a T. rex by a river with an erupting volcano, and a Christmas village with a lit tree inside a snow globe",
+    "worlds": {
+      "title": "The four worlds",
+      "sub": "Each one came from one prompt with the skill installed. Every model in them is free, from Polyfork.",
+      "reef": {
+        "title": "Sunken reef",
+        "body": "A pirate galleon on a coral reef 12 metres down: light shafts, ripples of light on the hull, a diver with a torch and a chest that opens."
+      },
+      "rain": {
+        "title": "Tokyo, 11 pm, rain",
+        "body": "A narrow shop street like a tiny model city: every window and sign lit, the wet road throwing it back, a tram passing."
+      },
+      "volcano": {
+        "title": "Volcano valley",
+        "body": "A river valley at dusk, 66 million years ago: ash in the air, a T. rex walking the bank, an egg hatching and the volcano erupting."
+      },
+      "globe": {
+        "title": "Snow globe village",
+        "body": "A Christmas village in a snow globe on a desk at night: skaters, a gondola, falling snow and a push through the glass."
+      }
+    },
+    "inside": {
+      "title": "Also in the PDF",
+      "prompts": {
+        "title": "The four prompts",
+        "body": "The exact prompt behind each world, plus our notes where we sent a second round. Change the world to yours."
+      },
+      "download": {
+        "title": "The skill as a download",
+        "body": "The email links a zip with the skill folder and all four prompts, for 14 days. Our own skill, free under the MIT licence."
+      },
+      "install": {
+        "title": "Install and record",
+        "body": "Three steps to add it to Claude Code, and a recorder that turns the page into an MP4."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages: the four worlds, the prompt behind each, the light recipe each one uses, the install steps and how to make the MP4. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",
