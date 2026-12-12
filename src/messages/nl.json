@@ -1349,6 +1349,54 @@
       "sub": "Zes pagina's: de vier werelden, de prompt achter elke wereld, het lichtrecept van elke wereld, de installatiestappen en hoe je de MP4 maakt. Gratis, direct in je inbox."
     }
   },
+  "websiteSetup": {
+    "metaTitle": "Claude Website Setup: de CLAUDE.md achter de bakkerijsite (gratis pdf)",
+    "metaDescription": "Het ene bestand dat dezelfde prompt van één regel veranderde in een complete bakkerijwebsite: CLAUDE.md, de vijf gratis skills die het op volgorde aanroept en de Chrome-check waarmee Claude naar zijn eigen pagina kijkt. Een gratis pdf, per e-mail.",
+    "line1": "Claude Website Setup",
+    "line2": "Eén extra bestand",
+    "sub": "De CLAUDE.md die één gewone zin veranderde in een complete bakkerijsite, de vijf gratis skills die hij aanroept en de Chrome-check waarmee Claude naar zijn eigen pagina kijkt.",
+    "fileNote": "Gratis. 4 pagina's in het Engels, naar je inbox gestuurd.",
+    "coverAlt": "Boven: een generieke AI-landingspagina met een paarse gradiënt en een Get Started-knop. Onder: de bakkerijsite Morning Loaf met een 3D-croissant, gebouwd met dezelfde zin.",
+    "steps": {
+      "title": "Zo werkt het",
+      "sub": "Dezelfde Claude, dezelfde zin. De map is het enige verschil.",
+      "folder": {
+        "title": "Eén bestand in een lege map",
+        "body": "Zet CLAUDE.md in een nieuwe map. Claude Code leest het voordat je je eerste woord typt."
+      },
+      "skills": {
+        "title": "Vijf gratis skills, op volgorde",
+        "body": "frontend-design van Anthropic, de three.js-skills, GSAP ScrollTrigger, de ontwerpregels van Emil Kowalski en Impeccable, elk met één taak."
+      },
+      "chrome": {
+        "title": "Hij kijkt naar zijn eigen pagina",
+        "body": "Met Chrome DevTools opent Claude de site op 390, 768, 1024 en 1440 breed, maakt screenshots en repareert wat hij ziet. Bij ons keek hij 68 keer."
+      },
+      "sentence": {
+        "title": "Dan één zin",
+        "body": "\"Build me a website for a small neighborhood bakery called Morning Loaf.\" Vervang het bedrijf door het jouwe."
+      }
+    },
+    "inside": {
+      "title": "Ook in de pdf",
+      "file": {
+        "title": "De volledige CLAUDE.md",
+        "body": "Alles, woord voor woord, met een notitie over wat elk deel doet."
+      },
+      "download": {
+        "title": "Het bestand als download",
+        "body": "De e-mail linkt een zip met CLAUDE.md en een setup-README, 14 dagen lang. Gratis te gebruiken en aan te passen."
+      },
+      "install": {
+        "title": "Elke installatieregel",
+        "body": "De vijf skills en de Chrome DevTools-verbinding, klaar om te plakken, plus de ene zin om te typen."
+      }
+    },
+    "get": {
+      "heading": "Download de pdf",
+      "sub": "Vier pagina's: het bestand, wat elk deel doet, de installatieregels en de zin. Gratis, naar je inbox gestuurd."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

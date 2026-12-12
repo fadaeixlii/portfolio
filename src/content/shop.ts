@@ -182,6 +182,13 @@ export const SHOP_PRODUCTS = {
     zip: "living-3d-worlds.zip",
     poster: "/shop/living-3d-worlds/cover.webp",
   },
+  "website-setup": {
+    name: "Claude Website Setup",
+    free: true,
+    pdf: "claude-website-setup.pdf",
+    zip: "claude-website-setup.zip",
+    poster: "/shop/website-setup/cover.webp",
+  },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;
