@@ -1397,6 +1397,54 @@
       "sub": "Vier Seiten: die Datei, was jeder Teil bewirkt, die Installationszeilen und der Satz. Kostenlos, per E-Mail in dein Postfach."
     }
   },
+  "gameSetup": {
+    "metaTitle": "3D Game Setup: die CLAUDE.md hinter dem Mini-Planeten-Spiel (kostenloses PDF)",
+    "metaDescription": "Die eine Datei, die aus einem Satz ein 3D-Browserspiel gemacht hat, das du mit den Pfeiltasten steuerst: CLAUDE.md, der Recorder, mit dem Claude sein eigenes Spiel filmt und prüft, und die kostenlosen Modelle, die es sich holt. Ein kostenloses PDF, per E-Mail.",
+    "line1": "3D Game Setup",
+    "line2": "Ein Satz, eine Datei",
+    "sub": "Die CLAUDE.md, die aus einem schlichten Satz einen Mini-Planeten zum Draufrollen gemacht hat, der Recorder, der ihn filmt, und die kostenlosen Modelle, mit denen er gebaut wird.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch, per E-Mail in dein Postfach.",
+    "coverAlt": "Ein winziger roter Wüstenplanet bei Sonnenuntergang mit einer Fahrradspur rundherum, aus einem 3D-Browserspiel, das Claude Code aus einem Satz gebaut hat.",
+    "steps": {
+      "title": "So funktioniert es",
+      "sub": "Dasselbe Claude Code. Der Ordner macht die Arbeit.",
+      "folder": {
+        "title": "Eine Datei in einem leeren Ordner",
+        "body": "Leg die CLAUDE.md in einen neuen Ordner. Claude Code liest ihre Regeln, bevor du das erste Wort schreibst: Planetenschwerkraft, Licht wie im Film, Detail auf Studio-Niveau."
+      },
+      "models": {
+        "title": "Kostenlose Modelle, für dich geholt",
+        "body": "Ein kleines Tool findet Low-Poly-Modelle auf Polyfork und lädt sie herunter, inklusive der Quellenangaben. Himmel und Texturen kommen von Poly Haven."
+      },
+      "film": {
+        "title": "Er filmt und prüft sein eigenes Spiel",
+        "body": "Ein Recorder spielt das Spiel Bild für Bild und drückt die Tasten zur richtigen Zeit. Claude Code sieht sich die Clips an und behebt, was billig aussieht."
+      },
+      "sentence": {
+        "title": "Dann ein Satz",
+        "body": "\"Build a tiny red-canyon planet at sunset where a BMX rider circles the whole world...\" Ersetze die Welt durch deine."
+      }
+    },
+    "inside": {
+      "title": "Außerdem im PDF",
+      "file": {
+        "title": "Die komplette CLAUDE.md",
+        "body": "Alles, Wort für Wort, mit einer Notiz, was jeder Teil bewirkt."
+      },
+      "download": {
+        "title": "Das Setup als Download",
+        "body": "Die E-Mail verlinkt eine Zip-Datei mit CLAUDE.md, dem Recorder, dem Modell-Tool und einer Setup-README, 14 Tage lang. Frei nutzbar und anpassbar."
+      },
+      "install": {
+        "title": "Jede Installationszeile",
+        "body": "Node, FFmpeg, die kostenlosen three.js-Skills und der Recorder zum Einfügen, dazu der Satz zum Eintippen."
+      }
+    },
+    "get": {
+      "heading": "Das PDF holen",
+      "sub": "Sechs Seiten: die Datei komplett, was jeder Teil bewirkt, die Installationszeilen und der Satz. Kostenlos, per E-Mail in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

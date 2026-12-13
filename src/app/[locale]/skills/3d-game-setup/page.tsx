@@ -1,0 +1,58 @@
+import { use } from "react";
+import type { Metadata } from "next";
+import { useTranslations } from "next-intl";
+import { setRequestLocale, getTranslations } from "next-intl/server";
+import { BODY, FreeProductPage, H2, H3, SUB } from "@/components/shop/FreeProductPage";
+import { buildMetadata } from "@/lib/seo/metadata";
+import { cn } from "@/lib/cn";
+import type { Locale } from "@/lib/i18n/routing";
+
+/** The four steps of the 3D game setup. The full file lives in the PDF. */
+const STEPS = ["folder", "models", "film", "sentence"] as const;
+const INSIDE = ["file", "download", "install"] as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "gameSetup" });
+  return buildMetadata({
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    path: "/skills/3d-game-setup",
+    locale: locale as Locale,
+  });
+}
+
+/** A free product: the PDF by email with the setup zip linked, no price, no checkout. */
+export default function GameSetupPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
+  const t = useTranslations("gameSetup");
+
+  return (
+    <FreeProductPage productId="3d-game-setup" ns="gameSetup" items={INSIDE}>
+      <section id="steps" aria-labelledby="steps-heading" className="mt-[var(--space-22)]">
+        <h2 id="steps-heading" className={H2}>{t("steps.title")}</h2>
+        <p dir="auto" className={SUB}>{t("steps.sub")}</p>
+        <ol className="mt-[var(--space-8)] grid gap-[var(--space-8)] md:grid-cols-2">
+          {STEPS.map((step, i) => (
+            <li key={step} className="border-t-2 border-hairline pt-[var(--space-4)]">
+              <span aria-hidden className="font-mono text-[length:var(--text-sm)] text-signal-text">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <h3 dir="auto" className={cn(H3, "mt-[var(--space-2)]")}>{t(`steps.${step}.title`)}</h3>
+              <p dir="auto" className={BODY}>{t(`steps.${step}.body`)}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </FreeProductPage>
+  );
+}

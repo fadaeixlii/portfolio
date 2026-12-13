@@ -1397,6 +1397,54 @@
       "sub": "Vier pagina's: het bestand, wat elk deel doet, de installatieregels en de zin. Gratis, naar je inbox gestuurd."
     }
   },
+  "gameSetup": {
+    "metaTitle": "3D Game Setup: de CLAUDE.md achter het kleine-planeetspel (gratis pdf)",
+    "metaDescription": "Het ene bestand dat van één zin een 3D-browsergame maakte die je met de pijltjestoetsen bestuurt: CLAUDE.md, de recorder waarmee Claude zijn eigen game filmt en controleert, en de gratis modellen die het ophaalt. Een gratis pdf, per e-mail.",
+    "line1": "3D Game Setup",
+    "line2": "Eén zin, één bestand",
+    "sub": "De CLAUDE.md die van één gewone zin een kleine planeet maakte waarop je kunt rijden, de recorder die hem filmt en de gratis modellen waarmee hij wordt gebouwd.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Een kleine rode woestijnplaneet bij zonsondergang met een fietsspoor eromheen, uit een 3D-browsergame die Claude Code uit één zin bouwde.",
+    "steps": {
+      "title": "Zo werkt het",
+      "sub": "Dezelfde Claude Code. De map doet het werk.",
+      "folder": {
+        "title": "Eén bestand in een lege map",
+        "body": "Zet CLAUDE.md in een nieuwe map. Claude Code leest de regels voordat je het eerste woord typt: zwaartekracht van de planeet, licht als in een film, detail op studioniveau."
+      },
+      "models": {
+        "title": "Gratis modellen, voor je opgehaald",
+        "body": "Een klein hulpmiddel zoekt low-poly modellen op Polyfork en downloadt ze, met de bronvermelding erbij. Luchten en texturen komen van Poly Haven."
+      },
+      "film": {
+        "title": "Hij filmt en controleert zijn eigen game",
+        "body": "Een recorder speelt de game beeld voor beeld en drukt op het juiste moment de toetsen in. Claude Code bekijkt de clips en repareert wat goedkoop oogt."
+      },
+      "sentence": {
+        "title": "Dan één zin",
+        "body": "\"Build a tiny red-canyon planet at sunset where a BMX rider circles the whole world...\" Vervang de wereld door die van jou."
+      }
+    },
+    "inside": {
+      "title": "Ook in de pdf",
+      "file": {
+        "title": "De volledige CLAUDE.md",
+        "body": "Alles, woord voor woord, met een notitie over wat elk deel doet."
+      },
+      "download": {
+        "title": "De setup als download",
+        "body": "De e-mail linkt naar een zip met CLAUDE.md, de recorder, het modelhulpmiddel en een setup-README, 14 dagen lang. Vrij te gebruiken en aan te passen."
+      },
+      "install": {
+        "title": "Elke installatieregel",
+        "body": "Node, FFmpeg, de gratis three.js-skills en de recorder, klaar om te plakken, plus de zin om te typen."
+      }
+    },
+    "get": {
+      "heading": "Haal de pdf op",
+      "sub": "Zes pagina's: het bestand volledig, wat elk deel doet, de installatieregels en de zin. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",
