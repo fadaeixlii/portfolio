@@ -1397,6 +1397,54 @@
       "sub": "Four pages: the file, what each part does, the install lines and the sentence. Free, sent to your inbox."
     }
   },
+  "gameSetup": {
+    "metaTitle": "3D Game Setup: the CLAUDE.md behind the tiny planet game (free PDF)",
+    "metaDescription": "The one file that turned one sentence into a 3D browser game you can ride with the arrow keys: CLAUDE.md, the recorder that lets Claude film and check its own game, and the free models it pulls in. A free PDF, sent by email.",
+    "line1": "3D Game Setup",
+    "line2": "One sentence, one file",
+    "sub": "The CLAUDE.md that turned one plain sentence into a tiny planet you can ride, the recorder that films it, and the free models it builds with.",
+    "fileNote": "Free. 6 pages in English, sent to your inbox.",
+    "coverAlt": "A tiny red desert planet at sunset with a bike trail round it, from a 3D browser game Claude Code built from one sentence.",
+    "steps": {
+      "title": "How it works",
+      "sub": "Same Claude Code. The folder does the work.",
+      "folder": {
+        "title": "One file in an empty folder",
+        "body": "Put CLAUDE.md in a new folder. Claude Code reads its rules before your first word: planet gravity, light like a film, studio-level detail."
+      },
+      "models": {
+        "title": "Free models, pulled for you",
+        "body": "A small tool finds low-poly models on Polyfork and downloads them, with the credits written for you. Skies and textures come from Poly Haven."
+      },
+      "film": {
+        "title": "It films and checks its own game",
+        "body": "A recorder plays the game frame by frame and presses the keys on cue. Claude Code looks at the clips and fixes what looks cheap."
+      },
+      "sentence": {
+        "title": "Then one sentence",
+        "body": "\"Build a tiny red-canyon planet at sunset where a BMX rider circles the whole world...\" Swap in your own world."
+      }
+    },
+    "inside": {
+      "title": "Also in the PDF",
+      "file": {
+        "title": "The full CLAUDE.md",
+        "body": "All of it, word for word, with a note on what each part does."
+      },
+      "download": {
+        "title": "The setup as a download",
+        "body": "The email links a zip with CLAUDE.md, the recorder, the model tool and a setup README, for 14 days. Free to use and change."
+      },
+      "install": {
+        "title": "Every install line",
+        "body": "Node, FFmpeg, the free three.js skills and the recorder, ready to paste, plus the sentence to type."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages: the file in full, what each part does, the install lines and the sentence. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",
