@@ -1445,6 +1445,60 @@
       "sub": "Sechs Seiten: die Datei komplett, was jeder Teil bewirkt, die Installationszeilen und der Satz. Kostenlos, per E-Mail in dein Postfach."
     }
   },
+  "pdfReader": {
+    "metaTitle": "Local PDF Reader Setup: Claude Code liest deine PDFs auf deinem Laptop (kostenloses PDF)",
+    "metaDescription": "So liest Claude Code deine Scans, Rechnungen und PDFs auf deinem eigenen Laptop, mit OCRia nano, einem 55 MB kleinen Lesemodell von LlamaIndex, das keine Grafikkarte braucht. Vier Schritte, eine Zeile in CLAUDE.md und der ehrliche Haken. Ein kostenloses PDF, per E-Mail.",
+    "line1": "Local PDF Reader Setup",
+    "line2": "55 MB, keine Grafikkarte",
+    "sub": "Claude Code liest deine Scans, Rechnungen und PDFs auf deinem eigenen Laptop. Nichts wird hochgeladen.",
+    "fileNote": "Kostenlos. 3 Seiten auf Englisch, per E-Mail in dein Postfach.",
+    "coverAlt": "Eine gescannte Klempner-Rechnung mit orangen Rahmen um jeden Textblock, den das Modell gelesen hat, unter den Worten AI reads your scans und no graphics card.",
+    "what": {
+      "title": "Was es ist",
+      "body": "OCRia nano 1.5 ist ein kleines Lesemodell von LlamaIndex (55 MB). Es läuft in LiteParse, ihrem kostenlosen PDF-Reader, auf einem normalen Prozessor, ohne Grafikkarte. Der liteparse-Skill und eine Zeile in CLAUDE.md sorgen dafür, dass Claude Code es für jedes Dokument nutzt."
+    },
+    "steps": {
+      "title": "Einmal einrichten",
+      "sub": "Du brauchst Claude Code, Python 3 und Node 18+. Jede Zeile steht im PDF, fertig zum Einfügen.",
+      "reader": {
+        "title": "Den Reader installieren",
+        "body": "Eine pip-Zeile installiert LiteParse, den kostenlosen PDF-Reader von LlamaIndex."
+      },
+      "model": {
+        "title": "Das 55-MB-Modell laden",
+        "body": "Ein LiteParse-Befehl lädt OCRia nano herunter. Danach liest es deine gescannten Seiten standardmäßig."
+      },
+      "skill": {
+        "title": "Den Skill von LlamaIndex hinzufügen",
+        "body": "Eine npx-Zeile fügt Claude Code ihren liteparse-Skill hinzu."
+      },
+      "rule": {
+        "title": "Eine Zeile in CLAUDE.md",
+        "body": "Sie sagt Claude Code, jedes PDF, jeden Scan und jedes Bild eines Dokuments lokal mit dem Skill zu lesen. Die Zeile liegt im Setup-Ordner."
+      }
+    },
+    "catch": "Der ehrliche Haken: Bei alten, verblassten Scans ist es schwach (28 von 100 im eigenen Test von LlamaIndex mit alten Scans). Prüf jede Zahl, auf die es ankommt.",
+    "credit": "LiteParse steht unter der Apache-2.0-Lizenz. Die OCRia-nano-Gewichte stehen unter der OCRia-nano Model License: kostenlos für private Nutzung, Forschung und Organisationen mit unter $2M Jahresumsatz und unter $2M Finanzierung insgesamt. Darüber brauchst du ihre kommerzielle Lizenz.",
+    "inside": {
+      "title": "Was in der E-Mail ist",
+      "pdf": {
+        "title": "Das PDF",
+        "body": "Drei Seiten: die vier Schritte, die Regel für CLAUDE.md und der ehrliche Haken."
+      },
+      "test": {
+        "title": "Eine Testrechnung und unser Lauf",
+        "body": "Eine erfundene gescannte Rechnung, die eine Zeile, die sie liest, und die echte Ausgabe aus unserem Lauf."
+      },
+      "download": {
+        "title": "Der Setup-Ordner",
+        "body": "Die E-Mail verlinkt eine Zip-Datei mit CLAUDE.md, der Testrechnung und einer README, 14 Tage lang. Frei nutzbar und anpassbar."
+      }
+    },
+    "get": {
+      "heading": "Das PDF holen",
+      "sub": "Drei Seiten: die vier Schritte, die Regel für CLAUDE.md, eine Testrechnung und der ehrliche Haken. Kostenlos, per E-Mail in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
