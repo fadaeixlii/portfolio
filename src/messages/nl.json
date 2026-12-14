@@ -1445,6 +1445,60 @@
       "sub": "Zes pagina's: het bestand volledig, wat elk deel doet, de installatieregels en de zin. Gratis, in je inbox."
     }
   },
+  "localPdfReader": {
+    "metaTitle": "Local PDF Reader Setup: Claude Code leest je pdf's op je eigen laptop (gratis pdf)",
+    "metaDescription": "Laat Claude Code je scans, facturen en pdf's op je eigen laptop lezen met OCRia nano, een leesmodel van 55 MB van LlamaIndex dat geen videokaart nodig heeft. Vier stappen, één regel in CLAUDE.md en het eerlijke nadeel. Een gratis pdf, per e-mail.",
+    "line1": "Local PDF Reader Setup",
+    "line2": "55 MB, geen videokaart",
+    "sub": "Claude Code leest je scans, facturen en pdf's op je eigen laptop. Er wordt niets geüpload.",
+    "fileNote": "Gratis. 3 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Een gescande loodgietersfactuur met oranje kaders rond elk tekstblok dat het model las, onder de woorden AI reads your scans en no graphics card.",
+    "what": {
+      "title": "Wat het is",
+      "body": "OCRia nano 1.5 is een klein leesmodel van LlamaIndex (55 MB). Het draait in LiteParse, hun gratis pdf-lezer, op een gewone processor, zonder videokaart. De liteparse-skill en één regel in CLAUDE.md zorgen dat Claude Code het voor elk document gebruikt."
+    },
+    "steps": {
+      "title": "Eén keer instellen",
+      "sub": "Je hebt Claude Code, Python 3 en Node 18+ nodig. Elke regel staat in de pdf, klaar om te plakken.",
+      "reader": {
+        "title": "Installeer de lezer",
+        "body": "Eén pip-regel installeert LiteParse, de gratis pdf-lezer van LlamaIndex."
+      },
+      "model": {
+        "title": "Haal het model van 55 MB op",
+        "body": "Eén LiteParse-commando downloadt OCRia nano. Daarna leest het standaard je gescande pagina's."
+      },
+      "skill": {
+        "title": "Voeg de skill van LlamaIndex toe",
+        "body": "Eén npx-regel voegt hun liteparse-skill toe aan Claude Code."
+      },
+      "rule": {
+        "title": "Eén regel in CLAUDE.md",
+        "body": "Die zegt Claude Code dat het elke pdf, scan of afbeelding van een document lokaal leest, met de skill. De regel staat in de setup-map."
+      }
+    },
+    "catch": "Het eerlijke nadeel: het is zwak bij oude, vervaagde scans (28 op 100 in de eigen test van LlamaIndex met oude scans). Controleer elk getal dat ertoe doet.",
+    "credit": "LiteParse valt onder de Apache 2.0-licentie. De OCRia-nano-gewichten vallen onder de OCRia-nano Model License: gratis voor persoonlijk gebruik, onderzoek en organisaties met minder dan $2M jaaromzet en minder dan $2M financiering in totaal. Daarboven heb je hun commerciële licentie nodig.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De pdf",
+        "body": "Drie pagina's: de vier stappen, de regel voor CLAUDE.md en het eerlijke nadeel."
+      },
+      "test": {
+        "title": "Een testfactuur en onze run",
+        "body": "Een verzonnen gescande factuur, de ene regel die hem leest, en de echte uitvoer van onze run."
+      },
+      "download": {
+        "title": "De setup-map",
+        "body": "De e-mail linkt naar een zip met CLAUDE.md, de testfactuur en een README, 14 dagen lang. Vrij te gebruiken en aan te passen."
+      }
+    },
+    "get": {
+      "heading": "Haal de pdf op",
+      "sub": "Drie pagina's: de vier stappen, de regel voor CLAUDE.md, een testfactuur en het eerlijke nadeel. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

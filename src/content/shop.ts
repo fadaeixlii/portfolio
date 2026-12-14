@@ -190,6 +190,7 @@ export const SHOP_PRODUCTS = {
     poster: "/shop/website-setup/cover.webp",
   },
   "3d-game-setup": { name: "3D Game Setup", free: true, pdf: "3d-game-setup.pdf", zip: "3d-game-setup.zip", poster: "/shop/3d-game-setup/cover.webp" },
+  "local-pdf-reader": { name: "Local PDF Reader Setup", free: true, pdf: "local-pdf-reader.pdf", zip: "local-pdf-reader.zip", poster: "/shop/local-pdf-reader/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

@@ -1445,6 +1445,60 @@
       "sub": "Six pages: the file in full, what each part does, the install lines and the sentence. Free, sent to your inbox."
     }
   },
+  "localPdfReader": {
+    "metaTitle": "Local PDF Reader Setup: Claude Code reads your PDFs on your laptop (free PDF)",
+    "metaDescription": "Make Claude Code read your scans, invoices and PDFs on your own laptop with OCRia nano, a 55 MB reading model from LlamaIndex that needs no graphics card. Four steps, one CLAUDE.md line and the honest catch. A free PDF, sent by email.",
+    "line1": "Local PDF Reader Setup",
+    "line2": "55 MB, no graphics card",
+    "sub": "Claude Code reads your scans, invoices and PDFs on your own laptop. Nothing is uploaded.",
+    "fileNote": "Free. 3 pages in English, sent to your inbox.",
+    "coverAlt": "A scanned plumbing invoice with orange boxes round each block of text the model read, under the words AI reads your scans and no graphics card.",
+    "what": {
+      "title": "What it is",
+      "body": "OCRia nano 1.5 is a small reading model from LlamaIndex (55 MB). It runs inside LiteParse, their free PDF reader, on a normal processor, with no graphics card. The liteparse skill plus one line in CLAUDE.md make Claude Code use it for every document."
+    },
+    "steps": {
+      "title": "Set it up once",
+      "sub": "You need Claude Code, Python 3 and Node 18+. Every line is in the PDF, ready to paste.",
+      "reader": {
+        "title": "Install the reader",
+        "body": "One pip line installs LiteParse, the free PDF reader from LlamaIndex."
+      },
+      "model": {
+        "title": "Pull the 55 MB model",
+        "body": "One LiteParse command downloads OCRia nano. After that, it reads your scanned pages by default."
+      },
+      "skill": {
+        "title": "Add LlamaIndex's skill",
+        "body": "One npx line adds their liteparse skill to Claude Code."
+      },
+      "rule": {
+        "title": "Add one line to CLAUDE.md",
+        "body": "It tells Claude Code to read any PDF, scan or image of a document locally, with the skill. The line is in the setup folder."
+      }
+    },
+    "catch": "The honest catch: it is weak on old, faded scans (28 out of 100 on LlamaIndex's own old-scans test). Check any number that matters.",
+    "credit": "LiteParse is under the Apache 2.0 licence. The OCRia-nano weights are under the OCRia-nano Model License: free for personal use, research, and organisations under $2M in yearly revenue and $2M in total funding. Above that, you need their commercial licence.",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The PDF",
+        "body": "Three pages: the four steps, the CLAUDE.md rule and the honest catch."
+      },
+      "test": {
+        "title": "A test invoice and our run",
+        "body": "A made-up scanned invoice, the one line that reads it, and the real output from our run."
+      },
+      "download": {
+        "title": "The setup folder",
+        "body": "The email links a zip with CLAUDE.md, the test invoice and a README, for 14 days. Free to use and change."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Three pages: the four steps, the CLAUDE.md rule, a test invoice and the honest catch. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "تست نشت کش هوش مصنوعی: ۵ بررسی و یک تست برای اپت",
     "metaDescription": "آیا کش هوش مصنوعی‌ات جواب یک نفر را به کس دیگری می‌دهد؟ پنج بررسی و یک تست آماده به TypeScript، از یک کلینیک آزمایشی با ۱۰۰۰ سؤال. رایگان با ایمیل.",
