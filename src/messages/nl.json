@@ -1445,7 +1445,7 @@
       "sub": "Zes pagina's: het bestand volledig, wat elk deel doet, de installatieregels en de zin. Gratis, in je inbox."
     }
   },
-  "pdfReader": {
+  "localPdfReader": {
     "metaTitle": "Local PDF Reader Setup: Claude Code leest je pdf's op je eigen laptop (gratis pdf)",
     "metaDescription": "Laat Claude Code je scans, facturen en pdf's op je eigen laptop lezen met OCRia nano, een leesmodel van 55 MB van LlamaIndex dat geen videokaart nodig heeft. Vier stappen, één regel in CLAUDE.md en het eerlijke nadeel. Een gratis pdf, per e-mail.",
     "line1": "Local PDF Reader Setup",

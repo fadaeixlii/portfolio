@@ -1445,7 +1445,7 @@
       "sub": "Έξι σελίδες: το αρχείο ολόκληρο, τι κάνει κάθε μέρος, οι γραμμές εγκατάστασης και η πρόταση. Δωρεάν, στο email σου."
     }
   },
-  "pdfReader": {
+  "localPdfReader": {
     "metaTitle": "Local PDF Reader Setup: το Claude Code διαβάζει τα PDF σου στο laptop σου (δωρεάν PDF)",
     "metaDescription": "Κάνε το Claude Code να διαβάζει τα scans, τα τιμολόγια και τα PDF σου στο δικό σου laptop με το OCRia nano, ένα μοντέλο ανάγνωσης 55 MB από τη LlamaIndex που δεν χρειάζεται κάρτα γραφικών. Τέσσερα βήματα, μία γραμμή στο CLAUDE.md και το ειλικρινές μειονέκτημα. Ένα δωρεάν PDF, με email.",
     "line1": "Local PDF Reader Setup",

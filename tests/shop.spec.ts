@@ -874,6 +874,8 @@ test("skills list pages through every product, paid and free", async ({ page, re
     }
     await expect(cards).toHaveCount(ids.length);
     for (const [i, id] of ids.entries()) await expect(cards.nth(i)).toHaveAttribute("href", `/en/skills/${id}`);
+    // The card's words come from the namespace named after the id.
+    if (n === 0) await expect(cards.first()).toContainText("Local PDF Reader Setup");
     if (n === 2) await expect(cards.nth(2)).toContainText("€5");
     if (n === 3) {
       await expect(cards.first()).toContainText("Free");

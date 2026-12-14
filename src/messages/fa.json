@@ -1445,7 +1445,7 @@
       "sub": "Six pages: the file in full, what each part does, the install lines and the sentence. Free, sent to your inbox."
     }
   },
-  "pdfReader": {
+  "localPdfReader": {
     "metaTitle": "Local PDF Reader Setup: Claude Code reads your PDFs on your laptop (free PDF)",
     "metaDescription": "Make Claude Code read your scans, invoices and PDFs on your own laptop with OCRia nano, a 55 MB reading model from LlamaIndex that needs no graphics card. Four steps, one CLAUDE.md line and the honest catch. A free PDF, sent by email.",
     "line1": "Local PDF Reader Setup",

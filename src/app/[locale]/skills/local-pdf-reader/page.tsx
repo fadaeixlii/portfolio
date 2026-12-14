@@ -17,7 +17,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "pdfReader" });
+  const t = await getTranslations({ locale, namespace: "localPdfReader" });
   return buildMetadata({
     title: t("metaTitle"),
     description: t("metaDescription"),
@@ -34,10 +34,10 @@ export default function PdfReaderPage({
 }) {
   const { locale } = use(params);
   setRequestLocale(locale);
-  const t = useTranslations("pdfReader");
+  const t = useTranslations("localPdfReader");
 
   return (
-    <FreeProductPage productId="local-pdf-reader" ns="pdfReader" items={INSIDE}>
+    <FreeProductPage productId="local-pdf-reader" ns="localPdfReader" items={INSIDE}>
       <section id="what" aria-labelledby="what-heading" className="mt-[var(--space-22)]">
         <h2 id="what-heading" className={H2}>{t("what.title")}</h2>
         <p dir="auto" className={SUB}>{t("what.body")}</p>
