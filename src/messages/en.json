@@ -1301,7 +1301,7 @@
       "sub": "Six pages: the four styles, the prompt behind each example, the download link, the three install steps and how to make the MP4. Free, sent to your inbox."
     }
   },
-  "livingWorlds": {
+  "living3dWorlds": {
     "metaTitle": "Living 3D Worlds: a free Claude Code skill (PDF)",
     "metaDescription": "A free Claude Code skill that builds detailed, living 3D worlds from free low-poly models and films them as vertical MP4s. With the prompts behind a sunken reef, a rainy Tokyo street, a volcano valley and a snow globe. A free PDF, sent by email.",
     "line1": "Living 3D Worlds",
@@ -1397,7 +1397,7 @@
       "sub": "Four pages: the file, what each part does, the install lines and the sentence. Free, sent to your inbox."
     }
   },
-  "gameSetup": {
+  "3dGameSetup": {
     "metaTitle": "3D Game Setup: the CLAUDE.md behind the tiny planet game (free PDF)",
     "metaDescription": "The one file that turned one sentence into a 3D browser game you can ride with the arrow keys: CLAUDE.md, the recorder that lets Claude film and check its own game, and the free models it pulls in. A free PDF, sent by email.",
     "line1": "3D Game Setup",

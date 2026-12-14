@@ -17,7 +17,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "gameSetup" });
+  const t = await getTranslations({ locale, namespace: "3dGameSetup" });
   return buildMetadata({
     title: t("metaTitle"),
     description: t("metaDescription"),
@@ -34,10 +34,10 @@ export default function GameSetupPage({
 }) {
   const { locale } = use(params);
   setRequestLocale(locale);
-  const t = useTranslations("gameSetup");
+  const t = useTranslations("3dGameSetup");
 
   return (
-    <FreeProductPage productId="3d-game-setup" ns="gameSetup" items={INSIDE}>
+    <FreeProductPage productId="3d-game-setup" ns="3dGameSetup" items={INSIDE}>
       <section id="steps" aria-labelledby="steps-heading" className="mt-[var(--space-22)]">
         <h2 id="steps-heading" className={H2}>{t("steps.title")}</h2>
         <p dir="auto" className={SUB}>{t("steps.sub")}</p>
