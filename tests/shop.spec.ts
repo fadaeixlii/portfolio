@@ -891,3 +891,24 @@ test("skills list pages through every product, paid and free", async ({ page, re
   expect((await request.get("/en/skills/page/1")).status()).toBe(404);
   expect((await request.get("/en/skills/page/5")).status()).toBe(404);
 });
+
+// Each card reads its words from the namespace named after the product id
+// ("living-3d-worlds" -> "living3dWorlds"). A wrong name renders next-intl's
+// fallback, the raw "namespace.key", so no card may show one.
+test("every /skills card shows words, never a raw message key", async ({ page }) => {
+  const key = /^\s*[\w-]+(\.[\w-]+)+\s*$/;
+  let seen = 0;
+  for (let n = 1; ; n++) {
+    const res = await page.goto(n === 1 ? "/en/skills" : `/en/skills/page/${n}`);
+    if (res?.status() === 404) break;
+    const cards = page.locator("main a").filter({ has: page.locator("h2") });
+    for (const card of await cards.all()) {
+      for (const text of [card.locator("h2"), card.locator("p")]) {
+        await expect(text).toHaveText(/[A-Za-z]{2,}/);
+        await expect(text).not.toHaveText(key);
+      }
+      seen++;
+    }
+  }
+  expect(seen).toBeGreaterThan(6); // it really paged past page 1
+});

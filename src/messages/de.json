@@ -1301,7 +1301,7 @@
       "sub": "Sechs Seiten: die vier Stile, der Prompt hinter jedem Beispiel, der Download-Link, die drei Installationsschritte und wie die MP4 entsteht. Kostenlos, direkt in dein Postfach."
     }
   },
-  "livingWorlds": {
+  "living3dWorlds": {
     "metaTitle": "Living 3D Worlds: ein kostenloser Claude-Code-Skill (PDF)",
     "metaDescription": "Ein kostenloser Claude-Code-Skill, der aus kostenlosen Low-Poly-Modellen detailreiche, lebendige 3D-Welten baut und sie als vertikale MP4s filmt. Mit den Prompts hinter einem versunkenen Riff, einer verregneten Straße in Tokio, einem Vulkantal und einer Schneekugel. Ein kostenloses PDF per E-Mail.",
     "line1": "Living 3D Worlds",
@@ -1397,7 +1397,7 @@
       "sub": "Vier Seiten: die Datei, was jeder Teil bewirkt, die Installationszeilen und der Satz. Kostenlos, per E-Mail in dein Postfach."
     }
   },
-  "gameSetup": {
+  "3dGameSetup": {
     "metaTitle": "3D Game Setup: die CLAUDE.md hinter dem Mini-Planeten-Spiel (kostenloses PDF)",
     "metaDescription": "Die eine Datei, die aus einem Satz ein 3D-Browserspiel gemacht hat, das du mit den Pfeiltasten steuerst: CLAUDE.md, der Recorder, mit dem Claude sein eigenes Spiel filmt und prüft, und die kostenlosen Modelle, die es sich holt. Ein kostenloses PDF, per E-Mail.",
     "line1": "3D Game Setup",

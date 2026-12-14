@@ -17,7 +17,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "livingWorlds" });
+  const t = await getTranslations({ locale, namespace: "living3dWorlds" });
   return buildMetadata({
     title: t("metaTitle"),
     description: t("metaDescription"),
@@ -34,10 +34,10 @@ export default function LivingWorldsPage({
 }) {
   const { locale } = use(params);
   setRequestLocale(locale);
-  const t = useTranslations("livingWorlds");
+  const t = useTranslations("living3dWorlds");
 
   return (
-    <FreeProductPage productId="living-3d-worlds" ns="livingWorlds" items={INSIDE}>
+    <FreeProductPage productId="living-3d-worlds" ns="living3dWorlds" items={INSIDE}>
       <section id="worlds" aria-labelledby="worlds-heading" className="mt-[var(--space-22)]">
         <h2 id="worlds-heading" className={H2}>{t("worlds.title")}</h2>
         <p dir="auto" className={SUB}>{t("worlds.sub")}</p>

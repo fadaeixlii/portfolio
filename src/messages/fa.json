@@ -1301,7 +1301,7 @@
       "sub": "شش صفحه: چهار سبک، پرامپت پشت هر نمونه، لینک دانلود، سه قدم نصب و ساختن MP4. رایگان، مستقیم به صندوق ورودی شما."
     }
   },
-  "livingWorlds": {
+  "living3dWorlds": {
     "metaTitle": "Living 3D Worlds: یک مهارت رایگان Claude Code (PDF)",
     "metaDescription": "یک مهارت رایگان Claude Code که از مدل‌های رایگان low-poly دنیاهای سه‌بعدی زنده و پرجزئیات می‌سازد و از آن‌ها ویدیوی عمودی MP4 می‌گیرد. همراه با پرامپت‌های پشت یک آبسنگ مرجانی زیر دریا، یک خیابان بارانی در توکیو، یک دره‌ی آتشفشانی و یک گوی برفی. یک PDF رایگان که با ایمیل فرستاده می‌شود.",
     "line1": "Living 3D Worlds",
@@ -1397,7 +1397,7 @@
       "sub": "Four pages: the file, what each part does, the install lines and the sentence. Free, sent to your inbox."
     }
   },
-  "gameSetup": {
+  "3dGameSetup": {
     "metaTitle": "3D Game Setup: the CLAUDE.md behind the tiny planet game (free PDF)",
     "metaDescription": "The one file that turned one sentence into a 3D browser game you can ride with the arrow keys: CLAUDE.md, the recorder that lets Claude film and check its own game, and the free models it pulls in. A free PDF, sent by email.",
     "line1": "3D Game Setup",
