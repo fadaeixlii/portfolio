@@ -777,6 +777,55 @@ test("sitemap lists the local PDF reader page and it answers in every locale", a
   }
 });
 
+// /skills/same-answer-twice: a free product built like local-pdf-reader.
+// Only the PDF, by email: no zip, and the PDF is never public.
+for (const [locale, { email, send }] of Object.entries(EDITOR)) {
+  test(`${locale}: same answer twice asks for an email and lists the five tips`, async ({ page, request }) => {
+    expect((await page.goto(`/${locale}/skills/same-answer-twice`))?.status()).toBe(200);
+    const forms = page.locator("main form");
+    await expect(forms).toHaveCount(2);
+    for (const form of await forms.all()) {
+      await expect(form.getByRole("textbox", { name: email })).toHaveAttribute("type", "email");
+      await expect(form.getByRole("button", { name: send })).toBeVisible();
+    }
+    await expect(page.locator("main img")).toHaveCount(1);
+    await expect(page.locator("main img")).toHaveAttribute("src", /same-answer-twice%2Fcover\.webp/);
+    await expect(page.locator("#steps li")).toHaveCount(5);
+    await expect(page.locator("#inside li")).toHaveCount(3);
+    await expect(page.locator("#what")).toContainText("80");
+    await expect(page.locator("#credit")).toContainText("Horace He");
+    await expect(page.locator("main")).not.toContainText(/official|—|@\w/i);
+    await expect(page.locator('main a[download], main a[href$=".pdf"], main a[href$=".zip"], main a[href*="drive.google"]')).toHaveCount(0);
+    await expect(page.locator("#buy")).toHaveCount(0);
+
+    for (const path of ["/shop/same-answer-twice/same-answer-twice.pdf", "/shop/same-answer-twice.pdf"]) {
+      expect((await request.get(path)).status(), path).toBe(404);
+    }
+  });
+}
+
+test("same answer twice form asks for its own product", async ({ page }) => {
+  const bodies: unknown[] = [];
+  await page.route("**/api/shop/lead", async (route) => {
+    bodies.push(route.request().postDataJSON());
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/en/skills/same-answer-twice");
+  const form = page.locator("main form").last();
+  await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
+  await form.getByRole("button", { name: "Email me the PDF" }).click();
+  await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
+  expect(bodies).toEqual([{ productId: "same-answer-twice", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
+});
+
+test("sitemap lists the same answer twice page and it answers in every locale", async ({ request }) => {
+  const xml = await (await request.get("/sitemap.xml")).text();
+  for (const locale of ["en", "de", "nl", "fa", "el"]) {
+    expect(xml).toContain(`/${locale}/skills/same-answer-twice</loc>`);
+    expect((await request.get(`/${locale}/skills/same-answer-twice`)).status()).toBe(200);
+  }
+});
+
 // The five small free products from the trial reels (2026-12-07): one shared
 // page each, the PDF by email, the files never public (the zips are a link in
 // the email, served by /api/shop/file).
@@ -860,11 +909,11 @@ test("skills list pages through every product, paid and free", async ({ page, re
   await page.goto("/en/skills");
   const cards = page.locator("main a").filter({ has: page.locator("h2") });
   const pages = [
-    ["local-pdf-reader", "3d-game-setup", "website-setup", "living-3d-worlds", "real-job-styles", "claude-limits"],
-    ["self-fix", "bold-styles", "video-styles", "showreel-prompts", "ai-video-editor", "motion-tips"],
-    ["first-skim", "one-folder-studio", "trail-reel", "lights-on", "paper-trail", "ink-motion"],
+    ["same-answer-twice", "local-pdf-reader", "3d-game-setup", "website-setup", "living-3d-worlds", "real-job-styles"],
+    ["claude-limits", "self-fix", "bold-styles", "video-styles", "showreel-prompts", "ai-video-editor"],
+    ["motion-tips", "first-skim", "one-folder-studio", "trail-reel", "lights-on", "paper-trail"],
     // The five small reel resources come last, after every pack and guide.
-    ["tictactoe", "jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
+    ["ink-motion", "tictactoe", "jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
   ];
   const pager = page.getByRole("navigation", { name: "Pages" });
   for (const [n, ids] of pages.entries()) {
@@ -875,11 +924,11 @@ test("skills list pages through every product, paid and free", async ({ page, re
     await expect(cards).toHaveCount(ids.length);
     for (const [i, id] of ids.entries()) await expect(cards.nth(i)).toHaveAttribute("href", `/en/skills/${id}`);
     // The card's words come from the namespace named after the id.
-    if (n === 0) await expect(cards.first()).toContainText("Local PDF Reader Setup");
-    if (n === 2) await expect(cards.nth(2)).toContainText("€5");
+    if (n === 0) await expect(cards.first()).toContainText("Same Answer Twice");
+    if (n === 2) await expect(cards.nth(3)).toContainText("€5");
     if (n === 3) {
-      await expect(cards.first()).toContainText("Free");
-      await expect(cards.first().locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
+      await expect(cards.nth(1)).toContainText("Free");
+      await expect(cards.nth(1).locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
     }
   }
   await expect(pager.getByRole("link", { name: "Next" })).toHaveCount(0);

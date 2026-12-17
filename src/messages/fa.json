@@ -1499,6 +1499,64 @@
       "sub": "Three pages: the four steps, the CLAUDE.md rule, a test invoice and the honest catch. Free, sent to your inbox."
     }
   },
+  "sameAnswerTwice": {
+    "metaTitle": "Same Answer Twice: why AI changes its answer, and five fixes (free PDF)",
+    "metaDescription": "Why AI gives a different answer to the same question, and five ways to get the same answer twice. From Thinking Machines Lab's test: one question, asked 1,000 times, 80 different answers. A free PDF, sent by email.",
+    "line1": "Same Answer Twice",
+    "line2": "1,000 asks, 80 answers",
+    "sub": "Why AI gives a different answer to the same question, and five ways to get the same answer twice.",
+    "fileNote": "Free. 2 pages in English, sent to your inbox.",
+    "coverAlt": "A big orange number 4 on a desk in front of an old keyboard, under the words This tiny bit changes AI's answer.",
+    "what": {
+      "title": "What it is",
+      "body": "A computer adds numbers with a tiny rounding error, so the order of the sums can change the total. An AI server adds your question in with everyone else's from that same second, and that crowd sets the order. Thinking Machines Lab asked one question 1,000 times with randomness off and got 80 different answers."
+    },
+    "steps": {
+      "title": "Five ways to get the same answer",
+      "sub": "The first four work in any chat or API. The fifth is for people who run their own model.",
+      "temperature": {
+        "title": "Turn temperature to 0",
+        "body": "Temperature is the randomness setting. At 0 the AI always picks its most likely next word. It removes the dice roll, not the order effect."
+      },
+      "seed": {
+        "title": "Set a seed",
+        "body": "Where the tool offers a seed setting, set it. OpenAI calls its seed best effort: it helps, it does not promise."
+      },
+      "keep": {
+        "title": "Keep the good answer",
+        "body": "When an answer has to stay the same, like a price, a policy line or a summary you shared, save it and reuse it instead of asking again."
+      },
+      "three": {
+        "title": "Ask three times when it matters",
+        "body": "If the three answers differ, two answers are almost tied. Ask the question more precisely, or check it yourself."
+      },
+      "own": {
+        "title": "Running your own model? Fix the order",
+        "body": "Thinking Machines' free batch_invariant_ops makes the sums run in one fixed order. In their test, all 1,000 answers came out the same. It is slower: 26 s became 42 s."
+      }
+    },
+    "catch": "The honest catch: tips 1 to 4 lower the drift. Only tip 5 removes it, and only on your own model.",
+    "credit": "Source: Thinking Machines Lab, \"Defeating Nondeterminism in LLM Inference\", by Horace He.",
+    "inside": {
+      "title": "What's in the email",
+      "why": {
+        "title": "Why the answer changes",
+        "body": "The rounding error behind it, in plain words, with the 0.1 + 0.2 example."
+      },
+      "tips": {
+        "title": "The five tips",
+        "body": "What each one fixes, and what it does not."
+      },
+      "sources": {
+        "title": "The sources",
+        "body": "The Thinking Machines Lab test, OpenAI's note on seeds, and our own run of the sums."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Two pages: why the answer changes, the five tips and the sources. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "تست نشت کش هوش مصنوعی: ۵ بررسی و یک تست برای اپت",
     "metaDescription": "آیا کش هوش مصنوعی‌ات جواب یک نفر را به کس دیگری می‌دهد؟ پنج بررسی و یک تست آماده به TypeScript، از یک کلینیک آزمایشی با ۱۰۰۰ سؤال. رایگان با ایمیل.",

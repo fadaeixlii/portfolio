@@ -1499,6 +1499,64 @@
       "sub": "Drei Seiten: die vier Schritte, die Regel für CLAUDE.md, eine Testrechnung und der ehrliche Haken. Kostenlos, per E-Mail in dein Postfach."
     }
   },
+  "sameAnswerTwice": {
+    "metaTitle": "Same Answer Twice: warum KI ihre Antwort ändert, und fünf Lösungen (kostenloses PDF)",
+    "metaDescription": "Warum KI auf dieselbe Frage verschiedene Antworten gibt, und fünf Wege, zweimal dieselbe Antwort zu bekommen. Aus dem Test von Thinking Machines Lab: eine Frage, 1.000 Mal gestellt, 80 verschiedene Antworten. Ein kostenloses PDF, per E-Mail.",
+    "line1": "Same Answer Twice",
+    "line2": "1.000 Mal gefragt, 80 Antworten",
+    "sub": "Warum KI auf dieselbe Frage eine andere Antwort gibt, und fünf Wege, zweimal dieselbe Antwort zu bekommen.",
+    "fileNote": "Kostenlos. 2 Seiten auf Englisch, per E-Mail in dein Postfach.",
+    "coverAlt": "Eine große orange Zahl 4 auf einem Tisch vor einer alten Tastatur, unter den Worten This tiny bit changes AI's answer.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Ein Computer addiert Zahlen mit einem winzigen Rundungsfehler, deshalb kann die Reihenfolge der Additionen das Ergebnis ändern. Ein KI-Server rechnet deine Frage zusammen mit allen anderen aus derselben Sekunde, und diese Menge bestimmt die Reihenfolge. Thinking Machines Lab hat eine Frage 1.000 Mal ohne Zufall gestellt und 80 verschiedene Antworten bekommen."
+    },
+    "steps": {
+      "title": "Fünf Wege zur selben Antwort",
+      "sub": "Die ersten vier gehen in jedem Chat und jeder API. Der fünfte ist für alle, die ihr eigenes Modell betreiben.",
+      "temperature": {
+        "title": "Temperature auf 0 stellen",
+        "body": "Temperature ist die Zufallseinstellung. Bei 0 wählt die KI immer das wahrscheinlichste nächste Wort. Das entfernt den Würfelwurf, nicht den Effekt der Reihenfolge."
+      },
+      "seed": {
+        "title": "Einen Seed setzen",
+        "body": "Wo das Tool eine Seed-Einstellung anbietet, setz sie. OpenAI nennt seinen Seed best effort: Er hilft, verspricht aber nichts."
+      },
+      "keep": {
+        "title": "Die gute Antwort behalten",
+        "body": "Wenn eine Antwort gleich bleiben muss, etwa ein Preis, eine Richtlinie oder eine Zusammenfassung, die du geteilt hast, speicher sie und nutz sie wieder, statt neu zu fragen."
+      },
+      "three": {
+        "title": "Dreimal fragen, wenn es zählt",
+        "body": "Wenn die drei Antworten abweichen, liegen zwei Antworten fast gleichauf. Stell die Frage genauer oder prüf es selbst."
+      },
+      "own": {
+        "title": "Eigenes Modell? Die Reihenfolge festlegen",
+        "body": "Das kostenlose batch_invariant_ops von Thinking Machines lässt die Additionen in einer festen Reihenfolge laufen. In ihrem Test kamen alle 1.000 Antworten gleich heraus. Es ist langsamer: Aus 26 s wurden 42 s."
+      }
+    },
+    "catch": "Der ehrliche Haken: Tipps 1 bis 4 verringern die Abweichung. Nur Tipp 5 entfernt sie, und nur auf deinem eigenen Modell.",
+    "credit": "Quelle: Thinking Machines Lab, \"Defeating Nondeterminism in LLM Inference\", von Horace He.",
+    "inside": {
+      "title": "Was in der E-Mail ist",
+      "why": {
+        "title": "Warum sich die Antwort ändert",
+        "body": "Der Rundungsfehler dahinter, in einfachen Worten, mit dem Beispiel 0.1 + 0.2."
+      },
+      "tips": {
+        "title": "Die fünf Tipps",
+        "body": "Was jeder behebt, und was nicht."
+      },
+      "sources": {
+        "title": "Die Quellen",
+        "body": "Der Test von Thinking Machines Lab, der Hinweis von OpenAI zu Seeds und unser eigener Lauf der Additionen."
+      }
+    },
+    "get": {
+      "heading": "Das PDF holen",
+      "sub": "Zwei Seiten: warum sich die Antwort ändert, die fünf Tipps und die Quellen. Kostenlos, per E-Mail in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
