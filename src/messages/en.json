@@ -1557,6 +1557,64 @@
       "sub": "Two pages: why the answer changes, the five tips and the sources. Free, sent to your inbox."
     }
   },
+  "catalogHouse": {
+    "metaTitle": "The Catalog House: Claude builds a 1921 house in Blender (free PDF)",
+    "metaDescription": "Let Claude build a 3D house in Blender from one 1921 Sears catalog page. The free MCP for Blender add-on, the setup in five steps, the exact prompt and what happened in our run. A free PDF, sent by email.",
+    "line1": "The Catalog House",
+    "line2": "One 1921 page, one 3D house",
+    "sub": "Let Claude build a 3D house in Blender from one page of a 1921 house catalog. The setup, the exact prompt and what happened.",
+    "fileNote": "Free. 2 pages in English, sent to your inbox.",
+    "coverAlt": "Claude's Blender render of The Bower, a 1921 catalog house: brown siding, white porch columns, a sea-green hip roof with a dormer, a brick chimney and a stone foundation.",
+    "what": {
+      "title": "What it is",
+      "body": "Claude can't click around in Blender. With the free MCP for Blender add-on, it writes the Python behind the buttons, Blender runs it, and Claude checks a screenshot of what it made. We gave it one page of a 1921 Sears house catalog, The Bower, and it built the house room by room."
+    },
+    "steps": {
+      "title": "The setup in five steps",
+      "sub": "About 10 minutes on Windows. A Mac works the same, with brew install uv.",
+      "blender": {
+        "title": "Install Blender",
+        "body": "It is free. Open it once, so its add-on folder exists."
+      },
+      "uv": {
+        "title": "Install uv",
+        "body": "One command: winget install astral-sh.uv"
+      },
+      "connect": {
+        "title": "Connect Claude",
+        "body": "Run uvx mcp-for-blender setup. It finds Claude Code or Claude Desktop and installs the add-on."
+      },
+      "open": {
+        "title": "Open Blender",
+        "body": "The add-on starts its bridge on its own. Then start Claude Code in an empty folder."
+      },
+      "telemetry": {
+        "title": "Turn off telemetry (optional)",
+        "body": "The add-on sends an anonymous usage record. Set DISABLE_TELEMETRY=true to turn it off. We did."
+      }
+    },
+    "catch": "Fair warning: the add-on runs any Python Claude writes inside Blender. Save your own work first.",
+    "credit": "MCP for Blender is free and open source (GPL-3.0), by Siddharth Ahuja. The catalog page is public domain.",
+    "inside": {
+      "title": "What's in the email",
+      "setup": {
+        "title": "The setup",
+        "body": "The five steps with every command, and the manual way to connect it."
+      },
+      "prompt": {
+        "title": "The exact prompt",
+        "body": "The one we pasted, word for word, and the link to the catalog page."
+      },
+      "run": {
+        "title": "What happened in our run",
+        "body": "The 5-inch problem, why every room came out about 4% smaller, and the fixes it caught in its own screenshots."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Two pages: the setup, the exact prompt and what happened in our run. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",
