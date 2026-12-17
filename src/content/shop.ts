@@ -192,6 +192,7 @@ export const SHOP_PRODUCTS = {
   "3d-game-setup": { name: "3D Game Setup", free: true, pdf: "3d-game-setup.pdf", zip: "3d-game-setup.zip", poster: "/shop/3d-game-setup/cover.webp" },
   "local-pdf-reader": { name: "Local PDF Reader Setup", free: true, pdf: "local-pdf-reader.pdf", zip: "local-pdf-reader.zip", poster: "/shop/local-pdf-reader/cover.webp" },
   "same-answer-twice": { name: "Same Answer Twice", free: true, pdf: "same-answer-twice.pdf", poster: "/shop/same-answer-twice/cover.webp" },
+  "catalog-house": { name: "The Catalog House", free: true, pdf: "catalog-house.pdf", poster: "/shop/catalog-house/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

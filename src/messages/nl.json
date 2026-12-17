@@ -1557,6 +1557,64 @@
       "sub": "Twee pagina's: waarom het antwoord verandert, de vijf tips en de bronnen. Gratis, in je inbox."
     }
   },
+  "catalogHouse": {
+    "metaTitle": "The Catalog House: Claude bouwt een huis uit 1921 in Blender (gratis pdf)",
+    "metaDescription": "Laat Claude een 3D-huis bouwen in Blender, uit één pagina van een Sears-catalogus uit 1921. De gratis add-on MCP for Blender, de installatie in vijf stappen, de exacte prompt en wat er in onze run gebeurde. Een gratis pdf, per e-mail.",
+    "line1": "The Catalog House",
+    "line2": "Eén pagina uit 1921, één 3D-huis",
+    "sub": "Laat Claude een 3D-huis bouwen in Blender, uit één pagina van een huizencatalogus uit 1921. De installatie, de exacte prompt en wat er gebeurde.",
+    "fileNote": "Gratis. 2 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Claudes Blender-render van The Bower, een catalogushuis uit 1921: bruine gevelbekleding, witte verandazuilen, een zeegroen schilddak met dakkapel, een bakstenen schoorsteen en een stenen fundering.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Claude kan niet rondklikken in Blender. Met de gratis add-on MCP for Blender schrijft het de Python-code achter de knoppen, Blender voert die uit, en Claude controleert een screenshot van wat het maakte. We gaven het één pagina uit een Sears-huizencatalogus uit 1921, The Bower, en het bouwde het huis kamer voor kamer."
+    },
+    "steps": {
+      "title": "De installatie in vijf stappen",
+      "sub": "Ongeveer 10 minuten op Windows. Op een Mac werkt het hetzelfde, met brew install uv.",
+      "blender": {
+        "title": "Installeer Blender",
+        "body": "Het is gratis. Open het één keer, zodat de map voor add-ons bestaat."
+      },
+      "uv": {
+        "title": "Installeer uv",
+        "body": "Eén commando: winget install astral-sh.uv"
+      },
+      "connect": {
+        "title": "Verbind Claude",
+        "body": "Voer uvx mcp-for-blender setup uit. Het vindt Claude Code of Claude Desktop en installeert de add-on."
+      },
+      "open": {
+        "title": "Open Blender",
+        "body": "De add-on start zijn brug vanzelf. Start daarna Claude Code in een lege map."
+      },
+      "telemetry": {
+        "title": "Zet telemetrie uit (optioneel)",
+        "body": "De add-on stuurt een anoniem gebruiksrecord. Zet DISABLE_TELEMETRY=true om dat uit te zetten. Wij deden dat."
+      }
+    },
+    "catch": "Let op: de add-on voert alle Python-code die Claude schrijft uit in Blender. Sla eerst je eigen werk op.",
+    "credit": "MCP for Blender is gratis en open source (GPL-3.0), door Siddharth Ahuja. De cataloguspagina is publiek domein.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "setup": {
+        "title": "De installatie",
+        "body": "De vijf stappen met elk commando, en de handmatige manier om te verbinden."
+      },
+      "prompt": {
+        "title": "De exacte prompt",
+        "body": "Die we plakten, woord voor woord, en de link naar de cataloguspagina."
+      },
+      "run": {
+        "title": "Wat er in onze run gebeurde",
+        "body": "Het 5-inch-probleem, waarom elke kamer ongeveer 4% kleiner werd, en de fouten die het in zijn eigen screenshots zag en herstelde."
+      }
+    },
+    "get": {
+      "heading": "Haal de pdf op",
+      "sub": "Twee pagina's: de installatie, de exacte prompt en wat er in onze run gebeurde. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

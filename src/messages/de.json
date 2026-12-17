@@ -1557,6 +1557,64 @@
       "sub": "Zwei Seiten: warum sich die Antwort ändert, die fünf Tipps und die Quellen. Kostenlos, per E-Mail in dein Postfach."
     }
   },
+  "catalogHouse": {
+    "metaTitle": "The Catalog House: Claude baut ein Haus von 1921 in Blender (kostenloses PDF)",
+    "metaDescription": "Lass Claude ein 3D-Haus in Blender bauen, aus einer einzigen Seite eines Sears-Katalogs von 1921. Das kostenlose Add-on MCP for Blender, die Einrichtung in fünf Schritten, der genaue Prompt und was in unserem Lauf passiert ist. Ein kostenloses PDF, per E-Mail.",
+    "line1": "The Catalog House",
+    "line2": "Eine Seite von 1921, ein 3D-Haus",
+    "sub": "Lass Claude ein 3D-Haus in Blender bauen, aus einer Seite eines Hauskatalogs von 1921. Die Einrichtung, der genaue Prompt und was passiert ist.",
+    "fileNote": "Kostenlos. 2 Seiten auf Englisch, per E-Mail in dein Postfach.",
+    "coverAlt": "Claudes Blender-Render von The Bower, einem Kataloghaus von 1921: braune Verkleidung, weiße Verandasäulen, ein meergrünes Walmdach mit Gaube, ein Backsteinschornstein und ein Steinfundament.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Claude kann in Blender nicht herumklicken. Mit dem kostenlosen Add-on MCP for Blender schreibt es den Python-Code hinter den Knöpfen, Blender führt ihn aus, und Claude prüft einen Screenshot von dem, was entstanden ist. Wir haben ihm eine Seite aus einem Sears-Hauskatalog von 1921 gegeben, The Bower, und es hat das Haus Raum für Raum gebaut."
+    },
+    "steps": {
+      "title": "Die Einrichtung in fünf Schritten",
+      "sub": "Etwa 10 Minuten unter Windows. Auf einem Mac geht es genauso, mit brew install uv.",
+      "blender": {
+        "title": "Blender installieren",
+        "body": "Es ist kostenlos. Öffne es einmal, damit sein Add-on-Ordner existiert."
+      },
+      "uv": {
+        "title": "uv installieren",
+        "body": "Ein Befehl: winget install astral-sh.uv"
+      },
+      "connect": {
+        "title": "Claude verbinden",
+        "body": "Führ uvx mcp-for-blender setup aus. Es findet Claude Code oder Claude Desktop und installiert das Add-on."
+      },
+      "open": {
+        "title": "Blender öffnen",
+        "body": "Das Add-on startet seine Brücke von selbst. Dann starte Claude Code in einem leeren Ordner."
+      },
+      "telemetry": {
+        "title": "Telemetrie ausschalten (optional)",
+        "body": "Das Add-on sendet einen anonymen Nutzungsdatensatz. Setz DISABLE_TELEMETRY=true, um das auszuschalten. Wir haben es getan."
+      }
+    },
+    "catch": "Zur Warnung: Das Add-on führt jeden Python-Code, den Claude schreibt, in Blender aus. Speicher vorher deine eigene Arbeit.",
+    "credit": "MCP for Blender ist kostenlos und Open Source (GPL-3.0), von Siddharth Ahuja. Die Katalogseite ist gemeinfrei.",
+    "inside": {
+      "title": "Was in der E-Mail ist",
+      "setup": {
+        "title": "Die Einrichtung",
+        "body": "Die fünf Schritte mit jedem Befehl, und der manuelle Weg zum Verbinden."
+      },
+      "prompt": {
+        "title": "Der genaue Prompt",
+        "body": "Der, den wir eingefügt haben, Wort für Wort, und der Link zur Katalogseite."
+      },
+      "run": {
+        "title": "Was in unserem Lauf passiert ist",
+        "body": "Das 5-Zoll-Problem, warum jeder Raum etwa 4 % kleiner wurde, und die Fehler, die es in seinen eigenen Screenshots bemerkt und behoben hat."
+      }
+    },
+    "get": {
+      "heading": "Das PDF holen",
+      "sub": "Zwei Seiten: die Einrichtung, der genaue Prompt und was in unserem Lauf passiert ist. Kostenlos, per E-Mail in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
