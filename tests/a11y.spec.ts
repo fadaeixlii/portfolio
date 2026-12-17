@@ -48,6 +48,7 @@ const ROUTES = [
   "/skills/website-setup",
   "/skills/3d-game-setup",
   "/skills/local-pdf-reader",
+  "/skills/same-answer-twice",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",

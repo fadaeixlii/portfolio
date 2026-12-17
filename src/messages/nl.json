@@ -1499,6 +1499,64 @@
       "sub": "Drie pagina's: de vier stappen, de regel voor CLAUDE.md, een testfactuur en het eerlijke nadeel. Gratis, in je inbox."
     }
   },
+  "sameAnswerTwice": {
+    "metaTitle": "Same Answer Twice: waarom AI zijn antwoord verandert, en vijf oplossingen (gratis pdf)",
+    "metaDescription": "Waarom AI op dezelfde vraag een ander antwoord geeft, en vijf manieren om twee keer hetzelfde antwoord te krijgen. Uit de test van Thinking Machines Lab: één vraag, 1.000 keer gesteld, 80 verschillende antwoorden. Een gratis pdf, per e-mail.",
+    "line1": "Same Answer Twice",
+    "line2": "1.000 keer gevraagd, 80 antwoorden",
+    "sub": "Waarom AI op dezelfde vraag een ander antwoord geeft, en vijf manieren om twee keer hetzelfde antwoord te krijgen.",
+    "fileNote": "Gratis. 2 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Een groot oranje cijfer 4 op een bureau voor een oud toetsenbord, onder de woorden This tiny bit changes AI's answer.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Een computer telt getallen op met een piepkleine afrondingsfout, dus de volgorde van de optellingen kan de uitkomst veranderen. Een AI-server rekent je vraag samen met die van iedereen uit dezelfde seconde, en die groep bepaalt de volgorde. Thinking Machines Lab stelde één vraag 1.000 keer zonder willekeur en kreeg 80 verschillende antwoorden."
+    },
+    "steps": {
+      "title": "Vijf manieren om hetzelfde antwoord te krijgen",
+      "sub": "De eerste vier werken in elke chat en API. De vijfde is voor wie een eigen model draait.",
+      "temperature": {
+        "title": "Zet temperature op 0",
+        "body": "Temperature is de instelling voor willekeur. Op 0 kiest de AI altijd het meest waarschijnlijke volgende woord. Dat haalt de dobbelsteen weg, niet het effect van de volgorde."
+      },
+      "seed": {
+        "title": "Stel een seed in",
+        "body": "Waar de tool een seed-instelling biedt, stel die in. OpenAI noemt zijn seed best effort: het helpt, maar belooft niets."
+      },
+      "keep": {
+        "title": "Bewaar het goede antwoord",
+        "body": "Als een antwoord hetzelfde moet blijven, zoals een prijs, een beleidsregel of een samenvatting die je deelde, sla het op en gebruik het opnieuw in plaats van het nog eens te vragen."
+      },
+      "three": {
+        "title": "Vraag het drie keer als het ertoe doet",
+        "body": "Als de drie antwoorden verschillen, liggen twee antwoorden bijna gelijk. Stel de vraag preciezer, of controleer het zelf."
+      },
+      "own": {
+        "title": "Een eigen model? Leg de volgorde vast",
+        "body": "Het gratis batch_invariant_ops van Thinking Machines laat de optellingen in één vaste volgorde lopen. In hun test kwamen alle 1.000 antwoorden hetzelfde uit. Het is trager: 26 s werd 42 s."
+      }
+    },
+    "catch": "Het eerlijke nadeel: tips 1 tot 4 verminderen de afwijking. Alleen tip 5 haalt die weg, en alleen op je eigen model.",
+    "credit": "Bron: Thinking Machines Lab, \"Defeating Nondeterminism in LLM Inference\", door Horace He.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "why": {
+        "title": "Waarom het antwoord verandert",
+        "body": "De afrondingsfout erachter, in gewone woorden, met het voorbeeld 0.1 + 0.2."
+      },
+      "tips": {
+        "title": "De vijf tips",
+        "body": "Wat elke tip oplost, en wat niet."
+      },
+      "sources": {
+        "title": "De bronnen",
+        "body": "De test van Thinking Machines Lab, de opmerking van OpenAI over seeds en onze eigen run van de optellingen."
+      }
+    },
+    "get": {
+      "heading": "Haal de pdf op",
+      "sub": "Twee pagina's: waarom het antwoord verandert, de vijf tips en de bronnen. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",
