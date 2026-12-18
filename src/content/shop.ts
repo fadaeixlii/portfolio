@@ -193,6 +193,7 @@ export const SHOP_PRODUCTS = {
   "local-pdf-reader": { name: "Local PDF Reader Setup", free: true, pdf: "local-pdf-reader.pdf", zip: "local-pdf-reader.zip", poster: "/shop/local-pdf-reader/cover.webp" },
   "same-answer-twice": { name: "Same Answer Twice", free: true, pdf: "same-answer-twice.pdf", poster: "/shop/same-answer-twice/cover.webp" },
   "catalog-house": { name: "The Catalog House", free: true, pdf: "catalog-house.pdf", poster: "/shop/catalog-house/cover.webp" },
+  "one-chef-six-looks": { name: "One Chef, Six Looks", free: true, pdf: "one-chef-six-looks.pdf", zip: "one-chef-six-looks.zip", poster: "/shop/one-chef-six-looks/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

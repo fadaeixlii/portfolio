@@ -1615,6 +1615,60 @@
       "sub": "Two pages: the setup, the exact prompt and what happened in our run. Free, sent to your inbox."
     }
   },
+  "oneChefSixLooks": {
+    "metaTitle": "One Chef, Six Looks: one Claude Code animation in six styles (free)",
+    "metaDescription": "Claude Code draws a cartoon chef as code, then redraws it in pixel art, neon, ink, blueprint and stained glass with one sentence each. The setup, the exact prompts and the real project files. Free, by email.",
+    "line1": "One Chef, Six Looks",
+    "line2": "One sentence per new look",
+    "sub": "Claude Code draws one animation as code. Then every new style is one more sentence. The setup, the exact prompts and the real files.",
+    "fileNote": "Free. 3 pages in English and the project files, sent to your inbox.",
+    "coverAlt": "The same cartoon chef flipping a pancake in six looks: a flat poster, 16-bit pixel art, neon on black, black and white ink, a blueprint and stained glass.",
+    "what": {
+      "title": "What it is",
+      "body": "Claude Code doesn't paint the chef. It writes every shape as code. The drawing sits in one file, the moves in another, and each look is a small style file on top. So the pancake lands on the same frame in every look, and a new look costs one sentence."
+    },
+    "steps": {
+      "title": "The setup in four steps",
+      "sub": "About 10 minutes, on Windows, Mac or Linux.",
+      "claude": {
+        "title": "Install Claude Code",
+        "body": "Claude Pro or Max, or an API key."
+      },
+      "tools": {
+        "title": "Install Node and FFmpeg",
+        "body": "Node 22 or newer, and FFmpeg on your PATH. On a Mac: brew install node ffmpeg"
+      },
+      "skill": {
+        "title": "Add the Kinetograph skill",
+        "body": "npx skills add 0xS4N4TG/kinetograph, then npm i -g kinetograph"
+      },
+      "prompt": {
+        "title": "Paste the first prompt",
+        "body": "Open Claude Code in an empty folder and paste it. Then one sentence per look."
+      }
+    },
+    "catch": "Fair warning: the first animation took about 11 minutes, and Claude Code put the whole session (9 looks) at about $7.27 at API prices. On a subscription it comes out of your usage.",
+    "credit": "Kinetograph is free and open source (Apache-2.0). The chef, the prompts and the files are ours, free to use and change.",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The PDF",
+        "body": "Three pages: the setup, the first prompt word for word and what happened in our run."
+      },
+      "prompts": {
+        "title": "One sentence per look",
+        "body": "The five one-line prompts for pixel art, neon, ink, blueprint and stained glass."
+      },
+      "download": {
+        "title": "The project files",
+        "body": "The email links a zip with the drawing, the moves, 10 style files, the prompts and a README, for 14 days. Free to use and change."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Three pages and the project files: the setup, the exact prompts and what happened in our run. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",
