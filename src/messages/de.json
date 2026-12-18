@@ -1669,6 +1669,60 @@
       "sub": "Drei Seiten und die Projektdateien: das Setup, die genauen Prompts und was in unserem Lauf passiert ist. Gratis, direkt in dein Postfach."
     }
   },
+  "moreClaudeStyles": {
+    "metaTitle": "4 weitere Claude-Videostile: Frost, Ozean, Hafen bei Nacht und Produktshot (kostenlos)",
+    "metaDescription": "Vier Videostile aus Claude Code, jeder mit einem Prompt und einem kostenlosen Skill: Frost für Werbung, Ozean für Filmanfänge, Hafen bei Nacht für Geschichten, ein Produktshot für Launches. Die Skills, die genauen Prompts und das Setup. Kostenlos per E-Mail.",
+    "line1": "4 weitere Claude-Videostile",
+    "line2": "Je ein Prompt und ein kostenloser Skill",
+    "sub": "Frost, Ozean, Hafen bei Nacht und ein Produktshot, jeder in Claude Code aus einem Prompt. Der Skill hinter jedem Stil, der genaue Prompt und das Setup.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch und ein Zip mit den 4 Skills und Prompts, direkt in dein Postfach.",
+    "coverAlt": "Vier Videostandbilder im Raster: Frost bildet das Wort SALE, ein Großsegler im Sonnenuntergang, eine beleuchtete Fähre in einem Hafen bei Nacht und ein Laptop mit einer To-do-App auf einer weißen Bühne.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Vier Stile für vier Aufgaben. Frost für Werbung: Eis friert zum Wort SALE. Ozean für Filmanfänge: ein Großsegler im Sonnenuntergang. Hafen bei Nacht für Geschichten an einem Ort: die letzte Fähre nach Hause. Produktshot für Launches: ein Laptop öffnet sich auf einer Bühne, deine App auf dem Bildschirm. Jedes Beispiel entstand aus einem Prompt in Claude Code mit einem installierten kostenlosen Skill."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Ein paar Minuten pro Stil, unter Windows, Mac oder Linux.",
+      "folder": {
+        "title": "Leeren Ordner öffnen",
+        "body": "Lege einen neuen Ordner an und öffne Claude Code darin."
+      },
+      "skill": {
+        "title": "Den Skill des Stils hinzufügen",
+        "body": "Kopiere den Skill-Ordner des Stils aus dem Zip nach .claude/skills/ in deinem Ordner."
+      },
+      "prompt": {
+        "title": "Den Prompt einfügen",
+        "body": "Füge den Prompt des Stils aus dem Zip ein und ändere das Motiv auf deins."
+      },
+      "engine": {
+        "title": "Nur Produktshot: die Engine hinzufügen",
+        "body": "Klone github.com/doorlessai/explainer-video und folge der README. Der Skill nutzt dessen Stil macbook-3d-showcase."
+      }
+    },
+    "catch": "Ehrlich gesagt: Jedes Beispiel lief 15 bis 59 Minuten in Claude Code mit Opus. Mit einem Abo geht das von deinem Kontingent ab.",
+    "credit": "Frost, Ozean und Hafen bei Nacht nutzen Skills von Meng To, github.com/mengto/skills (MIT). Produktshot nutzt den explainer-video-Skill von doorlessai, github.com/doorlessai/explainer-video (MIT); dessen kostenpflichtige Zusätze wurden nicht genutzt.",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "pdf": {
+        "title": "Das PDF",
+        "body": "Sechs Seiten: jeder Stil, wofür er passt, der Skill dahinter und das Setup."
+      },
+      "prompts": {
+        "title": "Die 4 Prompts",
+        "body": "Der genaue Prompt hinter jedem Beispiel, Wort für Wort."
+      },
+      "download": {
+        "title": "Die 4 Skills",
+        "body": "Die E-Mail verlinkt 14 Tage lang ein Zip mit den 4 Skills (MIT, Lizenz in jedem Ordner), den 4 Prompts und einer README."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Sechs Seiten und ein Zip mit den 4 Skills und Prompts. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

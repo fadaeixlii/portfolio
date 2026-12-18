@@ -1669,6 +1669,60 @@
       "sub": "Three pages and the project files: the setup, the exact prompts and what happened in our run. Free, sent to your inbox."
     }
   },
+  "moreClaudeStyles": {
+    "metaTitle": "4 More Claude Video Styles: frost, ocean, night harbour and product shot (free)",
+    "metaDescription": "Four video styles made in Claude Code, each with one prompt and one free skill: frost for ads, ocean for film openers, night harbour for stories, a product shot for launches. The skills, the exact prompts and the setup. Free, by email.",
+    "line1": "4 More Claude Video Styles",
+    "line2": "One prompt and one free skill each",
+    "sub": "Frost, ocean, night harbour and a product shot, each made in Claude Code from one prompt. The skill behind each style, the exact prompt and the setup.",
+    "fileNote": "Free. 6 pages in English and a zip with the 4 skills and prompts, sent to your inbox.",
+    "coverAlt": "Four video stills in a grid: frost forming the word SALE, a tall ship at sunset, a lit ferry in a night harbour and a laptop showing a to-do app on a white stage.",
+    "what": {
+      "title": "What it is",
+      "body": "Four styles for four jobs. Frost for ads: ice freezes into the word SALE. Ocean for film openers: a tall ship at sunset. Night harbour for stories set in a place: the last ferry home. Product shot for launches: a laptop opens on a stage with your app on the screen. Each example came from one prompt in Claude Code with one free skill installed."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "A few minutes per style, on Windows, Mac or Linux.",
+      "folder": {
+        "title": "Open an empty folder",
+        "body": "Make a new folder and open Claude Code in it."
+      },
+      "skill": {
+        "title": "Add the style's skill",
+        "body": "Copy that style's skill folder from the zip into .claude/skills/ inside your folder."
+      },
+      "prompt": {
+        "title": "Paste the prompt",
+        "body": "Paste the style's prompt from the zip and change the subject to yours."
+      },
+      "engine": {
+        "title": "Product shot only: add its engine",
+        "body": "Clone github.com/doorlessai/explainer-video and follow its README. The skill uses its macbook-3d-showcase style."
+      }
+    },
+    "catch": "Fair warning: each example ran for 15 to 59 minutes in Claude Code on Opus. On a subscription it comes out of your usage.",
+    "credit": "Frost, Ocean and Night harbour use skills by Meng To, github.com/mengto/skills (MIT). Product shot uses the explainer-video skill by doorlessai, github.com/doorlessai/explainer-video (MIT); its paid add-ons were not used.",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The PDF",
+        "body": "Six pages: each style, what it is for, the skill behind it and how to set it up."
+      },
+      "prompts": {
+        "title": "The 4 prompts",
+        "body": "The exact prompt behind each example, word for word."
+      },
+      "download": {
+        "title": "The 4 skills",
+        "body": "The email links a zip with the 4 skills (MIT, licence in each folder), the 4 prompts and a README, for 14 days."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages and a zip with the 4 skills and prompts. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",

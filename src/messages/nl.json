@@ -1669,6 +1669,60 @@
       "sub": "Drie pagina's en de projectbestanden: de setup, de exacte prompts en wat er in onze run gebeurde. Gratis, in je inbox."
     }
   },
+  "moreClaudeStyles": {
+    "metaTitle": "4 extra Claude-videostijlen: vorst, oceaan, haven bij nacht en productshot (gratis)",
+    "metaDescription": "Vier videostijlen gemaakt in Claude Code, elk met één prompt en één gratis skill: vorst voor advertenties, oceaan voor filmopeningen, haven bij nacht voor verhalen, een productshot voor lanceringen. De skills, de exacte prompts en de setup. Gratis per e-mail.",
+    "line1": "4 extra Claude-videostijlen",
+    "line2": "Elk één prompt en één gratis skill",
+    "sub": "Vorst, oceaan, haven bij nacht en een productshot, elk in Claude Code gemaakt met één prompt. De skill achter elke stijl, de exacte prompt en de setup.",
+    "fileNote": "Gratis. 6 pagina's in het Engels en een zip met de 4 skills en prompts, in je inbox.",
+    "coverAlt": "Vier videostills in een raster: vorst die het woord SALE vormt, een groot zeilschip bij zonsondergang, een verlichte veerboot in een haven bij nacht en een laptop met een takenapp op een wit podium.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Vier stijlen voor vier klussen. Vorst voor advertenties: ijs bevriest tot het woord SALE. Oceaan voor filmopeningen: een groot zeilschip bij zonsondergang. Haven bij nacht voor verhalen op een plek: de laatste veerboot naar huis. Productshot voor lanceringen: een laptop gaat open op een podium met jouw app op het scherm. Elk voorbeeld kwam uit één prompt in Claude Code met één gratis skill geïnstalleerd."
+    },
+    "steps": {
+      "title": "De setup",
+      "sub": "Een paar minuten per stijl, op Windows, Mac of Linux.",
+      "folder": {
+        "title": "Open een lege map",
+        "body": "Maak een nieuwe map en open Claude Code daarin."
+      },
+      "skill": {
+        "title": "Voeg de skill van de stijl toe",
+        "body": "Kopieer de skillmap van die stijl uit de zip naar .claude/skills/ in je map."
+      },
+      "prompt": {
+        "title": "Plak de prompt",
+        "body": "Plak de prompt van de stijl uit de zip en verander het onderwerp in het jouwe."
+      },
+      "engine": {
+        "title": "Alleen productshot: voeg de engine toe",
+        "body": "Clone github.com/doorlessai/explainer-video en volg de README. De skill gebruikt de stijl macbook-3d-showcase."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: elk voorbeeld liep 15 tot 59 minuten in Claude Code met Opus. Met een abonnement gaat dat van je gebruik af.",
+    "credit": "Vorst, oceaan en haven bij nacht gebruiken skills van Meng To, github.com/mengto/skills (MIT). Productshot gebruikt de explainer-video-skill van doorlessai, github.com/doorlessai/explainer-video (MIT); de betaalde extra's zijn niet gebruikt.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De pdf",
+        "body": "Zes pagina's: elke stijl, waar hij voor is, de skill erachter en de setup."
+      },
+      "prompts": {
+        "title": "De 4 prompts",
+        "body": "De exacte prompt achter elk voorbeeld, woord voor woord."
+      },
+      "download": {
+        "title": "De 4 skills",
+        "body": "De e-mail linkt 14 dagen naar een zip met de 4 skills (MIT, licentie in elke map), de 4 prompts en een README."
+      }
+    },
+    "get": {
+      "heading": "Ontvang de pdf",
+      "sub": "Zes pagina's en een zip met de 4 skills en prompts. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

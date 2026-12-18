@@ -194,6 +194,7 @@ export const SHOP_PRODUCTS = {
   "same-answer-twice": { name: "Same Answer Twice", free: true, pdf: "same-answer-twice.pdf", poster: "/shop/same-answer-twice/cover.webp" },
   "catalog-house": { name: "The Catalog House", free: true, pdf: "catalog-house.pdf", poster: "/shop/catalog-house/cover.webp" },
   "one-chef-six-looks": { name: "One Chef, Six Looks", free: true, pdf: "one-chef-six-looks.pdf", zip: "one-chef-six-looks.zip", poster: "/shop/one-chef-six-looks/cover.webp" },
+  "more-claude-styles": { name: "4 More Claude Video Styles", free: true, pdf: "more-claude-styles.pdf", zip: "more-claude-styles.zip", poster: "/shop/more-claude-styles/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;
