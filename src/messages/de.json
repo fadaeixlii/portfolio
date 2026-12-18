@@ -1615,6 +1615,60 @@
       "sub": "Zwei Seiten: die Einrichtung, der genaue Prompt und was in unserem Lauf passiert ist. Kostenlos, per E-Mail in dein Postfach."
     }
   },
+  "oneChefSixLooks": {
+    "metaTitle": "Ein Koch, sechs Looks: eine Claude-Code-Animation in sechs Stilen (gratis)",
+    "metaDescription": "Claude Code zeichnet einen Comic-Koch als Code und zeichnet ihn dann mit je einem Satz neu: Pixel-Art, Neon, Tusche, Blaupause und Buntglas. Das Setup, die genauen Prompts und die echten Projektdateien. Gratis per E-Mail.",
+    "line1": "Ein Koch, sechs Looks",
+    "line2": "Ein Satz pro neuem Look",
+    "sub": "Claude Code zeichnet eine Animation als Code. Danach ist jeder neue Stil nur ein weiterer Satz. Das Setup, die genauen Prompts und die echten Dateien.",
+    "fileNote": "Gratis. 3 Seiten auf Englisch und die Projektdateien, direkt in dein Postfach.",
+    "coverAlt": "Derselbe Comic-Koch, der einen Pfannkuchen wendet, in sechs Looks: flaches Poster, 16-Bit-Pixel-Art, Neon auf Schwarz, Schwarz-Weiß-Tusche, Blaupause und Buntglas.",
+    "what": {
+      "title": "Worum es geht",
+      "body": "Claude Code malt den Koch nicht. Es schreibt jede Form als Code. Die Zeichnung liegt in einer Datei, die Bewegung in einer anderen, und jeder Look ist eine kleine Stil-Datei obendrauf. Deshalb landet der Pfannkuchen in jedem Look auf demselben Frame, und ein neuer Look kostet einen Satz."
+    },
+    "steps": {
+      "title": "Das Setup in vier Schritten",
+      "sub": "Etwa 10 Minuten, unter Windows, Mac oder Linux.",
+      "claude": {
+        "title": "Claude Code installieren",
+        "body": "Claude Pro oder Max, oder ein API-Schlüssel."
+      },
+      "tools": {
+        "title": "Node und FFmpeg installieren",
+        "body": "Node 22 oder neuer und FFmpeg im PATH. Auf dem Mac: brew install node ffmpeg"
+      },
+      "skill": {
+        "title": "Den Kinetograph-Skill hinzufügen",
+        "body": "npx skills add 0xS4N4TG/kinetograph, danach npm i -g kinetograph"
+      },
+      "prompt": {
+        "title": "Den ersten Prompt einfügen",
+        "body": "Claude Code in einem leeren Ordner öffnen und einfügen. Danach ein Satz pro Look."
+      }
+    },
+    "catch": "Ehrlich gesagt: Die erste Animation dauerte etwa 11 Minuten, und Claude Code bezifferte die ganze Sitzung (9 Looks) mit etwa 7,27 $ zu API-Preisen. Mit einem Abo geht es von deinem Kontingent ab.",
+    "credit": "Kinetograph ist gratis und Open Source (Apache-2.0). Der Koch, die Prompts und die Dateien sind von uns, frei nutzbar und veränderbar.",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "pdf": {
+        "title": "Das PDF",
+        "body": "Drei Seiten: das Setup, der erste Prompt Wort für Wort und was in unserem Lauf passiert ist."
+      },
+      "prompts": {
+        "title": "Ein Satz pro Look",
+        "body": "Die fünf Ein-Zeilen-Prompts für Pixel-Art, Neon, Tusche, Blaupause und Buntglas."
+      },
+      "download": {
+        "title": "Die Projektdateien",
+        "body": "Die E-Mail verlinkt ein Zip mit der Zeichnung, der Bewegung, 10 Stil-Dateien, den Prompts und einer README, 14 Tage lang. Frei nutzbar und veränderbar."
+      }
+    },
+    "get": {
+      "heading": "Das PDF holen",
+      "sub": "Drei Seiten und die Projektdateien: das Setup, die genauen Prompts und was in unserem Lauf passiert ist. Gratis, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

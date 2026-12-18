@@ -1615,6 +1615,60 @@
       "sub": "Twee pagina's: de installatie, de exacte prompt en wat er in onze run gebeurde. Gratis, in je inbox."
     }
   },
+  "oneChefSixLooks": {
+    "metaTitle": "Eén kok, zes looks: één Claude Code-animatie in zes stijlen (gratis)",
+    "metaDescription": "Claude Code tekent een cartoonkok als code en tekent hem daarna opnieuw met één zin per stijl: pixelart, neon, inkt, blauwdruk en glas-in-lood. De setup, de exacte prompts en de echte projectbestanden. Gratis per e-mail.",
+    "line1": "Eén kok, zes looks",
+    "line2": "Eén zin per nieuwe look",
+    "sub": "Claude Code tekent één animatie als code. Daarna is elke nieuwe stijl gewoon één zin extra. De setup, de exacte prompts en de echte bestanden.",
+    "fileNote": "Gratis. 3 pagina's in het Engels en de projectbestanden, in je inbox.",
+    "coverAlt": "Dezelfde cartoonkok die een pannenkoek omdraait in zes looks: een vlakke poster, 16-bit pixelart, neon op zwart, zwart-witte inkt, een blauwdruk en glas-in-lood.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Claude Code schildert de kok niet. Het schrijft elke vorm als code. De tekening staat in één bestand, de bewegingen in een ander, en elke look is een klein stijlbestand daarbovenop. Daardoor landt de pannenkoek in elke look op hetzelfde frame, en kost een nieuwe look één zin."
+    },
+    "steps": {
+      "title": "De setup in vier stappen",
+      "sub": "Ongeveer 10 minuten, op Windows, Mac of Linux.",
+      "claude": {
+        "title": "Installeer Claude Code",
+        "body": "Claude Pro of Max, of een API-sleutel."
+      },
+      "tools": {
+        "title": "Installeer Node en FFmpeg",
+        "body": "Node 22 of nieuwer, en FFmpeg in je PATH. Op een Mac: brew install node ffmpeg"
+      },
+      "skill": {
+        "title": "Voeg de Kinetograph-skill toe",
+        "body": "npx skills add 0xS4N4TG/kinetograph, daarna npm i -g kinetograph"
+      },
+      "prompt": {
+        "title": "Plak de eerste prompt",
+        "body": "Open Claude Code in een lege map en plak hem. Daarna één zin per look."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: de eerste animatie duurde ongeveer 11 minuten, en Claude Code schatte de hele sessie (9 looks) op ongeveer $ 7,27 tegen API-prijzen. Met een abonnement gaat het van je gebruik af.",
+    "credit": "Kinetograph is gratis en open source (Apache-2.0). De kok, de prompts en de bestanden zijn van ons, vrij te gebruiken en aan te passen.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De pdf",
+        "body": "Drie pagina's: de setup, de eerste prompt woord voor woord en wat er in onze run gebeurde."
+      },
+      "prompts": {
+        "title": "Eén zin per look",
+        "body": "De vijf prompts van één regel voor pixelart, neon, inkt, blauwdruk en glas-in-lood."
+      },
+      "download": {
+        "title": "De projectbestanden",
+        "body": "De e-mail linkt naar een zip met de tekening, de bewegingen, 10 stijlbestanden, de prompts en een README, 14 dagen lang. Vrij te gebruiken en aan te passen."
+      }
+    },
+    "get": {
+      "heading": "Ontvang de pdf",
+      "sub": "Drie pagina's en de projectbestanden: de setup, de exacte prompts en wat er in onze run gebeurde. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

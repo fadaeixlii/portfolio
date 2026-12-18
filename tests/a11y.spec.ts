@@ -50,6 +50,7 @@ const ROUTES = [
   "/skills/local-pdf-reader",
   "/skills/same-answer-twice",
   "/skills/catalog-house",
+  "/skills/one-chef-six-looks",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",
