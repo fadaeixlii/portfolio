@@ -1723,6 +1723,60 @@
       "sub": "Zes pagina's en een zip met de 4 skills en prompts. Gratis, in je inbox."
     }
   },
+  "oneSentence3d": {
+    "metaTitle": "Eén zin, klaar in 3D: 4 gratis Claude-skills (horloge, fabriek, robot, hart)",
+    "metaDescription": "Vier gratis skills voor Claude Code die van één zin een 3D-pagina voor je browser maken: een horloge dat uit elkaar gaat, een draaiende chocoladefabriek, een robotkolibrie, een kloppend hart. De exacte zinnen en de setup. Gratis per e-mail.",
+    "line1": "Eén zin, klaar in 3D",
+    "line2": "Vier gratis Claude-skills",
+    "sub": "Een horloge dat uit elkaar gaat, een chocoladefabriek die draait, een robotkolibrie en een kloppend hart. Elk kwam uit één zin in Claude Code. De skills, de exacte zinnen en de setup.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Vier 3D-beelden in een raster: een mechanisch horloge met zichtbare tandwielen, een chocoladefabriek, een robotkolibrie en een opengesneden hart met bloedcellen.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Vier gratis skills voor vier klussen. Machine voor producten die opengaan. Factory voor een lijn die echt draait en zijn traagste machine laat zien. Teardown voor een echt ding dat je uit elkaar haalt. Visualize voor een les die elke stap uitlegt. Je typt één zin en Claude Code bouwt een pagina die je in je browser kunt draaien."
+    },
+    "steps": {
+      "title": "De setup",
+      "sub": "Een paar minuten per skill, op Windows, Mac of Linux.",
+      "install": {
+        "title": "Installeer één skill",
+        "body": "Elke skill heeft in de pdf een eigen pagina met het commando om te kopiëren."
+      },
+      "folder": {
+        "title": "Open een lege map",
+        "body": "Maak een nieuwe map en open Claude Code daarin."
+      },
+      "sentence": {
+        "title": "Typ de zin",
+        "body": "Gebruik er een uit de pdf, of verander het onderwerp in het jouwe."
+      },
+      "open": {
+        "title": "Open de pagina",
+        "body": "Claude bewaart een HTML-bestand. Open het in je browser en sleep om het te draaien."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: onze vier runs duurden elk zo'n 10 tot 30 minuten in Claude Code met Opus. Met een abonnement gaat dat van je gebruik af.",
+    "credit": "Machine en Factory zijn van AirsupHQ, github.com/AirsupHQ/machine-skill, github.com/AirsupHQ/factory-skill. Teardown is van elvarofficial, github.com/elvarofficial/teardown. Visualize is van Aaryan1524, github.com/Aaryan1524/Visualize. Alle vier zijn gratis en open source (MIT).",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De pdf",
+        "body": "Zes pagina's: elke skill, waar hij voor is, beelden uit onze run en links naar de makers."
+      },
+      "sentences": {
+        "title": "De 4 zinnen",
+        "body": "De exacte zin achter elk voorbeeld, plus drie extra om te proberen per skill."
+      },
+      "setup": {
+        "title": "De setup",
+        "body": "De installatiecommando's, wat elke skill nodig heeft en de oplossingen die ons hielpen."
+      }
+    },
+    "get": {
+      "heading": "Ontvang de pdf",
+      "sub": "Zes pagina's met de 4 skills, de 4 zinnen en de setup. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",
