@@ -1723,6 +1723,60 @@
       "sub": "Sechs Seiten und ein Zip mit den 4 Skills und Prompts. Kostenlos, direkt in dein Postfach."
     }
   },
+  "oneSentence3d": {
+    "metaTitle": "Ein Satz, fertig in 3D: 4 kostenlose Claude-Skills (Uhr, Fabrik, Roboter, Herz)",
+    "metaDescription": "Vier kostenlose Skills für Claude Code, die aus einem Satz eine 3D-Seite für deinen Browser machen: eine Uhr, die sich zerlegt, eine laufende Schokoladenfabrik, ein Roboter-Kolibri, ein schlagendes Herz. Die genauen Sätze und das Setup. Kostenlos per E-Mail.",
+    "line1": "Ein Satz, fertig in 3D",
+    "line2": "Vier kostenlose Claude-Skills",
+    "sub": "Eine Uhr, die sich zerlegt, eine Schokoladenfabrik, die läuft, ein Roboter-Kolibri und ein schlagendes Herz. Jedes entstand aus einem Satz in Claude Code. Die Skills, die genauen Sätze und das Setup.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Vier 3D-Bilder im Raster: eine mechanische Uhr mit sichtbaren Zahnrädern, eine Schokoladenfabrik, ein Roboter-Kolibri und ein aufgeschnittenes Herz mit Blutzellen.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Vier kostenlose Skills für vier Aufgaben. Machine für Produkte, die sich öffnen. Factory für eine Linie, die wirklich läuft und ihre langsamste Maschine zeigt. Teardown für ein echtes Ding, das du zerlegen kannst. Visualize für eine Lektion, die dir jeden Schritt erklärt. Du schreibst einen Satz, und Claude Code baut eine Seite, die du im Browser drehen kannst."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Ein paar Minuten pro Skill, unter Windows, Mac oder Linux.",
+      "install": {
+        "title": "Einen Skill installieren",
+        "body": "Jeder Skill hat im PDF eine eigene Seite mit dem Befehl zum Kopieren."
+      },
+      "folder": {
+        "title": "Leeren Ordner öffnen",
+        "body": "Lege einen neuen Ordner an und öffne Claude Code darin."
+      },
+      "sentence": {
+        "title": "Den Satz eingeben",
+        "body": "Nimm einen aus dem PDF oder tausche das Objekt gegen deins."
+      },
+      "open": {
+        "title": "Die fertige Seite öffnen",
+        "body": "Claude speichert eine HTML-Datei. Öffne sie im Browser und dreh sie mit der Maus."
+      }
+    },
+    "catch": "Ehrlich gesagt: Unsere vier Läufe dauerten je etwa 10 bis 30 Minuten in Claude Code mit Opus. Mit einem Abo geht das von deinem Kontingent ab.",
+    "credit": "Machine und Factory sind von AirsupHQ, github.com/AirsupHQ/machine-skill, github.com/AirsupHQ/factory-skill. Teardown ist von elvarofficial, github.com/elvarofficial/teardown. Visualize ist von Aaryan1524, github.com/Aaryan1524/Visualize. Alle vier sind kostenlos und Open Source (MIT).",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "pdf": {
+        "title": "Das PDF",
+        "body": "Sechs Seiten: jeder Skill, wofür er passt, Bilder aus unserem Lauf und Links zu den Autoren."
+      },
+      "sentences": {
+        "title": "Die 4 Sätze",
+        "body": "Der genaue Satz hinter jedem Beispiel, dazu drei weitere zum Ausprobieren pro Skill."
+      },
+      "setup": {
+        "title": "Das Setup",
+        "body": "Die Installationsbefehle, was jeder Skill braucht und die Lösungen, die uns geholfen haben."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Sechs Seiten mit den 4 Skills, den 4 Sätzen und dem Setup. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

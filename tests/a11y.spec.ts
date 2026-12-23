@@ -52,6 +52,7 @@ const ROUTES = [
   "/skills/catalog-house",
   "/skills/one-chef-six-looks",
   "/skills/more-claude-styles",
+  "/skills/one-sentence-3d",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",

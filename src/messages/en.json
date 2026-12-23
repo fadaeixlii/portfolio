@@ -1723,6 +1723,60 @@
       "sub": "Six pages and a zip with the 4 skills and prompts. Free, sent to your inbox."
     }
   },
+  "oneSentence3d": {
+    "metaTitle": "One Sentence to 3D: 4 free Claude skills (watch, factory, robot, heart)",
+    "metaDescription": "Four free Claude Code skills that turn one sentence into a 3D page you can open in your browser: a watch that comes apart, a running chocolate factory, a robot hummingbird, a beating heart. The exact sentences and the setup. Free, by email.",
+    "line1": "One Sentence to 3D",
+    "line2": "Four free Claude skills",
+    "sub": "A watch that comes apart, a chocolate factory that runs, a robot hummingbird and a beating heart. Each one came from one sentence in Claude Code. The skills, the exact sentences and the setup.",
+    "fileNote": "Free. 6 pages in English, sent to your inbox.",
+    "coverAlt": "Four 3D stills in a grid: a mechanical watch with its gears showing, a chocolate factory, a robot hummingbird and a heart cut open with blood cells inside.",
+    "what": {
+      "title": "What it is",
+      "body": "Four free skills for four jobs. Machine, for products that open up. Factory, for a line that really runs and shows its slowest machine. Teardown, for a real thing you can pull apart. Visualize, for a lesson that talks you through each step. You type one sentence, and Claude Code builds a page you can turn around in your browser."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "A few minutes per skill, on Windows, Mac or Linux.",
+      "install": {
+        "title": "Install one skill",
+        "body": "Each skill has its own page in the PDF, with the command to copy."
+      },
+      "folder": {
+        "title": "Open an empty folder",
+        "body": "Make a new folder and open Claude Code in it."
+      },
+      "sentence": {
+        "title": "Type the sentence",
+        "body": "Use one from the PDF, or swap the object for yours."
+      },
+      "open": {
+        "title": "Open the page it makes",
+        "body": "Claude saves an HTML file. Open it in your browser and drag to turn it."
+      }
+    },
+    "catch": "Fair warning: our four runs took about 10 to 30 minutes each in Claude Code on Opus. On a subscription it comes out of your usage.",
+    "credit": "Machine and Factory are by AirsupHQ, github.com/AirsupHQ/machine-skill, github.com/AirsupHQ/factory-skill. Teardown is by elvarofficial, github.com/elvarofficial/teardown. Visualize is by Aaryan1524, github.com/Aaryan1524/Visualize. All four are free and open source (MIT).",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The PDF",
+        "body": "Six pages: each skill, what it is for, pictures from our run and links to the authors."
+      },
+      "sentences": {
+        "title": "The 4 sentences",
+        "body": "The exact sentence behind each example, plus three more to try for each skill."
+      },
+      "setup": {
+        "title": "The setup",
+        "body": "The install commands, what each skill needs, and the fixes that helped us."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages with the 4 skills, the 4 sentences and the setup. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",
