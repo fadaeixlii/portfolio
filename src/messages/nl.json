@@ -1777,6 +1777,60 @@
       "sub": "Zes pagina's met de 4 skills, de 4 zinnen en de setup. Gratis, in je inbox."
     }
   },
+  "samePromptNewClaude": {
+    "metaTitle": "Zelfde prompt, nieuwe Claude: 4 prompts, de Claude van vorig jaar tegen Opus 5.6",
+    "metaDescription": "Dezelfde vier prompts voor Claude Opus 4.5 en Claude Opus 5.6: een reuzengolf, een race in de regen, een mierenboerderij, een drukke straat. De exacte prompts, twaalf extra ideeën en de instellingen. Gratis per e-mail.",
+    "line1": "Zelfde prompt, nieuwe Claude",
+    "line2": "De vier exacte prompts uit de video",
+    "sub": "Een surfer op een reuzengolf, twee raceauto's in de regen, een mierenboerderij en een drukke straat. De Claude van vorig jaar en de nieuwe kregen dezelfde woorden. Dit zijn die woorden, en zo gebruikten we ze.",
+    "fileNote": "Gratis. 6 pagina's in het Engels, in je inbox.",
+    "coverAlt": "Vier beelden die Claude met code maakte: een surfer op een reuzengolf, twee raceauto's in de regen, een mierennest achter glas en een drukke straat in de stad.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Vier korte prompts waarmee Claude een bewegende scène bouwt als één webpagina. We gaven ze aan Claude Opus 4.5 en aan Claude Opus 5.6, elk één poging, en verbeterden niets met de hand. In de pdf staan de prompts woord voor woord, wat elke versie ermee deed en twaalf extra ideeën."
+    },
+    "steps": {
+      "title": "De setup",
+      "sub": "Een paar minuten, op Windows, Mac of Linux.",
+      "folder": {
+        "title": "Open een lege map",
+        "body": "Maak een nieuwe map en open Claude Code daarin."
+      },
+      "model": {
+        "title": "Kies het model",
+        "body": "Typ /model opus en daarna /effort high. Zo deden wij het."
+      },
+      "prompt": {
+        "title": "Plak een prompt",
+        "body": "Gebruik er een uit de pdf, of verander de scène in die van jou."
+      },
+      "open": {
+        "title": "Open de pagina",
+        "body": "Claude bewaart een HTML-bestand. Open het in je browser, het speelt vanzelf af."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: Opus 5.6 werkte zo'n 17 tot 53 minuten per pagina. Via de API kost zo'n pagina ongeveer 4 tot 9 dollar. Met een Claude-abonnement gaat dat van je gebruik af.",
+    "credit": "We hebben beide modellen zelf in Claude Code laten werken, elk één poging. Dit is onze eigen test, we horen niet bij Anthropic.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De pdf",
+        "body": "Zes pagina's: de vier scènes, wat de oude en de nieuwe Claude maakten en hoe lang het duurde."
+      },
+      "prompts": {
+        "title": "De 4 prompts",
+        "body": "De exacte woorden achter elke scène, plus drie extra ideeën per scène."
+      },
+      "settings": {
+        "title": "De instellingen",
+        "body": "Het model, het effort-niveau en wat Claude hielp om zijn eigen pagina te controleren."
+      }
+    },
+    "get": {
+      "heading": "Ontvang de pdf",
+      "sub": "Zes pagina's met de 4 prompts, 12 extra ideeën en de instellingen. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

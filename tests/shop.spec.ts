@@ -1030,6 +1030,58 @@ test("sitemap lists the one sentence 3d page and it answers in every locale", as
   }
 });
 
+// /skills/same-prompt-new-claude: a free product like catalog-house, the PDF only.
+// The file is never public.
+for (const [locale, { email, send }] of Object.entries(EDITOR)) {
+  test(`${locale}: same prompt new claude asks for an email and lists the setup and the test note`, async ({ page, request }) => {
+    expect((await page.goto(`/${locale}/skills/same-prompt-new-claude`))?.status()).toBe(200);
+    const forms = page.locator("main form");
+    await expect(forms).toHaveCount(2);
+    for (const form of await forms.all()) {
+      await expect(form.getByRole("textbox", { name: email })).toHaveAttribute("type", "email");
+      await expect(form.getByRole("button", { name: send })).toBeVisible();
+    }
+    await expect(page.locator("main img")).toHaveCount(1);
+    await expect(page.locator("main img")).toHaveAttribute("src", /same-prompt-new-claude%2Fcover\.webp/);
+    await expect(page.locator("#steps li")).toHaveCount(4);
+    await expect(page.locator("#inside li")).toHaveCount(3);
+    await expect(page.locator("#steps")).toContainText("Claude Code");
+    await expect(page.locator("#credit")).toContainText("Anthropic");
+    await expect(page.locator("#steps")).toContainText("/effort high");
+    await expect(page.locator("main")).not.toContainText(/\bofficial|—|@\w/i);
+    await expect(page.locator('main a[download], main a[href$=".pdf"], main a[href$=".zip"], main a[href*="drive.google"]')).toHaveCount(0);
+    await expect(page.locator("#buy")).toHaveCount(0);
+
+    for (const file of ["same-prompt-new-claude.pdf"]) {
+      for (const path of [`/shop/same-prompt-new-claude/${file}`, `/shop/${file}`]) {
+        expect((await request.get(path)).status(), path).toBe(404);
+      }
+    }
+  });
+}
+
+test("same prompt new claude form asks for its own product", async ({ page }) => {
+  const bodies: unknown[] = [];
+  await page.route("**/api/shop/lead", async (route) => {
+    bodies.push(route.request().postDataJSON());
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/en/skills/same-prompt-new-claude");
+  const form = page.locator("main form").last();
+  await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
+  await form.getByRole("button", { name: "Email me the PDF" }).click();
+  await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
+  expect(bodies).toEqual([{ productId: "same-prompt-new-claude", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
+});
+
+test("sitemap lists the same prompt new claude page and it answers in every locale", async ({ request }) => {
+  const xml = await (await request.get("/sitemap.xml")).text();
+  for (const locale of ["en", "de", "nl", "fa", "el"]) {
+    expect(xml).toContain(`/${locale}/skills/same-prompt-new-claude</loc>`);
+    expect((await request.get(`/${locale}/skills/same-prompt-new-claude`)).status()).toBe(200);
+  }
+});
+
 // The five small free products from the trial reels (2026-12-07): one shared
 // page each, the PDF by email, the files never public (the zips are a link in
 // the email, served by /api/shop/file).
@@ -1113,12 +1165,12 @@ test("skills list pages through every product, paid and free", async ({ page, re
   await page.goto("/en/skills");
   const cards = page.locator("main a").filter({ has: page.locator("h2") });
   const pages = [
-    ["one-sentence-3d", "more-claude-styles", "one-chef-six-looks", "catalog-house", "same-answer-twice", "local-pdf-reader"],
-    ["3d-game-setup", "website-setup", "living-3d-worlds", "real-job-styles", "claude-limits", "self-fix"],
-    ["bold-styles", "video-styles", "showreel-prompts", "ai-video-editor", "motion-tips", "first-skim"],
+    ["same-prompt-new-claude", "one-sentence-3d", "more-claude-styles", "one-chef-six-looks", "catalog-house", "same-answer-twice"],
+    ["local-pdf-reader", "3d-game-setup", "website-setup", "living-3d-worlds", "real-job-styles", "claude-limits"],
+    ["self-fix", "bold-styles", "video-styles", "showreel-prompts", "ai-video-editor", "motion-tips"],
     // The five small reel resources come last, after every pack and guide.
-    ["one-folder-studio", "trail-reel", "lights-on", "paper-trail", "ink-motion", "tictactoe"],
-    ["jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
+    ["first-skim", "one-folder-studio", "trail-reel", "lights-on", "paper-trail", "ink-motion"],
+    ["tictactoe", "jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
   ];
   const pager = page.getByRole("navigation", { name: "Pages" });
   for (const [n, ids] of pages.entries()) {
@@ -1129,11 +1181,11 @@ test("skills list pages through every product, paid and free", async ({ page, re
     await expect(cards).toHaveCount(ids.length);
     for (const [i, id] of ids.entries()) await expect(cards.nth(i)).toHaveAttribute("href", `/en/skills/${id}`);
     // The card's words come from the namespace named after the id.
-    if (n === 0) await expect(cards.first()).toContainText("One Sentence to 3D");
-    if (n === 2) await expect(cards.nth(5)).toContainText("€5");
-    if (n === 3) {
-      await expect(cards.nth(5)).toContainText("Free");
-      await expect(cards.nth(5).locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
+    if (n === 0) await expect(cards.first()).toContainText("Same Prompt, New Claude");
+    if (n === 3) await expect(cards.first()).toContainText("€5");
+    if (n === 4) {
+      await expect(cards.first()).toContainText("Free");
+      await expect(cards.first().locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
     }
   }
   await expect(pager.getByRole("link", { name: "Next" })).toHaveCount(0);

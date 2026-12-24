@@ -1777,6 +1777,60 @@
       "sub": "Sechs Seiten mit den 4 Skills, den 4 Sätzen und dem Setup. Kostenlos, direkt in dein Postfach."
     }
   },
+  "samePromptNewClaude": {
+    "metaTitle": "Gleicher Prompt, neues Claude: 4 Prompts, das Claude vom letzten Jahr gegen Opus 5.6",
+    "metaDescription": "Dieselben vier Prompts für Claude Opus 4.5 und Claude Opus 5.6: eine Riesenwelle, ein Rennen im Regen, eine Ameisenfarm, eine belebte Straße. Die genauen Prompts, zwölf weitere Ideen und die Einstellungen. Kostenlos per E-Mail.",
+    "line1": "Gleicher Prompt, neues Claude",
+    "line2": "Die vier genauen Prompts aus dem Video",
+    "sub": "Ein Surfer auf einer Riesenwelle, zwei Rennwagen im Regen, eine Ameisenfarm und eine belebte Straße. Das Claude vom letzten Jahr und das neue bekamen dieselben Worte. Hier sind die Worte und wie wir sie benutzt haben.",
+    "fileNote": "Kostenlos. 6 Seiten auf Englisch, direkt in dein Postfach.",
+    "coverAlt": "Vier Bilder, die Claude mit Code gemacht hat: ein Surfer auf einer Riesenwelle, zwei Rennwagen im Regen, ein Ameisennest hinter Glas und eine belebte Straße in der Stadt.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Vier kurze Prompts, mit denen Claude eine bewegte Szene als eine einzige Webseite baut. Wir gaben jeden an Claude Opus 4.5 und an Claude Opus 5.6, je ein Versuch, und haben nichts von Hand verbessert. Im PDF stehen die Prompts Wort für Wort, was jede Version daraus gemacht hat, und zwölf weitere Ideen."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Ein paar Minuten, unter Windows, Mac oder Linux.",
+      "folder": {
+        "title": "Leeren Ordner öffnen",
+        "body": "Lege einen neuen Ordner an und öffne Claude Code darin."
+      },
+      "model": {
+        "title": "Das Modell wählen",
+        "body": "Gib /model opus ein, dann /effort high. So haben wir es gemacht."
+      },
+      "prompt": {
+        "title": "Einen Prompt einfügen",
+        "body": "Nimm einen aus dem PDF oder tausche die Szene gegen deine."
+      },
+      "open": {
+        "title": "Die fertige Seite öffnen",
+        "body": "Claude speichert eine HTML-Datei. Öffne sie im Browser, sie läuft von selbst."
+      }
+    },
+    "catch": "Ehrlich gesagt: Opus 5.6 arbeitete etwa 17 bis 53 Minuten pro Seite. Über die API kostet so eine Seite etwa 4 bis 9 Dollar. Mit einem Claude-Abo geht das von deinem Kontingent ab.",
+    "credit": "Wir haben beide Modelle selbst in Claude Code laufen lassen, je ein Versuch. Das ist unser eigener Test, wir gehören nicht zu Anthropic.",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "pdf": {
+        "title": "Das PDF",
+        "body": "Sechs Seiten: die vier Szenen, was das alte und das neue Claude daraus gemacht haben und wie lange es dauerte."
+      },
+      "prompts": {
+        "title": "Die 4 Prompts",
+        "body": "Die genauen Worte hinter jeder Szene, dazu je drei weitere Ideen."
+      },
+      "settings": {
+        "title": "Die Einstellungen",
+        "body": "Das Modell, die Effort-Stufe und was Claude half, die eigene Seite zu prüfen."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das PDF",
+      "sub": "Sechs Seiten mit den 4 Prompts, 12 weiteren Ideen und den Einstellungen. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
