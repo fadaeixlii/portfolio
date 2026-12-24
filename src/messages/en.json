@@ -1777,6 +1777,60 @@
       "sub": "Six pages with the 4 skills, the 4 sentences and the setup. Free, sent to your inbox."
     }
   },
+  "samePromptNewClaude": {
+    "metaTitle": "Same Prompt, New Claude: 4 prompts, last year's Claude vs Opus 5.6",
+    "metaDescription": "The same four prompts given to Claude Opus 4.5 and Claude Opus 5.6: a giant wave, a race in the rain, an ant farm, a busy street. The exact prompts, twelve more to try and the settings. Free, by email.",
+    "line1": "Same Prompt, New Claude",
+    "line2": "The four exact prompts from the video",
+    "sub": "A surfer on a giant wave, two race cars in the rain, an ant farm and a busy street. Last year's Claude and the new one got the same words. These are the words, and how we ran them.",
+    "fileNote": "Free. 6 pages in English, sent to your inbox.",
+    "coverAlt": "Four pictures made by Claude with code: a surfer on a giant wave, two race cars in the rain, an ant nest behind glass and a busy city street.",
+    "what": {
+      "title": "What it is",
+      "body": "Four short prompts that make Claude build a moving scene as one web page. We gave each one to Claude Opus 4.5 and to Claude Opus 5.6, one try each, and fixed nothing by hand. The PDF has the prompts word for word, what each version did with them, and twelve more ideas."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "A few minutes, on Windows, Mac or Linux.",
+      "folder": {
+        "title": "Open an empty folder",
+        "body": "Make a new folder and open Claude Code in it."
+      },
+      "model": {
+        "title": "Pick the model",
+        "body": "Type /model opus, then /effort high. That is how we ran it."
+      },
+      "prompt": {
+        "title": "Paste a prompt",
+        "body": "Use one from the PDF, or swap the scene for yours."
+      },
+      "open": {
+        "title": "Open the page it makes",
+        "body": "Claude saves an HTML file. Open it in your browser and it plays by itself."
+      }
+    },
+    "catch": "Fair warning: Opus 5.6 worked for about 17 to 53 minutes per page. On the API a page like that costs about 4 to 9 dollars. On a Claude plan it counts toward your usage limit.",
+    "credit": "We ran both models ourselves in Claude Code, one try each. This is our own test, and we have no connection to Anthropic.",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The PDF",
+        "body": "Six pages: the four scenes, what the old and the new Claude made, and how long each one took."
+      },
+      "prompts": {
+        "title": "The 4 prompts",
+        "body": "The exact words behind each scene, plus three more ideas for each one."
+      },
+      "settings": {
+        "title": "The settings",
+        "body": "The model, the effort level, and what helped Claude check its own page."
+      }
+    },
+    "get": {
+      "heading": "Get the PDF",
+      "sub": "Six pages with the 4 prompts, 12 more ideas and the settings. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",

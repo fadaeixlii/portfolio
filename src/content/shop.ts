@@ -196,6 +196,7 @@ export const SHOP_PRODUCTS = {
   "one-chef-six-looks": { name: "One Chef, Six Looks", free: true, pdf: "one-chef-six-looks.pdf", zip: "one-chef-six-looks.zip", poster: "/shop/one-chef-six-looks/cover.webp" },
   "more-claude-styles": { name: "4 More Claude Video Styles", free: true, pdf: "more-claude-styles.pdf", zip: "more-claude-styles.zip", poster: "/shop/more-claude-styles/cover.webp" },
   "one-sentence-3d": { name: "One Sentence to 3D", free: true, pdf: "one-sentence-3d.pdf", poster: "/shop/one-sentence-3d/cover.webp" },
+  "same-prompt-new-claude": { name: "Same Prompt, New Claude", free: true, pdf: "same-prompt-new-claude.pdf", poster: "/shop/same-prompt-new-claude/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;
