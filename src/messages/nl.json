@@ -1831,6 +1831,60 @@
       "sub": "Zes pagina's met de 4 prompts, 12 extra ideeën en de instellingen. Gratis, in je inbox."
     }
   },
+  "wordsBehind": {
+    "metaTitle": "Words Behind: een gratis Claude-skill die woorden achter mensen in video's zet",
+    "metaDescription": "Geef Claude Code een gewone clip van één persoon en één zin. De skill knipt de persoon uit en zet er reuzenwoorden, een grafiek of een papierlook achter. De skill en een handleiding, gratis per e-mail.",
+    "line1": "Words Behind",
+    "line2": "Een gratis Claude-skill voor je video's",
+    "sub": "Geef hem een gewone clip van één persoon en één zin. Je krijgt een kant-en-klare verticale video terug met reuzenwoorden, een grafiek of een papierlook achter die persoon.",
+    "fileNote": "Gratis. Een handleiding van 3 pagina's in het Engels en een zip met de skill, in je inbox.",
+    "coverAlt": "Een basketballer draait een bal op zijn vinger, met het reusachtige oranje woord SPIN achter zijn hoofd en de bal voor de letters.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Een skill voor Claude Code. Hij knipt de persoon op je eigen computer uit elk beeld, Claude kiest de woorden en de momenten, en de skill rendert de video. De clip zelf wordt niet geüpload; Claude bekijkt een paar stilstaande beelden en leest de gesproken woorden."
+    },
+    "steps": {
+      "title": "De setup",
+      "sub": "Eén keer een paar minuten. Getest op Windows; Mac en Linux zijn nog niet getest.",
+      "unzip": {
+        "title": "Pak hem uit in je skillsmap",
+        "body": "Zet de map words-behind in .claude/skills/ in je thuismap."
+      },
+      "ffmpeg": {
+        "title": "Installeer Node 22 en ffmpeg",
+        "body": "Allebei gratis. De commando's voor Windows en Mac staan in de handleiding."
+      },
+      "install": {
+        "title": "Voer npm install uit",
+        "body": "In de map words-behind. Bij de eerste clip wordt ook het uitknipmodel gedownload."
+      },
+      "use": {
+        "title": "Zeg wat je wilt",
+        "body": "Open Claude Code naast je clip en typ: Edit my-clip.mp4 into a reel with giant words behind him."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: onze drie video's duurden elk 9 tot 14 minuten in Claude Code. Het werkt met één persoon per clip, tot 60 seconden, en heel snelle handen krijgen zachte randen.",
+    "credit": "De skill is van ons, onder de MIT-licentie. Hij gebruikt Kinetograph en het MODNet-model (Apache-2.0), ONNX Runtime en faster-whisper (MIT) en het lettertype Inter Tight (OFL).",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De handleiding",
+        "body": "Drie pagina's: de drie looks, de setup en hoe je een clip filmt die zich goed laat uitknippen."
+      },
+      "download": {
+        "title": "De skill",
+        "body": "De e-mail linkt 14 dagen naar een zip met de hele skill en een README."
+      },
+      "sentences": {
+        "title": "De 3 zinnen",
+        "body": "Precies de woorden die we voor de drie video's typten."
+      }
+    },
+    "get": {
+      "heading": "Ontvang de skill",
+      "sub": "De handleiding als pdf en een link naar de skill. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

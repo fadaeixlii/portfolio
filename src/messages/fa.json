@@ -1831,6 +1831,60 @@
       "sub": "شش صفحه با ۴ پرامپت، ۱۲ ایدهٔ دیگر و تنظیمات. رایگان، در ایمیل شما."
     }
   },
+  "wordsBehind": {
+    "metaTitle": "Words Behind: a free Claude skill that puts words behind people in videos",
+    "metaDescription": "Give Claude Code a plain clip of one person and one sentence. It cuts the person out and puts giant words, a chart or a paper look behind them. The skill and a setup guide. Free, by email.",
+    "line1": "Words Behind",
+    "line2": "A free Claude skill for your videos",
+    "sub": "Give it a plain clip of one person and one sentence. You get back a finished vertical video with giant words, a chart or a paper look standing behind them.",
+    "fileNote": "Free. A 3-page guide in English and a zip with the skill, sent to your inbox.",
+    "coverAlt": "A basketball player spinning a ball on his finger, with the giant orange word SPIN behind his head and the ball in front of the letters.",
+    "what": {
+      "title": "What it is",
+      "body": "A skill for Claude Code. It cuts the person out of every frame on your own computer, Claude picks the words and the moments, and the skill renders the video. The clip itself is not uploaded; Claude looks at a few still frames and reads the spoken words."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "A few minutes, once. Tested on Windows; Mac and Linux are not tested yet.",
+      "unzip": {
+        "title": "Unzip it into your skills folder",
+        "body": "Put the words-behind folder in .claude/skills/ in your home folder."
+      },
+      "ffmpeg": {
+        "title": "Install Node 22 and ffmpeg",
+        "body": "Both are free. The guide has the commands for Windows and Mac."
+      },
+      "install": {
+        "title": "Run npm install",
+        "body": "In the words-behind folder. The first clip also downloads the cut-out model."
+      },
+      "use": {
+        "title": "Say what you want",
+        "body": "Open Claude Code next to your clip and type: Edit my-clip.mp4 into a reel with giant words behind him."
+      }
+    },
+    "catch": "Fair warning: our three videos took 9 to 14 minutes each in Claude Code. It works with one person per clip, up to 60 seconds, and very fast hands get soft edges.",
+    "credit": "The skill is ours, under the MIT licence. It uses Kinetograph and the MODNet model (Apache-2.0), ONNX Runtime and faster-whisper (MIT) and the Inter Tight font (OFL).",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The guide",
+        "body": "Three pages: the three looks, the setup and how to film a clip that cuts out well."
+      },
+      "download": {
+        "title": "The skill",
+        "body": "The email links a zip with the whole skill and a README, for 14 days."
+      },
+      "sentences": {
+        "title": "The 3 sentences",
+        "body": "The exact words we typed for the three videos."
+      }
+    },
+    "get": {
+      "heading": "Get the skill",
+      "sub": "The guide as a PDF and a link to the skill. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "تست نشت کش هوش مصنوعی: ۵ بررسی و یک تست برای اپت",
     "metaDescription": "آیا کش هوش مصنوعی‌ات جواب یک نفر را به کس دیگری می‌دهد؟ پنج بررسی و یک تست آماده به TypeScript، از یک کلینیک آزمایشی با ۱۰۰۰ سؤال. رایگان با ایمیل.",

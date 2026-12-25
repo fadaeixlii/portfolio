@@ -54,6 +54,7 @@ const ROUTES = [
   "/skills/more-claude-styles",
   "/skills/one-sentence-3d",
   "/skills/same-prompt-new-claude",
+  "/skills/words-behind",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",
