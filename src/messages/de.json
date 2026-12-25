@@ -1831,6 +1831,60 @@
       "sub": "Sechs Seiten mit den 4 Prompts, 12 weiteren Ideen und den Einstellungen. Kostenlos, direkt in dein Postfach."
     }
   },
+  "wordsBehind": {
+    "metaTitle": "Words Behind: ein kostenloser Claude-Skill, der Wörter hinter Menschen im Video stellt",
+    "metaDescription": "Gib Claude Code einen einfachen Clip mit einer Person und einen Satz. Der Skill schneidet die Person aus und stellt riesige Wörter, ein Diagramm oder einen Papier-Look dahinter. Skill und Anleitung, kostenlos per E-Mail.",
+    "line1": "Words Behind",
+    "line2": "Ein kostenloser Claude-Skill für deine Videos",
+    "sub": "Gib ihm einen einfachen Clip mit einer Person und einen Satz. Du bekommst ein fertiges Hochkant-Video mit riesigen Wörtern, einem Diagramm oder einem Papier-Look hinter ihr.",
+    "fileNote": "Kostenlos. Eine 3-seitige Anleitung auf Englisch und ein Zip mit dem Skill, direkt in dein Postfach.",
+    "coverAlt": "Ein Basketballspieler dreht einen Ball auf dem Finger, hinter seinem Kopf steht riesig und orange das Wort SPIN, der Ball ist vor den Buchstaben.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Ein Skill für Claude Code. Er schneidet die Person auf deinem eigenen Computer aus jedem Bild aus, Claude wählt die Wörter und die Momente, und der Skill rendert das Video. Der Clip selbst wird nicht hochgeladen; Claude sieht sich ein paar Standbilder an und liest die gesprochenen Wörter."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Einmal ein paar Minuten. Getestet unter Windows; Mac und Linux sind noch nicht getestet.",
+      "unzip": {
+        "title": "In deinen Skills-Ordner entpacken",
+        "body": "Lege den Ordner words-behind in .claude/skills/ in deinem Benutzerordner."
+      },
+      "ffmpeg": {
+        "title": "Node 22 und ffmpeg installieren",
+        "body": "Beide sind kostenlos. Die Befehle für Windows und Mac stehen in der Anleitung."
+      },
+      "install": {
+        "title": "npm install ausführen",
+        "body": "Im Ordner words-behind. Beim ersten Clip wird auch das Modell zum Ausschneiden geladen."
+      },
+      "use": {
+        "title": "Sag, was du willst",
+        "body": "Öffne Claude Code neben deinem Clip und tippe: Edit my-clip.mp4 into a reel with giant words behind him."
+      }
+    },
+    "catch": "Ehrlich gesagt: Unsere drei Videos dauerten in Claude Code je 9 bis 14 Minuten. Es klappt mit einer Person pro Clip, bis 60 Sekunden, und sehr schnelle Hände bekommen weiche Kanten.",
+    "credit": "Der Skill ist von uns, unter der MIT-Lizenz. Er nutzt Kinetograph und das Modell MODNet (Apache-2.0), ONNX Runtime und faster-whisper (MIT) und die Schrift Inter Tight (OFL).",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "pdf": {
+        "title": "Die Anleitung",
+        "body": "Drei Seiten: die drei Looks, das Setup und wie du einen Clip filmst, der sich gut ausschneiden lässt."
+      },
+      "download": {
+        "title": "Der Skill",
+        "body": "Die E-Mail verlinkt 14 Tage lang ein Zip mit dem ganzen Skill und einer README."
+      },
+      "sentences": {
+        "title": "Die 3 Sätze",
+        "body": "Genau die Worte, die wir für die drei Videos getippt haben."
+      }
+    },
+    "get": {
+      "heading": "Hol dir den Skill",
+      "sub": "Die Anleitung als PDF und ein Link zum Skill. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
