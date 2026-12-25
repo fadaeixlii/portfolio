@@ -1885,6 +1885,114 @@
       "sub": "De handleiding als pdf en een link naar de skill. Gratis, in je inbox."
     }
   },
+  "yearWrapped": {
+    "metaTitle": "Year Wrapped: een gratis Claude-skill die van je foto's een film van jouw 2026 maakt",
+    "metaDescription": "Geef Claude Code een map met je foto's. De skill leest de datums, kiest de beste foto's van elke maand en maakt een verticale film waarin de naam van de maand achter je staat. Gratis per e-mail.",
+    "line1": "Year Wrapped",
+    "line2": "Een gratis Claude-skill voor je foto's",
+    "sub": "Geef hem een map met je foto's uit 2026. Je krijgt een kant-en-klare verticale film terug, één scène per maand, met de naam van de maand achter je.",
+    "fileNote": "Gratis. Een handleiding van 3 pagina's in het Engels en een zip met de skill, in je inbox.",
+    "coverAlt": "Rijen kleine foto's, één rij voor elke maand van het jaar, met een lege rij waar het woord March met een vraagteken staat.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Een skill voor Claude Code. Hij leest de datum in elke foto en legt wazige foto's en bijna dezelfde opnames opzij. Claude kiest de foto's, en de skill knipt de mensen uit en rendert de film. Sorteren, uitknippen en renderen gebeurt op je eigen computer. Claude kiest door naar kleine versies van je foto's te kijken, dus die gaan wel naar Claude."
+    },
+    "steps": {
+      "title": "De setup",
+      "sub": "Eén keer een paar minuten. Getest op Windows; Mac en Linux zijn nog niet getest.",
+      "unzip": {
+        "title": "Pak hem uit in je skillsmap",
+        "body": "Zet de map year-wrapped in .claude/skills/ in je thuismap."
+      },
+      "ffmpeg": {
+        "title": "Installeer Node 22 en ffmpeg",
+        "body": "Allebei gratis. De commando's voor Windows en Mac staan in de handleiding."
+      },
+      "install": {
+        "title": "Voer npm install uit",
+        "body": "In de map year-wrapped. Bij de eerste film wordt ook het uitknipmodel gedownload."
+      },
+      "use": {
+        "title": "Zeg wat je wilt",
+        "body": "Kopieer 40 tot 200 foto's naar één map, open Claude Code en typ: Make my 2026 wrapped from the photos in that folder."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: foto's via WhatsApp verliezen meestal hun datum, dus zet die vooraan in de bestandsnaam. De skill knipt mensen uit, geen huisdieren. De film in onze video is gemaakt van gratis stockbeelden, niet van iemands echte jaar.",
+    "credit": "De skill is van ons, onder de MIT-licentie. Hij gebruikt Kinetograph en het MODNet-model (Apache-2.0), ONNX Runtime en exifr (MIT) en het lettertype Inter Tight (OFL).",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "pdf": {
+        "title": "De handleiding",
+        "body": "Drie pagina's: de setup, welke foto's het best werken en hoe je verandert wat je niet mooi vindt."
+      },
+      "download": {
+        "title": "De skill",
+        "body": "De e-mail linkt 14 dagen naar een zip met de hele skill en een README."
+      },
+      "sentences": {
+        "title": "De zinnen",
+        "body": "Wat je typt om te beginnen, een foto te wisselen, een woord te veranderen of een liedje toe te voegen."
+      }
+    },
+    "get": {
+      "heading": "Haal de skill op",
+      "sub": "De handleiding als pdf en een link naar de skill. Gratis, in je inbox."
+    }
+  },
+  "designedSlides": {
+    "metaTitle": "Designed Slides: 4 gratis Claude-prompts voor slides die niet op slides lijken",
+    "metaDescription": "Eén pagina notities, vier presentaties: een film, een papiercollage, een poster en een technische tekening. De vier volledige prompts en de slides zelf. Gratis per e-mail.",
+    "line1": "Designed Slides",
+    "line2": "Vier gratis Claude-prompts voor je volgende presentatie",
+    "sub": "Eén pagina notities ging erin, vier verschillende presentaties kwamen eruit: een film, een papiercollage, een poster en een technische tekening. Dit zijn de vier prompts.",
+    "fileNote": "Gratis. Een pdf van 4 pagina's in het Engels en een zip met de prompts en de slides, in je inbox.",
+    "coverAlt": "Drie slides over Apollo 11: de rand van de maan in de zon, een uit papier geknipte astronaut en een technische tekening van de raket.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Alle vier de prompts hebben hetzelfde eerste deel, met een lijst van dingen die Claude niet mag gebruiken: geen opsommingstekens, geen iconen, geen ronde vakken. De laatste alinea noemt één echt ding waar het op moet lijken. Jij voegt je eigen notities en foto's toe."
+    },
+    "steps": {
+      "title": "Zo gebruik je het",
+      "sub": "Je hebt Claude Code nodig. Geen ontwerpprogramma's.",
+      "folder": {
+        "title": "Maak een map",
+        "body": "Je notities in één tekstbestand, een korte alinea per slide, met je foto's ernaast."
+      },
+      "prompt": {
+        "title": "Plak één prompt",
+        "body": "Open Claude Code in die map. Vervang de maan en de raket in de laatste alinea door de dingen uit jouw verhaal."
+      },
+      "wait": {
+        "title": "Laat hem zijn eigen werk nakijken",
+        "body": "De prompt laat Claude drie keer naar zijn slides kijken en ze verbeteren. Die van ons duurden elk 23 tot 28 minuten."
+      },
+      "open": {
+        "title": "Open deck.html",
+        "body": "Het draait in je browser. Pijl naar rechts is verder, pijl naar links is terug."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: de slides zijn webpagina's, geen PowerPoint-bestanden. Wil je gewone, nette slides, dan heb je deze prompts niet nodig: dat doet Claude goed als je het gewoon vraagt.",
+    "credit": "De prompts zijn van ons en je mag ze vrij aanpassen. De foto's in de voorbeelden zijn van NASA, dat dit niet onderschrijft. Lettertypen: Jost, Anton en Inter Tight (OFL). De filmslides gebruiken Three.js (MIT).",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "prompts": {
+        "title": "De 4 prompts",
+        "body": "In de pdf, en als tekstbestanden die je zo kunt plakken."
+      },
+      "decks": {
+        "title": "De 4 presentaties",
+        "body": "De echte slides uit de video, om in je browser te openen. De e-mail linkt 14 dagen naar de zip."
+      },
+      "example": {
+        "title": "Het voorbeeld",
+        "body": "De pagina notities en de NASA-foto's die we gebruikten, zodat je het zelf kunt proberen."
+      }
+    },
+    "get": {
+      "heading": "Haal de prompts op",
+      "sub": "De pdf en een link naar de slides. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

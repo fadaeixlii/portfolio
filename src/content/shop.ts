@@ -198,6 +198,8 @@ export const SHOP_PRODUCTS = {
   "one-sentence-3d": { name: "One Sentence to 3D", free: true, pdf: "one-sentence-3d.pdf", poster: "/shop/one-sentence-3d/cover.webp" },
   "same-prompt-new-claude": { name: "Same Prompt, New Claude", free: true, pdf: "same-prompt-new-claude.pdf", poster: "/shop/same-prompt-new-claude/cover.webp" },
   "words-behind": { name: "Words Behind", free: true, pdf: "words-behind-guide.pdf", zip: "words-behind.zip", poster: "/shop/words-behind/cover.webp" },
+  "year-wrapped": { name: "Year Wrapped", free: true, pdf: "year-wrapped-guide.pdf", zip: "year-wrapped.zip", poster: "/shop/year-wrapped/cover.webp" },
+  "designed-slides": { name: "Designed Slides", free: true, pdf: "designed-slides-prompts.pdf", zip: "designed-slides.zip", poster: "/shop/designed-slides/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;
