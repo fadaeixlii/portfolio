@@ -1885,6 +1885,114 @@
       "sub": "The guide as a PDF and a link to the skill. Free, sent to your inbox."
     }
   },
+  "yearWrapped": {
+    "metaTitle": "Year Wrapped: a free Claude skill that turns your photos into a film of your 2026",
+    "metaDescription": "Give Claude Code a folder of your photos. It reads the dates, picks the best photos of each month and makes a vertical film with the month's name standing behind you. Free, by email.",
+    "line1": "Year Wrapped",
+    "line2": "A free Claude skill for your photos",
+    "sub": "Give it a folder of your photos from 2026. You get back a finished vertical film, one scene a month, with the month's name standing behind you.",
+    "fileNote": "Free. A 3-page guide in English and a zip with the skill, sent to your inbox.",
+    "coverAlt": "Rows of small photos, one row for each month of the year, with an empty row where the word March stands with a question mark.",
+    "what": {
+      "title": "What it is",
+      "body": "A skill for Claude Code. It reads the date in every photo and sets blurry shots and near-copies aside. Claude picks the photos, and the skill cuts the people out and renders the film. Sorting, cutting out and rendering run on your own computer. Claude picks by looking at small versions of your photos, so those do go to Claude."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "A few minutes, once. Tested on Windows; Mac and Linux are not tested yet.",
+      "unzip": {
+        "title": "Unzip it into your skills folder",
+        "body": "Put the year-wrapped folder in .claude/skills/ in your home folder."
+      },
+      "ffmpeg": {
+        "title": "Install Node 22 and ffmpeg",
+        "body": "Both are free. The guide has the commands for Windows and Mac."
+      },
+      "install": {
+        "title": "Run npm install",
+        "body": "In the year-wrapped folder. The first film also downloads the cut-out model."
+      },
+      "use": {
+        "title": "Say what you want",
+        "body": "Copy 40 to 200 photos into one folder, open Claude Code and type: Make my 2026 wrapped from the photos in that folder."
+      }
+    },
+    "catch": "Fair warning: photos sent through WhatsApp usually lose their date, so rename those to start with it. It cuts out people, not pets. The film in our video is made from free stock pictures, not from anyone's real year.",
+    "credit": "The skill is ours, under the MIT licence. It uses Kinetograph and the MODNet model (Apache-2.0), ONNX Runtime and exifr (MIT) and the Inter Tight font (OFL).",
+    "inside": {
+      "title": "What's in the email",
+      "pdf": {
+        "title": "The guide",
+        "body": "Three pages: the setup, which photos work best and how to change what you don't like."
+      },
+      "download": {
+        "title": "The skill",
+        "body": "The email links a zip with the whole skill and a README, for 14 days."
+      },
+      "sentences": {
+        "title": "The sentences",
+        "body": "What to type to start it, swap a photo, change a word or add a song."
+      }
+    },
+    "get": {
+      "heading": "Get the skill",
+      "sub": "The guide as a PDF and a link to the skill. Free, sent to your inbox."
+    }
+  },
+  "designedSlides": {
+    "metaTitle": "Designed Slides: 4 free Claude prompts for slides that don't look like slides",
+    "metaDescription": "One page of notes, four slide decks: a film, a cut-paper collage, a poster and an engineer's drawing. The four full prompts and the finished decks. Free, by email.",
+    "line1": "Designed Slides",
+    "line2": "Four free Claude prompts for your next talk",
+    "sub": "One page of notes went in, and four different slide decks came out: a film, a paper collage, a poster and an engineer's drawing. These are the four prompts.",
+    "fileNote": "Free. A 4-page PDF in English and a zip with the prompts and the decks, sent to your inbox.",
+    "coverAlt": "Three slides about Apollo 11: the edge of the Moon in the sun, an astronaut cut out of paper and a technical drawing of the rocket.",
+    "what": {
+      "title": "What it is",
+      "body": "All four prompts share the same first part, with a list of things Claude may not use: no bullet points, no icons, no rounded boxes. The last paragraph names one real thing to look like. You add your own notes and pictures."
+    },
+    "steps": {
+      "title": "How to use it",
+      "sub": "You need Claude Code. No design tools.",
+      "folder": {
+        "title": "Make a folder",
+        "body": "Your notes in one text file, a short paragraph for each slide, and your pictures next to it."
+      },
+      "prompt": {
+        "title": "Paste one prompt",
+        "body": "Open Claude Code in that folder. Swap the Moon and the rocket in the last paragraph for the things from your own talk."
+      },
+      "wait": {
+        "title": "Let it check its own work",
+        "body": "The prompt makes Claude look at its slides and fix them three times. Ours took 23 to 28 minutes each."
+      },
+      "open": {
+        "title": "Open deck.html",
+        "body": "It runs in your browser. Right arrow is next, left arrow is back."
+      }
+    },
+    "catch": "Fair warning: the decks are web pages, not PowerPoint files. If you want plain, tidy slides, you don't need these prompts: Claude does that well when you just ask.",
+    "credit": "The prompts are ours and free to change. The photos in the example decks are from NASA, which does not endorse this. Fonts: Jost, Anton and Inter Tight (OFL). The film deck uses Three.js (MIT).",
+    "inside": {
+      "title": "What's in the email",
+      "prompts": {
+        "title": "The 4 prompts",
+        "body": "In the PDF, and as text files that are ready to paste."
+      },
+      "decks": {
+        "title": "The 4 decks",
+        "body": "The real slides from the video, to open in your browser. The email links the zip for 14 days."
+      },
+      "example": {
+        "title": "The example",
+        "body": "The page of notes and the NASA photos we used, so you can run it yourself."
+      }
+    },
+    "get": {
+      "heading": "Get the prompts",
+      "sub": "The PDF and a link to the decks. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",

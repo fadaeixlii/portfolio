@@ -1885,6 +1885,114 @@
       "sub": "Die Anleitung als PDF und ein Link zum Skill. Kostenlos, direkt in dein Postfach."
     }
   },
+  "yearWrapped": {
+    "metaTitle": "Year Wrapped: ein kostenloser Claude-Skill, der aus deinen Fotos einen Film über dein 2026 macht",
+    "metaDescription": "Gib Claude Code einen Ordner mit deinen Fotos. Der Skill liest die Daten, wählt die besten Fotos jedes Monats und macht einen Hochkant-Film, in dem der Monatsname hinter dir steht. Kostenlos per E-Mail.",
+    "line1": "Year Wrapped",
+    "line2": "Ein kostenloser Claude-Skill für deine Fotos",
+    "sub": "Gib ihm einen Ordner mit deinen Fotos aus 2026. Du bekommst einen fertigen Hochkant-Film, eine Szene pro Monat, und der Monatsname steht hinter dir.",
+    "fileNote": "Kostenlos. Eine 3-seitige Anleitung auf Englisch und ein Zip mit dem Skill, direkt in dein Postfach.",
+    "coverAlt": "Reihen kleiner Fotos, eine Reihe für jeden Monat des Jahres, und eine leere Reihe, in der das Wort March mit einem Fragezeichen steht.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Ein Skill für Claude Code. Er liest das Datum in jedem Foto und legt unscharfe Bilder und fast gleiche Aufnahmen beiseite. Claude wählt die Fotos, der Skill schneidet die Personen aus und rendert den Film. Sortieren, Ausschneiden und Rendern laufen auf deinem eigenen Computer. Claude wählt anhand kleiner Versionen deiner Fotos, diese gehen also an Claude."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Einmal ein paar Minuten. Getestet unter Windows; Mac und Linux sind noch nicht getestet.",
+      "unzip": {
+        "title": "In deinen Skills-Ordner entpacken",
+        "body": "Lege den Ordner year-wrapped in .claude/skills/ in deinem Benutzerordner."
+      },
+      "ffmpeg": {
+        "title": "Node 22 und ffmpeg installieren",
+        "body": "Beide sind kostenlos. Die Befehle für Windows und Mac stehen in der Anleitung."
+      },
+      "install": {
+        "title": "npm install ausführen",
+        "body": "Im Ordner year-wrapped. Beim ersten Film wird auch das Modell zum Ausschneiden geladen."
+      },
+      "use": {
+        "title": "Sag, was du willst",
+        "body": "Kopiere 40 bis 200 Fotos in einen Ordner, öffne Claude Code und tippe: Make my 2026 wrapped from the photos in that folder."
+      }
+    },
+    "catch": "Ehrlich gesagt: Fotos aus WhatsApp verlieren meist ihr Datum, setze es bei diesen an den Anfang des Dateinamens. Der Skill schneidet Menschen aus, keine Haustiere. Der Film in unserem Video besteht aus kostenlosen Stockbildern, nicht aus einem echten Jahr.",
+    "credit": "Der Skill ist von uns, unter der MIT-Lizenz. Er nutzt Kinetograph und das Modell MODNet (Apache-2.0), ONNX Runtime und exifr (MIT) und die Schrift Inter Tight (OFL).",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "pdf": {
+        "title": "Die Anleitung",
+        "body": "Drei Seiten: das Setup, welche Fotos am besten funktionieren und wie du änderst, was dir nicht gefällt."
+      },
+      "download": {
+        "title": "Der Skill",
+        "body": "Die E-Mail verlinkt 14 Tage lang ein Zip mit dem ganzen Skill und einer README."
+      },
+      "sentences": {
+        "title": "Die Sätze",
+        "body": "Was du tippst, um zu starten, ein Foto zu tauschen, ein Wort zu ändern oder einen Song dazuzugeben."
+      }
+    },
+    "get": {
+      "heading": "Hol dir den Skill",
+      "sub": "Die Anleitung als PDF und ein Link zum Skill. Kostenlos, direkt in dein Postfach."
+    }
+  },
+  "designedSlides": {
+    "metaTitle": "Designed Slides: 4 kostenlose Claude-Prompts für Folien, die nicht nach Folien aussehen",
+    "metaDescription": "Eine Seite Notizen, vier Präsentationen: ein Film, eine Papiercollage, ein Plakat und eine technische Zeichnung. Die vier kompletten Prompts und die fertigen Folien. Kostenlos per E-Mail.",
+    "line1": "Designed Slides",
+    "line2": "Vier kostenlose Claude-Prompts für deinen nächsten Vortrag",
+    "sub": "Eine Seite Notizen ging hinein, vier verschiedene Präsentationen kamen heraus: ein Film, eine Papiercollage, ein Plakat und eine technische Zeichnung. Das sind die vier Prompts.",
+    "fileNote": "Kostenlos. Ein 4-seitiges PDF auf Englisch und ein Zip mit den Prompts und den Folien, direkt in dein Postfach.",
+    "coverAlt": "Drei Folien über Apollo 11: der Rand des Mondes im Sonnenlicht, ein aus Papier ausgeschnittener Astronaut und eine technische Zeichnung der Rakete.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Alle vier Prompts haben denselben ersten Teil mit einer Liste von Dingen, die Claude nicht benutzen darf: keine Aufzählungspunkte, keine Icons, keine runden Kästen. Der letzte Absatz nennt ein echtes Ding, nach dem es aussehen soll. Du gibst deine eigenen Notizen und Bilder dazu."
+    },
+    "steps": {
+      "title": "So benutzt du es",
+      "sub": "Du brauchst Claude Code. Keine Design-Programme.",
+      "folder": {
+        "title": "Lege einen Ordner an",
+        "body": "Deine Notizen in einer Textdatei, ein kurzer Absatz pro Folie, und deine Bilder daneben."
+      },
+      "prompt": {
+        "title": "Füge einen Prompt ein",
+        "body": "Öffne Claude Code in diesem Ordner. Ersetze den Mond und die Rakete im letzten Absatz durch die Dinge aus deinem Vortrag."
+      },
+      "wait": {
+        "title": "Lass Claude die Arbeit prüfen",
+        "body": "Der Prompt lässt Claude die Folien dreimal ansehen und verbessern. Unsere dauerten je 23 bis 28 Minuten."
+      },
+      "open": {
+        "title": "Öffne deck.html",
+        "body": "Es läuft in deinem Browser. Pfeil rechts ist weiter, Pfeil links ist zurück."
+      }
+    },
+    "catch": "Ehrlich gesagt: Die Folien sind Webseiten, keine PowerPoint-Dateien. Wenn du schlichte, ordentliche Folien willst, brauchst du diese Prompts nicht: Das kann Claude gut, wenn du einfach fragst.",
+    "credit": "Die Prompts sind von uns, du darfst sie frei ändern. Die Fotos in den Beispielen sind von der NASA, die das hier nicht unterstützt. Schriften: Jost, Anton und Inter Tight (OFL). Die Film-Folien nutzen Three.js (MIT).",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "prompts": {
+        "title": "Die 4 Prompts",
+        "body": "Im PDF und als Textdateien, fertig zum Einfügen."
+      },
+      "decks": {
+        "title": "Die 4 Präsentationen",
+        "body": "Die echten Folien aus dem Video, zum Öffnen im Browser. Die E-Mail verlinkt das Zip 14 Tage lang."
+      },
+      "example": {
+        "title": "Das Beispiel",
+        "body": "Die Seite Notizen und die NASA-Fotos, die wir benutzt haben, damit du es selbst ausprobieren kannst."
+      }
+    },
+    "get": {
+      "heading": "Hol dir die Prompts",
+      "sub": "Das PDF und ein Link zu den Folien. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
