@@ -1993,6 +1993,60 @@
       "sub": "The PDF and a link to the decks. Free, sent to your inbox."
     }
   },
+  "interviewPrep": {
+    "metaTitle": "Interview Prep: a free Claude skill that gets you ready for a job interview",
+    "metaDescription": "Paste a job post. Claude looks up the company, explains the technical words you may be asked about and finds an idea you can bring. One page, with sources. Free, by email.",
+    "line1": "Interview Prep",
+    "line2": "A free Claude skill for your next job interview",
+    "sub": "Paste the job post and your CV. You get one page to read before the call: who you're meeting, what the company makes, the words they may ask you about and an idea for their product.",
+    "fileNote": "Free. A 2-page guide in English and a zip with the skill, sent to your inbox.",
+    "coverAlt": "Two small paper men in suits on a blue and yellow stage. One frowns over a single sheet, the other smiles with an open yellow folder. In front of them lies a sheet stamped with the word hired.",
+    "what": {
+      "title": "What it is",
+      "body": "A skill is a set of written instructions Claude follows. This one looks up the company behind a job post, reads what its customers say in public, and writes your brief. It links its sources and marks every guess as a guess. Your CV goes into your own Claude chat, and we never see it."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "Two minutes, once. It works in the Claude app, on the free plan too, and in Claude Code.",
+      "upload": {
+        "title": "Add the skill to Claude",
+        "body": "In the Claude app, open Plugins, press Add and upload the zip. Older menu: Customize, then Skills, then the plus button. In Claude Code, unzip it into .claude/skills/ in your home folder."
+      },
+      "paste": {
+        "title": "Paste the job post",
+        "body": "Start a new chat, type: Use interview-prep for this job. Paste the post, and add your CV if you want answers from your own work."
+      },
+      "check": {
+        "title": "Open the links",
+        "body": "Read the brief and open its sources. Claude can be wrong about a person or a company, and you don't want to find out in the call."
+      },
+      "try": {
+        "title": "Try the product",
+        "body": "Use what they make for ten minutes. The best idea to bring is one from something you saw yourself."
+      }
+    },
+    "catch": "Fair warning: it can't get you the job, and it won't make up experience for you. If your CV has no proof for something, it says so and helps you answer truthfully. Tom, Max and the music app in our video are made up.",
+    "credit": "The skill is ours, under the MIT licence. It is one text file, so you can read all of it and change what you like. Claude is made by Anthropic, who did not make or check this skill.",
+    "inside": {
+      "title": "What's in the email",
+      "guide": {
+        "title": "The guide",
+        "body": "Two pages: the setup, what to paste, and how to use the brief on the day."
+      },
+      "skill": {
+        "title": "The skill",
+        "body": "The email links a zip with the skill, for 14 days."
+      },
+      "sentences": {
+        "title": "The sentences",
+        "body": "What to type for a call in one hour, a second interview, or a job post with no company name."
+      }
+    },
+    "get": {
+      "heading": "Get the skill",
+      "sub": "The guide as a PDF and a link to the skill. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "The AI cache leak test: 5 checks and a test for your app",
     "metaDescription": "Does your AI cache hand one person's answer to someone else? Five checks and a ready test in TypeScript, from a test clinic with 1,000 questions. Free by email.",

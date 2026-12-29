@@ -1993,6 +1993,60 @@
       "sub": "De pdf en een link naar de slides. Gratis, in je inbox."
     }
   },
+  "interviewPrep": {
+    "metaTitle": "Interview Prep: een gratis Claude-skill die je klaarmaakt voor een sollicitatiegesprek",
+    "metaDescription": "Plak een vacature. Claude zoekt het bedrijf op, legt de vaktermen uit waar ze naar kunnen vragen en vindt een idee dat je kunt meenemen. Eén pagina, met bronnen. Gratis per e-mail.",
+    "line1": "Interview Prep",
+    "line2": "Een gratis Claude-skill voor je volgende sollicitatiegesprek",
+    "sub": "Plak de vacature en je cv. Je krijgt één pagina om voor het gesprek te lezen: wie je gaat spreken, wat het bedrijf maakt, naar welke woorden ze kunnen vragen en een idee voor hun product.",
+    "fileNote": "Gratis. Een handleiding van 2 pagina's in het Engels en een zip met de skill, in je inbox.",
+    "coverAlt": "Twee kleine papieren mannetjes in pak op een blauw-geel podium. De ene kijkt sip met één vel in zijn handen, de andere lacht met een open gele map. Voor hen ligt een vel met het stempel hired.",
+    "what": {
+      "title": "Wat het is",
+      "body": "Een skill is een set geschreven instructies die Claude volgt. Deze zoekt het bedrijf achter een vacature op, leest wat hun klanten openbaar zeggen en schrijft jouw briefing. Hij linkt zijn bronnen en markeert elke gok als een gok. Je cv gaat in je eigen Claude-chat, en wij zien het nooit."
+    },
+    "steps": {
+      "title": "De setup",
+      "sub": "Eén keer twee minuten. Het werkt in de Claude-app, ook met het gratis abonnement, en in Claude Code.",
+      "upload": {
+        "title": "Voeg de skill toe aan Claude",
+        "body": "Open in de Claude-app Plugins, druk op Add en upload de zip. Ouder menu: Customize, dan Skills, dan de plusknop. In Claude Code pak je hem uit in .claude/skills/ in je thuismap."
+      },
+      "paste": {
+        "title": "Plak de vacature",
+        "body": "Start een nieuwe chat en typ: Use interview-prep for this job. Plak de vacature, en voeg je cv toe als je antwoorden uit je eigen werk wilt."
+      },
+      "check": {
+        "title": "Open de links",
+        "body": "Lees de briefing en open de bronnen. Claude kan zich vergissen over een persoon of een bedrijf, en dat wil je niet pas tijdens het gesprek merken."
+      },
+      "try": {
+        "title": "Probeer het product",
+        "body": "Gebruik tien minuten wat ze maken. Het beste idee om mee te nemen komt uit iets wat je zelf hebt gezien."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: hij kan de baan niet voor je regelen, en hij verzint geen ervaring voor je. Als je cv ergens geen bewijs voor heeft, zegt hij dat en helpt hij je eerlijk te antwoorden. Tom, Max en de muziekapp in onze video zijn verzonnen.",
+    "credit": "De skill is van ons, onder de MIT-licentie. Het is één tekstbestand, dus je kunt alles lezen en aanpassen wat je wilt. Claude is van Anthropic, dat deze skill niet heeft gemaakt of gecontroleerd.",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "guide": {
+        "title": "De handleiding",
+        "body": "Twee pagina's: de setup, wat je moet plakken en hoe je de briefing op de dag zelf gebruikt."
+      },
+      "skill": {
+        "title": "De skill",
+        "body": "De e-mail linkt 14 dagen naar een zip met de skill."
+      },
+      "sentences": {
+        "title": "De zinnen",
+        "body": "Wat je typt voor een gesprek over een uur, een tweede gesprek of een vacature zonder bedrijfsnaam."
+      }
+    },
+    "get": {
+      "heading": "Haal de skill op",
+      "sub": "De handleiding als pdf en een link naar de skill. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",
