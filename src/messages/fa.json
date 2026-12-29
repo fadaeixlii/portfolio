@@ -2047,6 +2047,60 @@
       "sub": "The guide as a PDF and a link to the skill. Free, sent to your inbox."
     }
   },
+  "launchFilms": {
+    "metaTitle": "Launch Films: a free setup for promo videos made with Claude Code",
+    "metaDescription": "The skill, the setup note and all 3 prompts behind our fan-made films for Claude Code, Telegram and OpenRouter. Swap in your own product. Free, by email.",
+    "line1": "Launch Films",
+    "line2": "The free setup for promo videos made with Claude Code",
+    "sub": "One prompt, your logo and a few screenshots in. A short vertical film out, with sound. You get the skill, the setup note and the 3 prompts from the video.",
+    "fileNote": "Free. A 2-page guide in English and a zip with everything, sent to your inbox.",
+    "coverAlt": "A thin white beam of light falls through a clear green glass ring on black and opens into hundreds of green rays below it.",
+    "what": {
+      "title": "What it is",
+      "body": "A skill is a set of written instructions Claude follows. This one, Cinetic Studio, teaches Claude Code to plan, draw and render motion graphics as code. Our setup note and prompts tell it what a good product film looks like. The three films in the video were made this way."
+    },
+    "steps": {
+      "title": "The setup",
+      "sub": "Once per computer. You need Claude Code, which comes with a paid Claude plan. The other tools are free.",
+      "tools": {
+        "title": "Get the tools",
+        "body": "Python 3.10 or newer, FFmpeg, Node and Chrome. Blender only if you want realistic 3D or light."
+      },
+      "unzip": {
+        "title": "Unzip the folder",
+        "body": "The skill is already inside. Open a terminal there and install the Python parts with the one line in the guide."
+      },
+      "product": {
+        "title": "Add your product",
+        "body": "Put screenshots in the ref folder and the real logo in the logos folder. Claude rebuilds the screens from them."
+      },
+      "prompt": {
+        "title": "Paste the note and a prompt",
+        "body": "Start Claude Code in the folder. Look at the four still frames first and say what is weak. That is the cheapest moment to change it."
+      }
+    },
+    "catch": "Fair warning: our first drafts took 19 to 45 minutes each and use far more of your plan than a chat does. Expect a second round. We tested it on Windows only.",
+    "credit": "The skill is Cinetic Studio by Leon Lin, under the MIT licence, included unchanged. The films are fan-made: not made by or for Anthropic, Telegram or OpenRouter. Use a logo only when you own the product or may promote it.",
+    "inside": {
+      "title": "What's in the email",
+      "guide": {
+        "title": "The guide",
+        "body": "Two pages: the setup, a prompt to fill in for your product, and what to say when a draft is weak."
+      },
+      "zip": {
+        "title": "The zip",
+        "body": "The email links a folder with the skill, the setup note and all prompts, for 14 days."
+      },
+      "prompts": {
+        "title": "The prompts",
+        "body": "The ones behind the Claude Code, Telegram and OpenRouter films, plus the second-round note that changed the OpenRouter one."
+      }
+    },
+    "get": {
+      "heading": "Get the setup",
+      "sub": "The guide as a PDF and a link to the zip. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "تست نشت کش هوش مصنوعی: ۵ بررسی و یک تست برای اپت",
     "metaDescription": "آیا کش هوش مصنوعی‌ات جواب یک نفر را به کس دیگری می‌دهد؟ پنج بررسی و یک تست آماده به TypeScript، از یک کلینیک آزمایشی با ۱۰۰۰ سؤال. رایگان با ایمیل.",
