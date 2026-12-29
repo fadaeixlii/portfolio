@@ -1993,6 +1993,60 @@
       "sub": "Das PDF und ein Link zu den Folien. Kostenlos, direkt in dein Postfach."
     }
   },
+  "interviewPrep": {
+    "metaTitle": "Interview Prep: ein kostenloser Claude-Skill, der dich auf ein Vorstellungsgespräch vorbereitet",
+    "metaDescription": "Füge eine Stellenanzeige ein. Claude recherchiert die Firma, erklärt die Fachbegriffe, nach denen du gefragt werden könntest, und findet eine Idee, die du mitbringen kannst. Eine Seite, mit Quellen. Kostenlos per E-Mail.",
+    "line1": "Interview Prep",
+    "line2": "Ein kostenloser Claude-Skill für dein nächstes Vorstellungsgespräch",
+    "sub": "Füge die Stellenanzeige und deinen Lebenslauf ein. Du bekommst eine Seite zum Lesen vor dem Gespräch: wen du triffst, was die Firma macht, nach welchen Begriffen man dich fragen könnte und eine Idee für ihr Produkt.",
+    "fileNote": "Kostenlos. Eine 2-seitige Anleitung auf Englisch und ein Zip mit dem Skill, direkt in dein Postfach.",
+    "coverAlt": "Zwei kleine Papiermännchen im Anzug auf einer blau-gelben Bühne. Das eine blickt traurig auf ein einzelnes Blatt, das andere lächelt mit einer offenen gelben Mappe. Vor ihnen liegt ein Blatt mit dem Stempel hired.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Ein Skill ist eine Reihe schriftlicher Anweisungen, denen Claude folgt. Dieser recherchiert die Firma hinter einer Stellenanzeige, liest, was ihre Kunden öffentlich sagen, und schreibt dein Briefing. Er verlinkt seine Quellen und kennzeichnet jede Vermutung als Vermutung. Dein Lebenslauf geht in deinen eigenen Claude-Chat, und wir sehen ihn nie."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Einmal zwei Minuten. Es läuft in der Claude-App, auch im kostenlosen Tarif, und in Claude Code.",
+      "upload": {
+        "title": "Den Skill zu Claude hinzufügen",
+        "body": "Öffne in der Claude-App Plugins, drücke auf Add und lade das Zip hoch. Älteres Menü: Customize, dann Skills, dann der Plus-Knopf. In Claude Code entpackst du es in .claude/skills/ in deinem Benutzerordner."
+      },
+      "paste": {
+        "title": "Die Stellenanzeige einfügen",
+        "body": "Starte einen neuen Chat und tippe: Use interview-prep for this job. Füge die Anzeige ein, und deinen Lebenslauf, wenn du Antworten aus deiner eigenen Arbeit willst."
+      },
+      "check": {
+        "title": "Die Links öffnen",
+        "body": "Lies das Briefing und öffne die Quellen. Claude kann sich bei einer Person oder einer Firma irren, und das willst du nicht erst im Gespräch merken."
+      },
+      "try": {
+        "title": "Das Produkt ausprobieren",
+        "body": "Benutze zehn Minuten lang, was die Firma baut. Die beste Idee, die du mitbringen kannst, stammt aus etwas, das du selbst gesehen hast."
+      }
+    },
+    "catch": "Ehrlich gesagt: Der Skill kann dir den Job nicht besorgen, und er erfindet keine Erfahrung für dich. Wenn dein Lebenslauf etwas nicht belegt, sagt er das und hilft dir, ehrlich zu antworten. Tom, Max und die Musik-App in unserem Video sind erfunden.",
+    "credit": "Der Skill ist von uns, unter der MIT-Lizenz. Es ist eine einzige Textdatei, du kannst also alles lesen und ändern, was du willst. Claude ist von Anthropic; Anthropic hat diesen Skill weder gemacht noch geprüft.",
+    "inside": {
+      "title": "Was in der E-Mail steckt",
+      "guide": {
+        "title": "Die Anleitung",
+        "body": "Zwei Seiten: das Setup, was du einfügst und wie du das Briefing am Tag selbst nutzt."
+      },
+      "skill": {
+        "title": "Der Skill",
+        "body": "Die E-Mail verlinkt ein Zip mit dem Skill, 14 Tage lang."
+      },
+      "sentences": {
+        "title": "Die Sätze",
+        "body": "Was du tippst für ein Gespräch in einer Stunde, ein zweites Gespräch oder eine Anzeige ohne Firmennamen."
+      }
+    },
+    "get": {
+      "heading": "Hol dir den Skill",
+      "sub": "Die Anleitung als PDF und ein Link zum Skill. Kostenlos, direkt in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

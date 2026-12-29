@@ -57,6 +57,7 @@ const ROUTES = [
   "/skills/words-behind",
   "/skills/year-wrapped",
   "/skills/designed-slides",
+  "/skills/interview-prep",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",
