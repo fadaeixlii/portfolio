@@ -22,6 +22,9 @@ services:
     # the repo is public. Mounted over the image's private/shop folder.
     volumes:
       - ./shop:/app/private/shop:ro
+      # Resized images, kept across deploys. Without it every deploy threw them
+      # away and the next visitor waited while each one was encoded again.
+      - imgcache:/app/.next/cache/images
     # The box is 4 GB shared with career-ops and outreach; a runaway here must
     # not take the job bot down with it.
     mem_limit: 512m
@@ -60,3 +63,4 @@ networks:
 volumes:
   # Bookings and contact messages. Never prune volumes on this box.
   pgdata:
+  imgcache:

@@ -1,9 +1,8 @@
 "use client";
 
-import { m } from "motion/react";
+import { useEffect, useRef } from "react";
 import type { ElementType, ReactNode } from "react";
-import { MOTION, EASE, useMotionSafe } from "@/lib/motion";
-import { cn } from "@/lib/cn";
+import { MOTION, EASE } from "@/lib/motion";
 
 type RevealProps = {
   children: ReactNode;
@@ -13,113 +12,66 @@ type RevealProps = {
 };
 
 /**
- * Scroll reveal. Wraps every section on the site.
- * `once: true` so nothing re-animates when the reader scrolls back up — a
- * re-firing reveal is what makes this pattern feel cheap.
+ * Fades an element in the first time it scrolls into view. The server sends
+ * it visible, and nothing ever parks it at opacity 0: what is on screen when
+ * the page opens is readable before (or without) any JavaScript, and a
+ * section below the fold only animates at the moment it arrives.
  */
-export function Reveal({
-  children,
-  as = "div",
-  delay = 0,
-  className,
-}: RevealProps) {
-  const safe = useMotionSafe();
-  const Component = m[as as "div"] ?? m.div;
+function useReveal(delay: number, stagger = false) {
+  const ref = useRef<HTMLElement>(null);
 
-  if (!MOTION.reveal.enabled || !safe) {
-    // Reduced motion still gets a crossfade, never a jump.
-    return (
-      <Component
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.15 }}
-        className={className}
-      >
-        {children}
-      </Component>
-    );
-  }
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !MOTION.reveal.enabled) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (el.getBoundingClientRect().top < window.innerHeight) return;
 
+    const io = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      // Once: a reveal that fires again on the way back up feels cheap.
+      io.disconnect();
+      const order = stagger ? [...(el.parentElement?.children ?? [])].indexOf(el) : 0;
+      el.animate(
+        [
+          { opacity: 0, transform: `translateY(${MOTION.reveal.distance}px)` },
+          { opacity: 1, transform: "none" },
+        ],
+        {
+          duration: MOTION.reveal.duration * 1000,
+          delay: (delay + Math.min(order, MOTION.stagger.max) * MOTION.stagger.step) * 1000,
+          easing: `cubic-bezier(${EASE.out.join(",")})`,
+          fill: "backwards",
+        },
+      );
+    });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [delay, stagger]);
+
+  return ref;
+}
+
+/** Scroll reveal for a section. */
+export function Reveal({ children, as: Component = "div", delay = 0, className }: RevealProps) {
+  const ref = useReveal(delay);
   return (
-    <Component
-      initial={{ opacity: 0, y: MOTION.reveal.distance }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: MOTION.reveal.viewportMargin }}
-      transition={{
-        duration: MOTION.reveal.duration,
-        delay,
-        ease: EASE.out,
-      }}
-      className={className}
-    >
+    <Component ref={ref} className={className}>
       {children}
     </Component>
   );
 }
 
-/**
- * Parent orchestrator. Children animate in sequence rather than each running
- * its own viewport check, so a grid reads as one gesture.
- */
-export function Stagger({
-  children,
-  as = "div",
-  className,
-}: {
-  children: ReactNode;
-  as?: ElementType;
-  className?: string;
-}) {
-  const safe = useMotionSafe();
-  const Component = m[as as "div"] ?? m.div;
-
-  return (
-    <Component
-      initial="hidden"
-      whileInView="shown"
-      viewport={{ once: true, margin: MOTION.reveal.viewportMargin }}
-      variants={{
-        hidden: {},
-        shown: {
-          transition: {
-            staggerChildren: safe ? MOTION.stagger.step : 0,
-          },
-        },
-      }}
-      className={cn(className)}
-    >
-      {children}
-    </Component>
-  );
+/** Parent of `StaggerItem`s, which arrive one after the other. */
+export function Stagger({ children, as: Component = "div", className }: Omit<RevealProps, "delay">) {
+  return <Component className={className}>{children}</Component>;
 }
 
-/** Child of `Stagger`. Reads its state from the parent's variants. */
-export function StaggerItem({
-  children,
-  className,
-}: {
-  children: ReactNode;
-  className?: string;
-}) {
-  const safe = useMotionSafe();
-
+/** Direct child of `Stagger`: its place among its siblings sets its delay. */
+export function StaggerItem({ children, className }: { children: ReactNode; className?: string }) {
+  const ref = useReveal(0, true);
   return (
-    <m.div
-      variants={{
-        hidden: { opacity: 0, y: safe ? MOTION.reveal.distance : 0 },
-        shown: {
-          opacity: 1,
-          y: 0,
-          transition: {
-            duration: safe ? MOTION.reveal.duration : 0.15,
-            ease: EASE.out,
-          },
-        },
-      }}
-      className={className}
-    >
+    <div ref={ref as React.RefObject<HTMLDivElement | null>} className={className}>
       {children}
-    </m.div>
+    </div>
   );
 }

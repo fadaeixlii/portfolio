@@ -31,6 +31,8 @@ COPY --from=build --chown=nextjs:nodejs /app/private/shop ./private/shop
 COPY --from=build --chown=nextjs:nodejs /app/scripts/migrate.mjs ./scripts/migrate.mjs
 COPY --from=build --chown=nextjs:nodejs /app/db/migrations ./db/migrations
 COPY --from=deps --chown=nextjs:nodejs /app/node_modules/.pnpm/postgres@*/node_modules/postgres ./node_modules/postgres
+# The image cache volume takes its owner from this folder when it is created.
+RUN mkdir -p .next/cache/images && chown -R nextjs:nodejs .next/cache
 USER nextjs
 EXPOSE 3000
 CMD ["node", "server.js"]

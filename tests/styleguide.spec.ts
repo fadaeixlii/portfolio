@@ -1,14 +1,9 @@
 import { test, expect, type Page } from "@playwright/test";
 
 /**
- * Every section on the page is wrapped in `Reveal`/`Stagger`, which only
- * animate to visible once `whileInView` sees them cross the viewport via
- * `IntersectionObserver`. A `fullPage` screenshot resizes the capture
- * surface but does not itself generate the scroll frames that observer
- * needs, so a naive goto-then-screenshot baseline commits every
- * below-the-fold section as permanently blank (opacity: 0). Scrolling
- * through in real steps — confirmed against a manual check of this page —
- * is what actually fires every section's observer before capture.
+ * Sections below the fold play a short fade when they first scroll into view
+ * (`Reveal`). Scrolling through in real steps fires every one of them before
+ * the capture, so none runs during it.
  */
 async function revealEverything(page: Page) {
   const height = await page.evaluate(() => document.body.scrollHeight);

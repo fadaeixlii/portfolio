@@ -2055,6 +2055,11 @@
     "sub": "Eén prompt, je logo en een paar screenshots erin. Een korte verticale film eruit, met geluid. Je krijgt de skill, de setup-notitie en de 3 prompts uit de video.",
     "fileNote": "Gratis. Een handleiding van 2 pagina's in het Engels en een zip met alles, in je inbox.",
     "coverAlt": "Een dunne witte lichtstraal valt op zwart door een heldere groene glazen ring en waaiert eronder uit in honderden groene stralen.",
+    "videos": {
+      "claude-code": "Fanfilm voor Claude Code",
+      "telegram": "Fanfilm voor Telegram",
+      "openrouter": "Fanfilm voor OpenRouter"
+    },
     "what": {
       "title": "Wat het is",
       "body": "Een skill is een set geschreven instructies die Claude volgt. Deze, Cinetic Studio, leert Claude Code om motion graphics als code te plannen, te tekenen en te renderen. Onze setup-notitie en prompts vertellen hem hoe een goede productfilm eruitziet. De drie films in de video zijn zo gemaakt."

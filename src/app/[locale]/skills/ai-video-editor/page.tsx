@@ -75,7 +75,7 @@ export default function AiVideoEditorPage({
         height={1600}
         sizes="20rem"
         preload
-        className="mt-[var(--space-12)] block h-auto w-full max-w-[20rem] border border-hairline"
+        className="skeleton mt-[var(--space-12)] block h-auto w-full max-w-[20rem] border border-hairline"
       />
 
       <section aria-labelledby="workspace" className="mt-[var(--space-22)]">

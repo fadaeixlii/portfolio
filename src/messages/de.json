@@ -2055,6 +2055,11 @@
     "sub": "Ein Prompt, dein Logo und ein paar Screenshots rein. Ein kurzer Film im Hochformat raus, mit Ton. Du bekommst den Skill, die Setup-Notiz und die 3 Prompts aus dem Video.",
     "fileNote": "Kostenlos. Eine 2-seitige Anleitung auf Englisch und ein Zip mit allem, direkt in dein Postfach.",
     "coverAlt": "Ein dünner weißer Lichtstrahl fällt auf Schwarz durch einen klaren grünen Glasring und öffnet sich darunter zu Hunderten grüner Strahlen.",
+    "videos": {
+      "claude-code": "Fan-Film für Claude Code",
+      "telegram": "Fan-Film für Telegram",
+      "openrouter": "Fan-Film für OpenRouter"
+    },
     "what": {
       "title": "Was es ist",
       "body": "Ein Skill ist eine Sammlung schriftlicher Anweisungen, denen Claude folgt. Dieser hier, Cinetic Studio, bringt Claude Code bei, Motion Graphics als Code zu planen, zu zeichnen und zu rendern. Unsere Setup-Notiz und unsere Prompts sagen ihm, wie ein guter Produktfilm aussieht. Die drei Filme im Video sind so entstanden."
