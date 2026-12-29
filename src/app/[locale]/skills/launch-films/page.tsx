@@ -10,6 +10,8 @@ import type { Locale } from "@/lib/i18n/routing";
 /** The setup steps, in the PDF's order. */
 const STEPS = ["tools", "unzip", "product", "prompt"] as const;
 const INSIDE = ["guide", "zip", "prompts"] as const;
+/** The three films from the reel, playing on the page. */
+const VIDEOS = ["claude-code", "telegram", "openrouter"] as const;
 
 export async function generateMetadata({
   params,
@@ -37,7 +39,7 @@ export default function LaunchFilmsPage({
   const t = useTranslations("launchFilms");
 
   return (
-    <FreeProductPage productId="launch-films" ns="launchFilms" items={INSIDE}>
+    <FreeProductPage productId="launch-films" ns="launchFilms" items={INSIDE} videos={VIDEOS}>
       <section id="what" aria-labelledby="what-heading" className="mt-[var(--space-22)]">
         <h2 id="what-heading" className={H2}>{t("what.title")}</h2>
         <p dir="auto" className={SUB}>{t("what.body")}</p>

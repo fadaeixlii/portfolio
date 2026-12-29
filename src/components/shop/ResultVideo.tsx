@@ -45,7 +45,7 @@ export function ResultVideo({
 
   return (
     <figure className={cn("flex min-w-0 flex-col gap-[var(--space-3)]", className)}>
-      <div className="overflow-hidden border border-hairline bg-surface">
+      <div className="overflow-hidden skeleton border border-hairline">
         <video
           ref={ref}
           className={cn("block w-full object-cover", wide ? "aspect-video" : "aspect-[9/16]")}

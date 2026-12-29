@@ -35,7 +35,7 @@ export function SkillsList({ page }: { page: number }) {
       <PageHead line1={t("skills.line1")} line2={t("skills.line2")} sub={t("skills.sub")} />
 
       <Stagger className="mt-[var(--space-22)] grid grid-cols-1 gap-[var(--space-4)] sm:grid-cols-2 xl:grid-cols-3">
-        {ids.map((id) => {
+        {ids.map((id, i) => {
           const product = SHOP_PRODUCTS[id];
           const free = isFree(product);
           return (
@@ -50,7 +50,10 @@ export function SkillsList({ page }: { page: number }) {
                     alt=""
                     fill
                     sizes="(min-width: 1280px) 340px, (min-width: 640px) 45vw, 100vw"
-                    className="object-cover object-top"
+                    // The first row is on screen at once; the rest waits for the scroll.
+                    loading={i < 3 ? "eager" : "lazy"}
+                    fetchPriority={i < 3 ? "high" : "auto"}
+                    className="skeleton object-cover object-top"
                   />
                 </div>
                 <div className="flex flex-1 flex-col gap-[var(--space-3)] p-[var(--space-6)]">

@@ -1301,8 +1301,14 @@ for (const [locale, { email, send }] of Object.entries(EDITOR)) {
       await expect(form.getByRole("textbox", { name: email })).toHaveAttribute("type", "email");
       await expect(form.getByRole("button", { name: send })).toBeVisible();
     }
-    await expect(page.locator("main img")).toHaveCount(1);
-    await expect(page.locator("main img")).toHaveAttribute("src", /launch-films%2Fcover\.webp/);
+    const films = page.locator("#examples video");
+    await expect(films).toHaveCount(3);
+    for (const [i, name] of ["claude-code", "telegram", "openrouter"].entries()) {
+      await expect(films.nth(i)).toHaveAttribute("src", `/shop/launch-films/${name}.mp4`);
+      for (const ext of ["mp4", "jpg"]) {
+        expect((await request.get(`/shop/launch-films/${name}.${ext}`)).status()).toBe(200);
+      }
+    }
     await expect(page.locator("#steps li")).toHaveCount(4);
     await expect(page.locator("#inside li")).toHaveCount(3);
     await expect(page.locator("#steps")).toContainText("Claude Code");

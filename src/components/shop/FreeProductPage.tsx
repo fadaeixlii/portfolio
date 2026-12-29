@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { PageHead } from "@/components/layout/PageHead";
-import { Reveal } from "@/components/primitives/Reveal";
 import { FreePdfForm } from "@/components/shop/FreePdfForm";
+import { ResultVideo } from "@/components/shop/ResultVideo";
 import { TrackVisit } from "@/components/shop/Track";
 import { SHOP_PRODUCTS, type FreeProductId } from "@/content/shop";
 
@@ -18,16 +18,21 @@ export const BODY = "mt-[var(--space-2)] text-[length:var(--text-base)] text-dim
  * inside, and the form again. Its words live in the `ns` namespace: line1,
  * line2, sub, fileNote, coverAlt, inside.title, inside.<item>.title/body,
  * get.heading, get.sub. `children` goes between the cover and "inside".
+ * With `videos` (names of the `.mp4` + `.jpg` pairs in the product's public
+ * folder) the real examples play where the cover would be, each labelled by
+ * videos.<name>.
  */
 export function FreeProductPage({
   productId,
   ns,
   items,
+  videos,
   children,
 }: {
   productId: FreeProductId;
   ns: string;
   items: readonly string[];
+  videos?: readonly string[];
   children?: ReactNode;
 }) {
   const t = useTranslations(ns);
@@ -40,21 +45,29 @@ export function FreeProductPage({
       <TrackVisit productId={productId} />
       <div className="min-w-0">
         <PageHead line1={t("line1")} line2={t("line2")} sub={t("sub")} />
-        <Reveal className="mt-[var(--space-8)] flex flex-col gap-[var(--space-4)]">
+        <div className="mt-[var(--space-8)] flex flex-col gap-[var(--space-4)]">
           <p dir="auto" className="text-[length:var(--text-base)] text-dim">{t("fileNote")}</p>
           <FreePdfForm productId={productId} />
-        </Reveal>
+        </div>
       </div>
 
-      <Image
-        src={SHOP_PRODUCTS[productId].poster}
-        alt={t("coverAlt")}
-        width={900}
-        height={1600}
-        sizes="20rem"
-        preload
-        className="mt-[var(--space-12)] block h-auto w-full max-w-[20rem] border border-hairline"
-      />
+      {videos ? (
+        <div id="examples" className="mt-[var(--space-12)] grid max-w-[60rem] grid-cols-2 gap-[var(--space-4)] sm:grid-cols-3 sm:gap-[var(--space-6)]">
+          {videos.map((name) => (
+            <ResultVideo key={name} name={name} product={productId} label={t(`videos.${name}`)} />
+          ))}
+        </div>
+      ) : (
+        <Image
+          src={SHOP_PRODUCTS[productId].poster}
+          alt={t("coverAlt")}
+          width={900}
+          height={1600}
+          sizes="20rem"
+          preload
+          className="skeleton mt-[var(--space-12)] block h-auto w-full max-w-[20rem] border border-hairline"
+        />
+      )}
 
       {children}
 

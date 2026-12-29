@@ -87,11 +87,8 @@ for (const locale of ["en", "fa"] as const) {
         // /schedule paints after an availability fetch — wait it out rather
         // than guessing a duration.
         await page.waitForLoadState("networkidle");
-        // Every section below the fold is a `whileInView` reveal parked at
-        // opacity 0 until it is scrolled to, and axe skips fully transparent
-        // nodes. Without this walk the home scan reached the hero and little
-        // else: 11 of 14 inline-opacity elements rested at 0 and axe read 162
-        // nodes. Walking the page takes that to 0 at rest and 239 nodes.
+        // Walk the page so lazy images and anything that waits for the scroll
+        // (`whileInView` in the home hero, the reveals) has happened.
         await walkThePage(page);
         // Half one: nothing is mid-fade. Motion writes opacity inline, so a
         // fractional value means a transition is still running and axe would

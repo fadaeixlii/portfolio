@@ -19,8 +19,6 @@ export const MOTION = {
     enabled: true,
     distance: 16,
     duration: 0.5,
-    /** Fire slightly before the element is fully in view. */
-    viewportMargin: "0px 0px -12% 0px",
   },
   stagger: {
     step: 0.06,

@@ -119,3 +119,17 @@
 :root[data-theme="light"] .stack-chip__mark {
   color: var(--brand-light, currentColor);
 }
+
+/* What an image or a video shows until its own pixels arrive: a band of light
+ * crossing the surface colour. It is only the element's background, so the
+ * picture covers it as it paints; it stops by itself after half a minute. */
+.skeleton {
+  background: linear-gradient(100deg, var(--surface) 35%, var(--hairline) 50%, var(--surface) 65%) 100% 0 / 300% 100% var(--surface);
+  animation: skeleton 1.5s linear 20;
+}
+
+@keyframes skeleton {
+  to {
+    background-position: 0 0;
+  }
+}

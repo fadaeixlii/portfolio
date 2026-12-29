@@ -69,7 +69,7 @@ export default function SelfFixPage({
         height={1415}
         sizes="20rem"
         preload
-        className="mt-[var(--space-12)] block h-auto w-full max-w-[20rem] border border-hairline"
+        className="skeleton mt-[var(--space-12)] block h-auto w-full max-w-[20rem] border border-hairline"
       />
 
       <section id="steps" aria-labelledby="steps-heading" className="mt-[var(--space-22)]">

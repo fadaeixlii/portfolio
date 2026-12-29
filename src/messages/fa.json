@@ -2055,6 +2055,11 @@
     "sub": "One prompt, your logo and a few screenshots in. A short vertical film out, with sound. You get the skill, the setup note and the 3 prompts from the video.",
     "fileNote": "Free. A 2-page guide in English and a zip with everything, sent to your inbox.",
     "coverAlt": "A thin white beam of light falls through a clear green glass ring on black and opens into hundreds of green rays below it.",
+    "videos": {
+      "claude-code": "Fan-made film for Claude Code",
+      "telegram": "Fan-made film for Telegram",
+      "openrouter": "Fan-made film for OpenRouter"
+    },
     "what": {
       "title": "What it is",
       "body": "A skill is a set of written instructions Claude follows. This one, Cinetic Studio, teaches Claude Code to plan, draw and render motion graphics as code. Our setup note and prompts tell it what a good product film looks like. The three films in the video were made this way."
