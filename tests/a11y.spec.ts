@@ -58,6 +58,7 @@ const ROUTES = [
   "/skills/year-wrapped",
   "/skills/designed-slides",
   "/skills/interview-prep",
+  "/skills/launch-films",
   "/skills/tictactoe",
   "/skills/jelly-bean-jar",
   "/skills/jdm-site",

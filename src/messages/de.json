@@ -2047,6 +2047,60 @@
       "sub": "Die Anleitung als PDF und ein Link zum Skill. Kostenlos, direkt in dein Postfach."
     }
   },
+  "launchFilms": {
+    "metaTitle": "Launch Films: ein kostenloses Setup für Werbevideos mit Claude Code",
+    "metaDescription": "Der Skill, die Setup-Notiz und alle 3 Prompts hinter unseren Fan-Filmen für Claude Code, Telegram und OpenRouter. Setz dein eigenes Produkt ein. Kostenlos per E-Mail.",
+    "line1": "Launch Films",
+    "line2": "Das kostenlose Setup für Werbevideos mit Claude Code",
+    "sub": "Ein Prompt, dein Logo und ein paar Screenshots rein. Ein kurzer Film im Hochformat raus, mit Ton. Du bekommst den Skill, die Setup-Notiz und die 3 Prompts aus dem Video.",
+    "fileNote": "Kostenlos. Eine 2-seitige Anleitung auf Englisch und ein Zip mit allem, direkt in dein Postfach.",
+    "coverAlt": "Ein dünner weißer Lichtstrahl fällt auf Schwarz durch einen klaren grünen Glasring und öffnet sich darunter zu Hunderten grüner Strahlen.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Ein Skill ist eine Sammlung schriftlicher Anweisungen, denen Claude folgt. Dieser hier, Cinetic Studio, bringt Claude Code bei, Motion Graphics als Code zu planen, zu zeichnen und zu rendern. Unsere Setup-Notiz und unsere Prompts sagen ihm, wie ein guter Produktfilm aussieht. Die drei Filme im Video sind so entstanden."
+    },
+    "steps": {
+      "title": "Das Setup",
+      "sub": "Einmal pro Computer. Du brauchst Claude Code, das in einem bezahlten Claude-Abo enthalten ist. Die anderen Tools sind kostenlos.",
+      "tools": {
+        "title": "Hol dir die Tools",
+        "body": "Python 3.10 oder neuer, FFmpeg, Node und Chrome. Blender nur, wenn du realistisches 3D oder Licht willst."
+      },
+      "unzip": {
+        "title": "Entpack den Ordner",
+        "body": "Der Skill ist schon drin. Öffne dort ein Terminal und installiere die Python-Teile mit der einen Zeile aus der Anleitung."
+      },
+      "product": {
+        "title": "Füge dein Produkt hinzu",
+        "body": "Leg Screenshots in den Ordner ref und das echte Logo in den Ordner logos. Claude baut die Bildschirme daraus nach."
+      },
+      "prompt": {
+        "title": "Füge die Notiz und einen Prompt ein",
+        "body": "Starte Claude Code im Ordner. Schau dir zuerst die vier Standbilder an und sag, was schwach ist. Das ist der günstigste Moment, um etwas zu ändern."
+      }
+    },
+    "catch": "Sei gewarnt: Unsere ersten Entwürfe haben je 19 bis 45 Minuten gedauert und verbrauchen viel mehr von deinem Abo als ein Chat. Rechne mit einer zweiten Runde. Wir haben es nur unter Windows getestet.",
+    "credit": "Der Skill ist Cinetic Studio von Leon Lin, unter der MIT-Lizenz, unverändert enthalten. Die Filme sind von Fans gemacht: weder von noch für Anthropic, Telegram oder OpenRouter. Nutze ein Logo nur, wenn dir das Produkt gehört oder du dafür werben darfst.",
+    "inside": {
+      "title": "Was in der E-Mail ist",
+      "guide": {
+        "title": "Die Anleitung",
+        "body": "Zwei Seiten: das Setup, ein Prompt zum Ausfüllen für dein Produkt und was du sagst, wenn ein Entwurf schwach ist."
+      },
+      "zip": {
+        "title": "Das Zip",
+        "body": "Die E-Mail verlinkt 14 Tage lang einen Ordner mit dem Skill, der Setup-Notiz und allen Prompts."
+      },
+      "prompts": {
+        "title": "Die Prompts",
+        "body": "Die hinter den Filmen für Claude Code, Telegram und OpenRouter, plus die Notiz aus der zweiten Runde, die den OpenRouter-Film verändert hat."
+      }
+    },
+    "get": {
+      "heading": "Hol dir das Setup",
+      "sub": "Die Anleitung als PDF und ein Link zum Zip. Kostenlos, in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",
