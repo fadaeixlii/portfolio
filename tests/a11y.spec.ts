@@ -24,6 +24,7 @@ const ROUTES = [
   "",
   "/work",
   "/work/aim2balance",
+  "/work/youtube-script-engine",
   "/experience",
   "/stack",
   "/schedule",

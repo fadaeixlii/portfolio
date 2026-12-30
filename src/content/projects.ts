@@ -181,7 +181,7 @@ export const projects: z.input<typeof projectSchema>[] = [
     ],
     href: "https://meshi.nl",
     links: [
-      { label: "App Store", href: "https://apps.apple.com/us/app/meshi-plan-mealie-client/id6754854918" },
+      { label: "App Store", href: "https://apps.apple.com/nl/app/meshi/id6740549858" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=nl.meshi.food" },
     ],
     featured: false,
