@@ -69,6 +69,85 @@ function Meta({ project, live }: { project: Project; live: string }) {
   );
 }
 
+/** Heading beside its sentence on a wide screen, above it on a phone. */
+function Points({ label, items }: { label: string; items: CaseStudy["how"] }) {
+  if (items.length === 0) return null;
+  return (
+    <Reveal>
+      <h2 className={META_LABEL}>{label}</h2>
+      <dl className="mt-[var(--space-6)] border-t-2 border-hairline">
+        {items.map((item) => (
+          <div
+            key={item.title}
+            className="grid gap-[var(--space-2)] border-b-2 border-hairline py-[var(--space-4)] md:grid-cols-[1fr_2fr] md:gap-[var(--space-6)]"
+          >
+            <dt dir="auto" className="font-semibold text-text">
+              {item.title}
+            </dt>
+            <dd dir="auto" className="max-w-[var(--measure)] text-text">
+              {item.text}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </Reveal>
+  );
+}
+
+function Results({ results }: { results: NonNullable<CaseStudy["results"]> }) {
+  const t = useTranslations("work.caseStudy");
+  return (
+    <Reveal>
+      <h2 className={META_LABEL}>{t("results")}</h2>
+      <table className="mt-[var(--space-6)] w-full border-t-2 border-hairline text-[length:var(--text-sm)]">
+        <thead>
+          <tr className="border-b-2 border-hairline text-dim">
+            <th scope="col" className="py-[var(--space-3)] text-start font-semibold">
+              {t("setup")}
+            </th>
+            <th scope="col" className="py-[var(--space-3)] text-end font-semibold">
+              {results.metric}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {results.rows.map((row) => (
+            <tr key={row.label} className="border-b-2 border-hairline">
+              <th scope="row" className="py-[var(--space-3)] text-start font-normal text-text">
+                <span dir="auto">{row.label}</span>
+                {row.picked ? (
+                  <span className="ms-[var(--space-3)] font-semibold text-signal-text">
+                    {t("picked")}
+                  </span>
+                ) : null}
+              </th>
+              <td className="py-[var(--space-3)] text-end font-mono tabular-nums text-text">
+                {row.value}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p
+        dir="auto"
+        className="mt-[var(--space-4)] max-w-[var(--measure)] text-[length:var(--text-sm)] text-dim"
+      >
+        {results.note}
+      </p>
+      {results.link ? (
+        <a
+          href={results.link.href}
+          className="mt-[var(--space-3)] inline-block text-[length:var(--text-sm)] text-signal-text hover:underline"
+          target="_blank"
+          rel="noreferrer"
+        >
+          {results.link.label}
+        </a>
+      ) : null}
+    </Reveal>
+  );
+}
+
 export function CaseStudyLayout({
   project,
   caseStudy,
@@ -202,6 +281,10 @@ export function CaseStudyLayout({
         </ol>
       </Reveal>
 
+      <Points label={t("how")} items={caseStudy.how} />
+      <Points label={t("decisions")} items={caseStudy.decisions} />
+      {caseStudy.results ? <Results results={caseStudy.results} /> : null}
+
       <Reveal>
         <h2 className={META_LABEL}>{t("outcome")}</h2>
         <p
@@ -228,6 +311,19 @@ export function CaseStudyLayout({
               </span>
             </div>
           ))}
+        </Reveal>
+      ) : null}
+
+      {caseStudy.limits.length > 0 ? (
+        <Reveal>
+          <h2 className={META_LABEL}>{t("limits")}</h2>
+          <ul className="mt-[var(--space-4)] flex max-w-[var(--measure)] list-disc flex-col gap-[var(--space-3)] ps-[var(--space-4)] text-text">
+            {caseStudy.limits.map((limit) => (
+              <li key={limit} dir="auto">
+                {limit}
+              </li>
+            ))}
+          </ul>
         </Reveal>
       ) : null}
 

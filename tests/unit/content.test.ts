@@ -43,6 +43,24 @@ describe("content", () => {
     }
   });
 
+  it("explains every project in detail", () => {
+    for (const c of getCaseStudies()) {
+      // No source to trace more than the summary to.
+      if (c.slug === "3gaam") continue;
+      expect(c.how.length, `${c.slug}: how`).toBeGreaterThanOrEqual(3);
+      expect(c.decisions.length, `${c.slug}: decisions`).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it("lists results best first with one setup in use", () => {
+    for (const { slug, results } of getCaseStudies()) {
+      if (!results) continue;
+      const values = results.rows.map((r) => Number(r.value));
+      expect(values, slug).toEqual([...values].sort((a, b) => b - a));
+      expect(results.rows.filter((r) => r.picked), slug).toHaveLength(1);
+    }
+  });
+
   it("orders experience newest first", () => {
     const years = getExperience().map((e) => e.startYear);
     expect([...years].sort((a, b) => b - a)).toEqual(years);

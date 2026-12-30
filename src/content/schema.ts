@@ -39,11 +39,32 @@ export const stackGroupSchema = z.object({
   items: z.array(z.string()).min(1),
 });
 
+/** A short heading and one or two sentences under it. */
+const pointSchema = z.object({ title: z.string().max(60), text: z.string().max(320) });
+
 export const caseStudySchema = z.object({
   slug: z.string(),
   problem: z.string(),
   approach: z.array(z.string()).min(2).max(6),
+  /** The running system, step by step: what happens to one request, order or job. */
+  how: z.array(pointSchema).max(6).default([]),
+  /** A choice that had a real alternative, and the reason for it. */
+  decisions: z.array(pointSchema).max(4).default([]),
+  /** A measured comparison. Every row comes from the same test. */
+  results: z
+    .object({
+      metric: z.string(),
+      rows: z
+        .array(z.object({ label: z.string(), value: z.string(), picked: z.boolean().default(false) }))
+        .min(2)
+        .max(8),
+      note: z.string(),
+      link: z.object({ label: z.string(), href: z.string().url() }).optional(),
+    })
+    .optional(),
   outcome: z.string(),
+  /** What it does not do, or what the numbers do not prove. */
+  limits: z.array(z.string()).max(3).default([]),
   /** Only numbers with a source. Empty is acceptable and often correct. */
   figures: z
     .array(z.object({ value: z.string(), label: z.string() }))
