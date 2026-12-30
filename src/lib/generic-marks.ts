@@ -42,6 +42,10 @@ const MARKS: Record<string, string> = {
 
   // Models and retrieval
   rag: MODEL,
+  reranking: MODEL,
+  evals: MODEL,
+  guardrails: MODEL,
+  langfuse: TOOL,
   litellm: MODEL,
   langgraph: MODEL,
   ecologits: MODEL,

@@ -7,11 +7,11 @@ export const experience: z.input<typeof experienceSchema>[] = [
     company: "aim2balance.ai",
     role: "AI Engineer & Full-Stack Developer",
     startYear: 2025,
-    period: "Nov 2025 — Sep 2026",
+    period: "Nov 2025 — Nov 2026",
     location: "Remote, from Germany",
     summary:
-      "Built an EU-hosted AI chat service from an empty repo to production: a model gateway over three EU providers, agents with retrieval, and EUR billing. Metered the energy and water of every chat and turned that cost into funded reforestation.",
-    products: ["Model gateway", "EUR billing", "Chrome extension"],
+      "Built an EU-hosted AI chat service to production, and its public API from start to finish: a model gateway over EU providers, agents with retrieval, guardrails and EUR billing. Metered the energy and water of every chat to fund reforestation.",
+    products: ["Public API", "Model gateway", "EUR billing", "Chrome extension"],
     stack: [
       "TypeScript",
       "Python",

@@ -60,7 +60,7 @@ export const projects: z.input<typeof projectSchema>[] = [
     slug: "aim2balance-gateway",
     name: "aim2balance model gateway",
     summary:
-      "One API in front of three EU model providers, routing each request and metering what it spent.",
+      "One API in front of three EU model providers: it routes, guards and meters every request.",
     domain: "Infrastructure",
     year: 2026,
     role: "AI Engineer",
@@ -87,6 +87,38 @@ export const projects: z.input<typeof projectSchema>[] = [
     year: 2026,
     role: "AI Engineer & Full-Stack Developer",
     stack: ["TypeScript", "Chrome Extensions", "EcoLogits"],
+    featured: false,
+  },
+  {
+    slug: "youtube-script-engine",
+    name: "YouTube Script Engine",
+    summary:
+      "Finds facts in a library of books, then writes a video script from them and checks every claim.",
+    domain: "AI product",
+    year: 2026,
+    role: "AI Engineer",
+    stack: [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "Next.js",
+      "PostgreSQL",
+      "pgvector",
+      "Hugging Face",
+      "Claude",
+    ],
+    // Private repo, so no public link.
+    featured: true,
+  },
+  {
+    slug: "ai-job-matching-engine",
+    name: "AI Job-Matching Engine",
+    summary:
+      "Watches job boards around the clock, reads each new post next to a CV, and sends the good ones to Telegram.",
+    domain: "Internal tool",
+    year: 2026,
+    role: "AI Engineer",
+    stack: ["Node.js", "MongoDB", "RAG", "Telegram", "Docker", "GitHub Actions"],
     featured: false,
   },
   {

@@ -62,6 +62,7 @@ export const caseStudies: z.input<typeof caseStudySchema>[] = [
       "Set routing and fallback so a provider outage moves traffic instead of returning an error.",
       "Normalised each provider's token price into one internal cost unit, which is what makes a single wallet possible without a per-model rate table.",
       "Metered energy and water per request at the gateway, where every call already passes through.",
+      "Built the public API on top from start to finish, with guardrails that mask personal data, spending caps and request tracing.",
     ],
     outcome:
       "One endpoint served the platform, the apps and the extension, with per-request cost and environmental figures recorded at the boundary.",
@@ -91,6 +92,37 @@ export const caseStudies: z.input<typeof caseStudySchema>[] = [
     ],
     outcome:
       "A user sees the environmental cost of their chat on any of the three sites.",
+    figures: [],
+  },
+  {
+    slug: "youtube-script-engine",
+    problem:
+      "A language model writes a confident story whether or not the facts are true, and a search over books looks fine until someone measures it.",
+    approach: [
+      "Built retrieval over a library of books and sources in PostgreSQL with pgvector, and a multi-pass Claude agent loop that writes the script and then checks each claim against the sources.",
+      "Wrote a golden set of English and Persian questions, with an LLM grading how relevant each passage is, so every search setup was scored on the same test.",
+      "Compared the setups one change at a time and kept only what moved the score. A reranker made results clearly better; keyword search made them worse, so it is switched off.",
+      "Versioned every prompt and logged every model call with its cost, so a better script can be traced to the change that caused it.",
+    ],
+    outcome:
+      "The search setup in use was chosen by a test, not by feel, and every script carries the sources behind its claims.",
+    figures: [
+      { value: "64", label: "Test questions" },
+      { value: "13", label: "Search setups compared" },
+    ],
+  },
+  {
+    slug: "ai-job-matching-engine",
+    problem:
+      "Good remote jobs collect hundreds of applicants in a day, and most of what a job alert sends is spam, unpaid or office-only.",
+    approach: [
+      "Collected new posts from LinkedIn, Greenhouse, Lever and Ashby around the clock, with a fast lane for posts only minutes old, and removed the same job seen on two sites.",
+      "Put cheap rules first: spam, unpaid and office jobs are dropped before a model is ever called.",
+      "Had an LLM read each remaining job next to the CV and return a structured score, the matching skills and a draft cover letter.",
+      "Ran those calls on a fallback chain over several model providers, so one outage or rate limit does not stop the scoring.",
+    ],
+    outcome:
+      "Good jobs reach Telegram minutes after they are posted, already scored. A person still reviews and sends every application.",
     figures: [],
   },
   {

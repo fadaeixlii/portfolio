@@ -42,7 +42,19 @@ export const stack: z.input<typeof stackGroupSchema>[] = [
   },
   {
     name: "AI and LLM",
-    items: ["LiteLLM", "LangChain", "LangGraph", "RAG", "MCP", "EcoLogits"],
+    items: [
+      "LiteLLM",
+      "LangChain",
+      "LangGraph",
+      "RAG",
+      "Reranking",
+      "Evals",
+      "Guardrails",
+      "MCP",
+      "Langfuse",
+      "Hugging Face",
+      "EcoLogits",
+    ],
   },
   {
     name: "Web3",
