@@ -65,4 +65,17 @@ describe("content", () => {
     const years = getExperience().map((e) => e.startYear);
     expect([...years].sort((a, b) => b - a)).toEqual(years);
   });
+
+  it("states the real page count under the CV download", () => {
+    const pdf = readFileSync("public/cv/Mohammad-M-Khani-AI-Engineer.pdf", "latin1");
+    expect(pdf.match(/\/Type\s*\/Page\b/g)).toHaveLength(2);
+    const notes = messages().map((raw) => JSON.parse(raw).home.about.cvNote);
+    expect(notes).toEqual([
+      "PDF, two pages",
+      "PDF, zwei Seiten",
+      "PDF, twee pagina's",
+      "پی‌دی‌اف، دو صفحه",
+      "PDF, δύο σελίδες",
+    ]);
+  });
 });
