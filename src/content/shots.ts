@@ -27,19 +27,18 @@ export const SHOTS: Partial<Record<string, Shot>> = {
     // Was platform-desktop.png — a real logged-in session (wallet balance,
     // account name, chat titles, usage stats). This is the public marketing
     // page instead; see docs/decisions.md.
-    src: "/images/projects/aim2balance/landing.png",
+    src: "/images/projects/aim2balance/landing-2026-12.webp",
     width: 1920,
-    height: 1080,
+    height: 1200,
     alt: "aim2balance marketing landing page",
   },
   "aim2balance-chat": {
-    // Cropped from a signed-in capture: the left rail carried conversation
-    // titles, a client name, an invoice reference, the wallet balance and the
-    // account row. Everything in this frame is product chrome.
-    src: "/images/projects/aim2balance/chat.png",
-    width: 1657,
-    height: 900,
-    alt: "aim2balance chat composer with the model picker and an environmental usage summary",
+    // Cropped from a signed-in capture to one answer: the left rail, the
+    // wallet balance and the account row are outside the frame.
+    src: "/images/projects/aim2balance/chat-2026-12.webp",
+    width: 1920,
+    height: 1200,
+    alt: "aim2balance chat answer with the energy it saved and its cost in euros underneath",
   },
   "aim2balance-ios": {
     src: "/images/projects/aim2balance/ios1.webp",
@@ -56,10 +55,10 @@ export const SHOTS: Partial<Record<string, Shot>> = {
     fit: "contain",
   },
   "aim2balance-gateway": {
-    src: "/images/projects/aim2balance/litellm.png",
-    width: 1905,
-    height: 905,
-    alt: "LiteLLM gateway console with routing, guardrails and usage sections",
+    src: "/images/projects/aim2balance/api-2026-12.webp",
+    width: 1920,
+    height: 1200,
+    alt: "aim2balance API page: one OpenAI-compatible endpoint with its base URL and guides",
   },
   "aim2balance-admin": {
     // Cropped: the account strip at the foot carried a work email address.
@@ -91,9 +90,9 @@ export const SHOTS: Partial<Record<string, Shot>> = {
     alt: "Roofcast property prediction market trading screen",
   },
   meshi: {
-    src: "/images/projects/meshi/landing.png",
+    src: "/images/projects/meshi/landing-2026-12.webp",
     width: 1920,
-    height: 1080,
+    height: 1200,
     alt: "Meshi food-ordering landing page",
   },
   exmodules: {
