@@ -71,7 +71,7 @@ export default function HomePage({
               with the label. */}
           <div className="flex flex-col gap-[var(--space-2)]">
             <a
-              href="/cv/Mohammad-M-Khani-AI-Engineer.pdf"
+              href="/cv/Mohammad-M-Khani-AI-Engineer.pdf?v=2026-12-31"
               download
               className="group inline-flex items-center gap-[var(--space-3)] self-start bg-signal-fill px-[var(--space-6)] py-[var(--space-4)] text-[length:12px] font-semibold uppercase tracking-wide text-signal-ink transition-[filter] duration-[var(--dur-fast)] hover:brightness-110"
             >
