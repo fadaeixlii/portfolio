@@ -2112,6 +2112,86 @@
       "sub": "Die Anleitung als PDF und ein Link zum Zip. Kostenlos, in dein Postfach."
     }
   },
+  "bossFight": {
+    "metaTitle": "Boss Fight: ein kostenloses Browserspiel, mit KI gemacht, und alle Prompts dazu",
+    "metaDescription": "Spiel den Bosskampf aus dem Video im Browser. Die 10 Prompts und die kostenlosen 3D-Modelle kommen per E-Mail, damit du mit Claude Code deinen eigenen baust.",
+    "line1": "Boss Fight",
+    "line2": "Spiel es, dann bau dein eigenes",
+    "sub": "Ein kleiner Ritter gegen einen riesigen Dämon in Ketten, gemacht mit Claude Code. Spiel es hier, schalte jeden Schritt aus und ein und hol dir die Prompts für deinen eigenen Kampf.",
+    "fileNote": "Kostenlos. Die Prompts als PDF auf Englisch und ein Zip mit den Modellen und dem Spiel, direkt in dein Postfach.",
+    "coverAlt": "Ein kleiner Ritter mit rotem Umhang steht vor einem riesigen gehörnten Dämon mit glühenden Augen und Schwertern im Rücken.",
+    "play": {
+      "button": "Spiel starten",
+      "note": "Öffnet sich in einem neuen Tab und lädt etwa 70 MB. Am besten auf einem Laptop mit Grafikkarte, mit Ton. Mit Prompts in der Ecke schaltest du jeden Schritt aus und ein."
+    },
+    "videos": {
+      "plain": "Der erste Prompt: ein Spielzeug",
+      "realistic": "„Mach es realistisch“",
+      "final": "Nach 9 Schritten und vielen Runden"
+    },
+    "steps": {
+      "title": "Die 9 Schritte",
+      "sub": "Immer nur eine Sache, und nach jeder spielen. Jeder Schritt steht als ganzer Prompt im PDF.",
+      "body": {
+        "title": "Körper",
+        "body": "Nimm ein echtes 3D-Modell, keine Kugeln und Kisten."
+      },
+      "skin": {
+        "title": "Haut",
+        "body": "Oben trockene Haut, in den Rissen nasses Fleisch."
+      },
+      "past": {
+        "title": "Vergangenheit",
+        "body": "Eine gerissene Kette, ein kaputtes Bein, 7 Schwerter im Rücken."
+      },
+      "light": {
+        "title": "Licht",
+        "body": "Ein Licht, tief hinter seinem Kopf."
+      },
+      "air": {
+        "title": "Luft",
+        "body": "Nebel, Funken und Schnee in 3 Tiefen."
+      },
+      "hit": {
+        "title": "Treffer",
+        "body": "Das Bild steht 3 Frames lang still, wenn das Schwert trifft."
+      },
+      "impact": {
+        "title": "Einschlag",
+        "body": "Der Boden reißt, und die Risse bleiben."
+      },
+      "weight": {
+        "title": "Gewicht",
+        "body": "Langsam heben, schnell fallen, lange ruhen."
+      },
+      "camera": {
+        "title": "Kamera",
+        "body": "Hoch und weit hinten: Der Dämon passt ins Bild und du fühlst dich klein."
+      }
+    },
+    "catch": "Ehrlich gesagt: Die Prompts geben dir nicht genau dieses Spiel. Es ist in vielen Runden entstanden, jedes Mal angesehen und gesagt, was nicht stimmt. Deins braucht auch ein paar Runden. Du brauchst Claude Code, das in einem bezahlten Claude-Abo enthalten ist.",
+    "credit": "Der Dämon ist von simonemaccari, der Ritter von bumstrum, beide CC BY 4.0. Wenn du ein Spiel mit ihnen veröffentlichst, nenne die Künstler.",
+    "creditLink": "Alle Credits",
+    "inside": {
+      "title": "Was in der E-Mail ist",
+      "guide": {
+        "title": "Die Prompts",
+        "body": "Ein PDF mit dem Start-Prompt und allen 9 Schritten, zum Einfügen."
+      },
+      "models": {
+        "title": "Die 3D-Modelle",
+        "body": "Der Dämon, der Ritter und zwei Pakete mit Bewegungen, mit Notizen, die deine KI lesen kann."
+      },
+      "game": {
+        "title": "Das Spiel",
+        "body": "Das ganze Spiel mit Code, für deinen eigenen Computer. Die E-Mail verlinkt das Zip 14 Tage lang."
+      }
+    },
+    "get": {
+      "heading": "Hol dir die Prompts",
+      "sub": "Das PDF und ein Link zum Zip. Kostenlos, in dein Postfach."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "Der KI-Cache-Leak-Test: 5 Prüfungen und ein Test für deine App",
     "metaDescription": "Gibt dein KI-Cache die Antwort einer Person an jemand anderen weiter? Fünf Prüfungen und ein fertiger Test in TypeScript, aus einer Testklinik mit 1.000 Fragen. Kostenlos per E-Mail.",

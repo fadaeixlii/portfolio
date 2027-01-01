@@ -2112,6 +2112,86 @@
       "sub": "De handleiding als pdf en een link naar de zip. Gratis, in je inbox."
     }
   },
+  "bossFight": {
+    "metaTitle": "Boss Fight: een gratis browsergame gemaakt met AI, met alle prompts",
+    "metaDescription": "Speel het bossgevecht uit de video in je browser. De 10 prompts en de gratis 3D-modellen komen per e-mail, zodat je met Claude Code je eigen gevecht bouwt.",
+    "line1": "Boss Fight",
+    "line2": "Speel het, bouw dan je eigen",
+    "sub": "Een kleine ridder tegen een reusachtige demon in ketens, gemaakt met Claude Code. Speel het hier, zet elke stap uit en aan, en krijg de prompts voor je eigen gevecht.",
+    "fileNote": "Gratis. De prompts als PDF in het Engels en een zip met de modellen en de game, in je inbox.",
+    "coverAlt": "Een kleine ridder met een rode mantel staat tegenover een reusachtige gehoornde demon met gloeiende ogen en zwaarden in zijn rug.",
+    "play": {
+      "button": "Speel de game",
+      "note": "Opent in een nieuw tabblad en laadt ongeveer 70 MB. Het best op een laptop met videokaart, met geluid. Druk op Prompts in de hoek om elke stap uit en aan te zetten."
+    },
+    "videos": {
+      "plain": "De eerste prompt: speelgoed",
+      "realistic": "\"Maak het realistisch\"",
+      "final": "Na 9 stappen en veel rondes"
+    },
+    "steps": {
+      "title": "De 9 stappen",
+      "sub": "Eén ding tegelijk, en speel na elke stap. Elke stap staat als hele prompt in de PDF.",
+      "body": {
+        "title": "Lichaam",
+        "body": "Gebruik een echt 3D-model, geen bollen en dozen."
+      },
+      "skin": {
+        "title": "Huid",
+        "body": "Droge huid bovenop, nat vlees in de scheuren."
+      },
+      "past": {
+        "title": "Verleden",
+        "body": "Een gebroken ketting, een kapot been, 7 zwaarden in zijn rug."
+      },
+      "light": {
+        "title": "Licht",
+        "body": "Eén licht, laag achter zijn hoofd."
+      },
+      "air": {
+        "title": "Lucht",
+        "body": "Mist, vonken en sneeuw op 3 dieptes."
+      },
+      "hit": {
+        "title": "Treffer",
+        "body": "Het beeld staat 3 frames stil als het zwaard raakt."
+      },
+      "impact": {
+        "title": "Inslag",
+        "body": "De vloer scheurt, en de scheuren blijven."
+      },
+      "weight": {
+        "title": "Gewicht",
+        "body": "Langzaam omhoog, snel omlaag, lang rusten."
+      },
+      "camera": {
+        "title": "Camera",
+        "body": "Hoog en ver naar achteren, zodat de demon past en jij je klein voelt."
+      }
+    },
+    "catch": "Eerlijk is eerlijk: de prompts geven je niet precies deze game. We maakten hem in veel rondes, met elke keer kijken en zeggen wat er mis was. Die van jou heeft ook een paar rondes nodig. Je hebt Claude Code nodig, dat bij een betaald Claude-abonnement zit.",
+    "credit": "De demon is van simonemaccari en de ridder van bumstrum, allebei CC BY 4.0. Noem de makers als je een game met ze publiceert.",
+    "creditLink": "Alle credits",
+    "inside": {
+      "title": "Wat er in de e-mail zit",
+      "guide": {
+        "title": "De prompts",
+        "body": "Een PDF met de startprompt en alle 9 stappen, klaar om te plakken."
+      },
+      "models": {
+        "title": "De 3D-modellen",
+        "body": "De demon, de ridder en twee pakketten met bewegingen, met notities die je AI kan lezen."
+      },
+      "game": {
+        "title": "De game",
+        "body": "De hele game met code, voor op je eigen computer. De e-mail linkt 14 dagen naar de zip."
+      }
+    },
+    "get": {
+      "heading": "Krijg de prompts",
+      "sub": "De PDF en een link naar de zip. Gratis, in je inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "De AI-cache-lektest: 5 checks en een test voor je app",
     "metaDescription": "Geeft je AI-cache het antwoord van de ene persoon aan iemand anders? Vijf checks en een kant-en-klare test in TypeScript, uit een testkliniek met 1.000 vragen. Gratis per e-mail.",

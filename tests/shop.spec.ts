@@ -1347,6 +1347,65 @@ test("sitemap lists the launch films page and it answers in every locale", async
   }
 });
 
+// /skills/boss-fight: a free product like launch-films, plus the game itself,
+// streamed by /play from a folder only the server has (tests/unit/play-route.test.ts
+// covers the route; here the folder is missing, so the page must not depend on it).
+for (const [locale, { email, send }] of Object.entries(EDITOR)) {
+  test(`${locale}: boss fight links the game, asks for an email and names the artists`, async ({ page, request }) => {
+    expect((await page.goto(`/${locale}/skills/boss-fight`))?.status()).toBe(200);
+    await expect(page.locator("#play a")).toHaveAttribute("href", "/play/boss-fight/index.html");
+    await expect(page.locator("#play")).toContainText("70 MB");
+    const forms = page.locator("main form");
+    await expect(forms).toHaveCount(2);
+    for (const form of await forms.all()) {
+      await expect(form.getByRole("textbox", { name: email })).toHaveAttribute("type", "email");
+      await expect(form.getByRole("button", { name: send })).toBeVisible();
+    }
+    const clips = page.locator("#examples video");
+    await expect(clips).toHaveCount(3);
+    for (const [i, name] of ["plain", "realistic", "final"].entries()) {
+      await expect(clips.nth(i)).toHaveAttribute("src", `/shop/boss-fight/${name}.mp4`);
+      for (const ext of ["mp4", "jpg"]) {
+        expect((await request.get(`/shop/boss-fight/${name}.${ext}`)).status()).toBe(200);
+      }
+    }
+    await expect(page.locator("#steps li")).toHaveCount(9);
+    await expect(page.locator("#inside li")).toHaveCount(3);
+    await expect(page.locator("#credit")).toContainText(/simonemaccari.*bumstrum.*CC BY 4\.0/);
+    await expect(page.locator("#credit a")).toHaveAttribute("href", "/play/boss-fight/CREDITS.md");
+    await expect(page.locator("main")).not.toContainText(/\bofficial|—|@\w/i);
+    await expect(page.locator('main a[download], main a[href$=".pdf"], main a[href$=".zip"], main a[href*="drive.google"]')).toHaveCount(0);
+
+    for (const file of ["boss-fight-guide.pdf", "boss-fight.zip"]) {
+      for (const path of [`/shop/boss-fight/${file}`, `/shop/${file}`, `/play/${file}`, `/play/..%2F${file}`]) {
+        expect((await request.get(path)).status(), path).toBe(404);
+      }
+    }
+  });
+}
+
+test("boss fight form asks for its own product", async ({ page }) => {
+  const bodies: unknown[] = [];
+  await page.route("**/api/shop/lead", async (route) => {
+    bodies.push(route.request().postDataJSON());
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/en/skills/boss-fight");
+  const form = page.locator("main form").last();
+  await form.getByRole("textbox", { name: "Your email" }).fill("ada@example.com");
+  await form.getByRole("button", { name: "Email me the PDF" }).click();
+  await expect(page.getByRole("status")).toContainText("The PDF is on its way to your inbox.");
+  expect(bodies).toEqual([{ productId: "boss-fight", email: "ada@example.com", locale: "en", formRenderedAt: expect.any(Number) }]);
+});
+
+test("sitemap lists the boss fight page and it answers in every locale", async ({ request }) => {
+  const xml = await (await request.get("/sitemap.xml")).text();
+  for (const locale of ["en", "de", "nl", "fa", "el"]) {
+    expect(xml).toContain(`/${locale}/skills/boss-fight</loc>`);
+    expect((await request.get(`/${locale}/skills/boss-fight`)).status()).toBe(200);
+  }
+});
+
 // The five small free products from the trial reels (2026-12-07): one shared
 // page each, the PDF by email, the files never public (the zips are a link in
 // the email, served by /api/shop/file).
@@ -1430,12 +1489,12 @@ test("skills list pages through every product, paid and free", async ({ page, re
   await page.goto("/en/skills");
   const cards = page.locator("main a").filter({ has: page.locator("h2") });
   const pages = [
-    ["launch-films", "interview-prep", "designed-slides", "year-wrapped", "words-behind", "same-prompt-new-claude"],
-    ["one-sentence-3d", "more-claude-styles", "one-chef-six-looks", "catalog-house", "same-answer-twice", "local-pdf-reader"],
-    ["3d-game-setup", "website-setup", "living-3d-worlds", "real-job-styles", "claude-limits", "self-fix"],
-    ["bold-styles", "video-styles", "showreel-prompts", "ai-video-editor", "motion-tips", "first-skim"],
-    ["one-folder-studio", "trail-reel", "lights-on", "paper-trail", "ink-motion", "tictactoe"],
-    ["jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
+    ["boss-fight", "launch-films", "interview-prep", "designed-slides", "year-wrapped", "words-behind"],
+    ["same-prompt-new-claude", "one-sentence-3d", "more-claude-styles", "one-chef-six-looks", "catalog-house", "same-answer-twice"],
+    ["local-pdf-reader", "3d-game-setup", "website-setup", "living-3d-worlds", "real-job-styles", "claude-limits"],
+    ["self-fix", "bold-styles", "video-styles", "showreel-prompts", "ai-video-editor", "motion-tips"],
+    ["first-skim", "one-folder-studio", "trail-reel", "lights-on", "paper-trail", "ink-motion"],
+    ["tictactoe", "jelly-bean-jar", "jdm-site", "line-art-landing", "cache-leak-test"],
   ];
   const pager = page.getByRole("navigation", { name: "Pages" });
   for (const [n, ids] of pages.entries()) {
@@ -1446,11 +1505,11 @@ test("skills list pages through every product, paid and free", async ({ page, re
     await expect(cards).toHaveCount(ids.length);
     for (const [i, id] of ids.entries()) await expect(cards.nth(i)).toHaveAttribute("href", `/en/skills/${id}`);
     // The card's words come from the namespace named after the id.
-    if (n === 0) await expect(cards.first()).toContainText("Launch Films");
-    if (n === 3) await expect(cards.nth(5)).toContainText("€5");
-    if (n === 4) {
-      await expect(cards.nth(5)).toContainText("Free");
-      await expect(cards.nth(5).locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
+    if (n === 0) await expect(cards.first()).toContainText("Boss Fight");
+    if (n === 4) await expect(cards.first()).toContainText("€5");
+    if (n === 5) {
+      await expect(cards.first()).toContainText("Free");
+      await expect(cards.first().locator("img")).toHaveAttribute("src", /tictactoe%2Fcover\.webp/);
     }
   }
   await expect(pager.getByRole("link", { name: "Next" })).toHaveCount(0);

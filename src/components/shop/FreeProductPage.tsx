@@ -20,19 +20,22 @@ export const BODY = "mt-[var(--space-2)] text-[length:var(--text-base)] text-dim
  * get.heading, get.sub. `children` goes between the cover and "inside".
  * With `videos` (names of the `.mp4` + `.jpg` pairs in the product's public
  * folder) the real examples play where the cover would be, each labelled by
- * videos.<name>.
+ * videos.<name>. `action` sits above the form: what a visitor can do right here
+ * (play the game).
  */
 export function FreeProductPage({
   productId,
   ns,
   items,
   videos,
+  action,
   children,
 }: {
   productId: FreeProductId;
   ns: string;
   items: readonly string[];
   videos?: readonly string[];
+  action?: ReactNode;
   children?: ReactNode;
 }) {
   const t = useTranslations(ns);
@@ -46,6 +49,7 @@ export function FreeProductPage({
       <div className="min-w-0">
         <PageHead line1={t("line1")} line2={t("line2")} sub={t("sub")} />
         <div className="mt-[var(--space-8)] flex flex-col gap-[var(--space-4)]">
+          {action}
           <p dir="auto" className="text-[length:var(--text-base)] text-dim">{t("fileNote")}</p>
           <FreePdfForm productId={productId} />
         </div>

@@ -26,7 +26,7 @@ const eslintConfig = defineConfig([
     },
   },
   // Override default ignores of eslint-config-next.
-  globalIgnores([".next/**", "node_modules/**", "scripts/**"]),
+  globalIgnores([".next/**", "node_modules/**", "scripts/**", "private/**"]),
 ]);
 
 export default eslintConfig;
