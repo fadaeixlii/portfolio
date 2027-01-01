@@ -2112,6 +2112,86 @@
       "sub": "The guide as a PDF and a link to the zip. Free, sent to your inbox."
     }
   },
+  "bossFight": {
+    "metaTitle": "Boss Fight: a free browser game made with AI, and every prompt behind it",
+    "metaDescription": "Play the boss fight from the video in your browser. The 10 prompts and the free 3D models come by email, so you can build your own with Claude Code.",
+    "line1": "Boss Fight",
+    "line2": "Play it, then build your own",
+    "sub": "A small knight against a giant chained demon, made with Claude Code. Play it here, switch each step off and on, and get the prompts to make your own fight.",
+    "fileNote": "Free. The prompts as a PDF in English, and a zip with the models and the game, sent to your inbox.",
+    "coverAlt": "A small knight in a red cloak faces a giant horned demon with glowing eyes and swords in its back.",
+    "play": {
+      "button": "Play the game",
+      "note": "Opens in a new tab and loads about 70 MB. Best on a laptop with a graphics card, sound on. Press Prompts in the corner to switch each step off and on."
+    },
+    "videos": {
+      "plain": "The first prompt: a toy",
+      "realistic": "\"Make it realistic\"",
+      "final": "After 9 steps and many rounds"
+    },
+    "steps": {
+      "title": "The 9 steps",
+      "sub": "One thing at a time, and play after each one. Every step is a full prompt in the PDF.",
+      "body": {
+        "title": "Body",
+        "body": "Use a real 3D model, not balls and boxes."
+      },
+      "skin": {
+        "title": "Skin",
+        "body": "Dry hide on top, wet flesh in the cracks."
+      },
+      "past": {
+        "title": "Past",
+        "body": "A torn chain, a ruined leg, 7 swords in its back."
+      },
+      "light": {
+        "title": "Light",
+        "body": "One light, low behind its head."
+      },
+      "air": {
+        "title": "Air",
+        "body": "Fog, sparks, and snow at 3 depths."
+      },
+      "hit": {
+        "title": "Hit",
+        "body": "The picture stops for 3 frames when the sword lands."
+      },
+      "impact": {
+        "title": "Impact",
+        "body": "The floor cracks, and the cracks stay."
+      },
+      "weight": {
+        "title": "Weight",
+        "body": "A slow lift, a fast fall, a long rest."
+      },
+      "camera": {
+        "title": "Camera",
+        "body": "High and far back, so the demon fits and you feel small."
+      }
+    },
+    "catch": "Fair warning: the prompts won't give you this exact game. We made it over many rounds, looking at it each time and saying what was wrong. Yours will need a few rounds too. You need Claude Code, which comes with a paid Claude plan.",
+    "credit": "The demon is by simonemaccari and the knight by bumstrum, both CC BY 4.0. If you publish a game with them, name the artists.",
+    "creditLink": "All credits",
+    "inside": {
+      "title": "What's in the email",
+      "guide": {
+        "title": "The prompts",
+        "body": "A PDF with the start prompt and all 9 steps, ready to paste."
+      },
+      "models": {
+        "title": "The 3D models",
+        "body": "The demon, the knight and two packs of moves, with notes your AI can read."
+      },
+      "game": {
+        "title": "The game",
+        "body": "The whole game with its code, to run on your own computer. The email links the zip for 14 days."
+      }
+    },
+    "get": {
+      "heading": "Get the prompts",
+      "sub": "The PDF and a link to the zip. Free, sent to your inbox."
+    }
+  },
   "cacheLeakTest": {
     "metaTitle": "تست نشت کش هوش مصنوعی: ۵ بررسی و یک تست برای اپت",
     "metaDescription": "آیا کش هوش مصنوعی‌ات جواب یک نفر را به کس دیگری می‌دهد؟ پنج بررسی و یک تست آماده به TypeScript، از یک کلینیک آزمایشی با ۱۰۰۰ سؤال. رایگان با ایمیل.",

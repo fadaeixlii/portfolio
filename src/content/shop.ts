@@ -202,6 +202,7 @@ export const SHOP_PRODUCTS = {
   "designed-slides": { name: "Designed Slides", free: true, pdf: "designed-slides-prompts.pdf", zip: "designed-slides.zip", poster: "/shop/designed-slides/cover.webp" },
   "interview-prep": { name: "Interview Prep", free: true, pdf: "interview-prep-guide.pdf", zip: "interview-prep.zip", poster: "/shop/interview-prep/cover.webp" },
   "launch-films": { name: "Launch Films", free: true, pdf: "launch-films-guide.pdf", zip: "launch-films.zip", poster: "/shop/launch-films/cover.webp" },
+  "boss-fight": { name: "Boss Fight", free: true, pdf: "boss-fight-guide.pdf", zip: "boss-fight.zip", poster: "/shop/boss-fight/cover.webp" },
 } satisfies Record<string, PaidProduct | FreeProduct>;
 
 export type ProductId = keyof typeof SHOP_PRODUCTS;

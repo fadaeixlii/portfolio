@@ -8,7 +8,7 @@ import { test, expect } from "@playwright/test";
 test.describe("without JavaScript", () => {
   test.use({ javaScriptEnabled: false });
 
-  for (const route of ["/skills", "/skills/launch-films", "/skills/video-styles", "/work", "/stack", "/experience"]) {
+  for (const route of ["/skills", "/skills/launch-films", "/skills/boss-fight", "/skills/video-styles", "/work", "/stack", "/experience"]) {
     test(`${route} is all there`, async ({ page }) => {
       await page.goto(`/en${route}`);
       await expect(page.locator("main h1")).toBeVisible();
